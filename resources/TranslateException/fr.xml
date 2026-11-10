@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="Error.Generic">Une erreur inattendue est survenue.</text>
+  <text key="Error.NotFound">La ressource demandée est introuvable.</text>
+  <text key="Error.InvalidArgument">Argument invalide : {name}.</text>
+  <text key="Error.PermissionDenied">Vous n'avez pas les droits pour effectuer cette action.</text>
+</translations>

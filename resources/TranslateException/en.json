@@ -1,0 +1,6 @@
+{
+  "Error.Generic": "An unexpected error occurred.",
+  "Error.NotFound": "The requested resource was not found.",
+  "Error.InvalidArgument": "Invalid argument: {name}.",
+  "Error.PermissionDenied": "You do not have permission to perform this action."
+}

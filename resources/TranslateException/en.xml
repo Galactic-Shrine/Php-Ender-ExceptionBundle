@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="Error.Generic">An unexpected error occurred.</text>
+  <text key="Error.NotFound">The requested resource was not found.</text>
+  <text key="Error.InvalidArgument">Invalid argument: {name}.</text>
+  <text key="Error.PermissionDenied">You do not have permission to perform this action.</text>
+</translations>
