@@ -1,0 +1,6 @@
+{
+  "Error.Generic": "Une erreur inattendue est survenue.",
+  "Error.NotFound": "La ressource demandée est introuvable.",
+  "Error.InvalidArgument": "Argument invalide : {name}.",
+  "Error.PermissionDenied": "Vous n'avez pas les droits pour effectuer cette action."
+}
