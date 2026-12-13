@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic">
+        <source>Error.Generic</source>
+        <target>Хатои ғайричашмдошт рух дод.</target>
+      </trans-unit>
+      <trans-unit id="Error.NotFound">
+        <source>Error.NotFound</source>
+        <target>Манбаи дархостшуда ёфт нашуд.</target>
+      </trans-unit>
+      <trans-unit id="Error.InvalidArgument">
+        <source>Error.InvalidArgument</source>
+        <target>Аргументи нодуруст: {name}.</target>
+      </trans-unit>
+      <trans-unit id="Error.PermissionDenied">
+        <source>Error.PermissionDenied</source>
+        <target>Шумо барои иҷрои ин амал иҷозат надоред.</target>
+      </trans-unit>
+      <trans-unit id="ender.error.generic">
+        <source>ender.error.generic</source>
+        <target>Хатои ғайричашмдошт рух дод.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict">
+        <source>ender.storage.document_write_conflict</source>
+        <target>Ҳуҷҷат тағйир ёфтааст. Онро аз нав бор кунед ва такрор кунед.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.document_exists">
+        <source>ender.storage.document_exists</source>
+        <target>Ин ҳуҷҷат аллакай вуҷуд дорад.</target>
+      </trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete">
+        <source>ender.messenger.delivery_incomplete</source>
+        <target>Паёми қабулшуда нопурра аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.method_invalid">
+        <source>ender.routing.method_invalid</source>
+        <target>Дар масир усули нодурусти HTTP нишон дода шудааст.</target>
+      </trans-unit>
+      <trans-unit id="ender.session.data_invalid">
+        <source>ender.session.data_invalid</source>
+        <target>Маълумоти сеансро захира кардан имкон надорад.</target>
+      </trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid">
+        <source>ender.session.stored_record_invalid</source>
+        <target>Хондани сеанси захирашуда муяссар нашуд.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid">
+        <source>ender.storage.stored_document_invalid</source>
+        <target>Ҳуҷҷати захирашуда нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid">
+        <source>ender.storage.stored_revision_invalid</source>
+        <target>Нусхаи ҳуҷҷати захирашуда нодуруст аст.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

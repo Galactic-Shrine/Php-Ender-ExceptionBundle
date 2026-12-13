@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Er is een onverwachte fout opgetreden.</text>
+  <text key="Error.NotFound">De gevraagde hulpbron is niet gevonden.</text>
+  <text key="Error.InvalidArgument">Ongeldig argument: {name}.</text>
+  <text key="Error.PermissionDenied">U heeft geen toestemming om deze actie uit te voeren.</text>
+  <text key="ender.error.generic">Er is een onverwachte fout opgetreden.</text>
+  <text key="ender.storage.document_write_conflict">Het document is gewijzigd. Herladen en opnieuw proberen.</text>
+  <text key="ender.storage.document_exists">Dit document bestaat al.</text>
+  <text key="ender.exception.mapping_invalid">De foutmelding mapping maakt gebruik van een ongeldig uitzonderingstype.</text>
+  <text key="ender.messenger.delivery_incomplete">Het ontvangen bericht is onvolledig.</text>
+  <text key="ender.messenger.delivery_lease_lost">Deze consument kan de boodschap niet meer verwerken.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Deze consument kan de boodschap niet voltooien.</text>
+  <text key="ender.messenger.identifier_incompatible">De opgeslagen berichtidentificatie is niet compatibel met de wachtrijconfiguratie.</text>
+  <text key="ender.routing.method_invalid">De route specificeert een ongeldige HTTP methode.</text>
+  <text key="ender.session.data_invalid">De sessiegegevens kunnen niet worden opgeslagen.</text>
+  <text key="ender.session.expected_revision_invalid">De herziening van de zitting moet positief zijn.</text>
+  <text key="ender.session.stored_record_invalid">De opgeslagen sessie kon niet gelezen worden.</text>
+  <text key="ender.storage.connection_incompatible">De verbinding is onverenigbaar met de geselecteerde documentopslag.</text>
+  <text key="ender.storage.stored_document_invalid">Het opgeslagen document is ongeldig.</text>
+  <text key="ender.storage.stored_revision_invalid">De opgeslagen documentrevisie is ongeldig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Documentopslag kan niet schrijven binnen een bestaande bewerking.</text>
+</translations>

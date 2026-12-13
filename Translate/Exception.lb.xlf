@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lb" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>Et gëtt eng unerwartete Fehler.</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>Déi geféierte Ressourcen goufen net entdeckt.</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>D&#x27;Bewegung vum Argument: {name}.</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>Et ass eng Autorisatioun fir dës Aktioun ze maachen.</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>Et gëtt eng unerwartete Fehler.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>D&#x27;Dokument gëtt geändert. Reload et retry.</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>Dat Dokument existéiert.</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>D&#x27;Error Message Mapping benotzt eng invalid Exception Type.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>De Message ass ufullst.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>D&#x27;Verbraucher kann de Message méi verarbeitet ginn.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>D&#x27;Verbraucher kann d&#x27;Message nicht ausfüllen.</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>D&#x27;Speed Message Identifier ass incompatibel mat der Reed Konfiguratioun.</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>D&#x27;Route definéiert eng invalid HTTP Method.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>D&#x27;Sessiondaten können net gespeichert ginn.</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>De Revisioun muss positiv sinn.</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>Déi geschaf Session kann net geléiert ginn.</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>D&#x27;Verbindung ass incompatibel mat der ausgewählten Dokumenten Lagerung.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>D&#x27;Dokument ass invalid.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>De Revisioun vum Dokument ass invalid.</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>D&#x27;Dokumenten kann net an enger existent Operatioun geschriwwen ginn.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

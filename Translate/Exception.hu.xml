@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Váratlan hiba történt.</text>
+  <text key="Error.NotFound">A kért erőforrás nem került megtalálásra.</text>
+  <text key="Error.InvalidArgument">Érvénytelen érv: {name}.</text>
+  <text key="Error.PermissionDenied">Nincs engedélyed, hogy végrehajtsd ezt az akciót.</text>
+  <text key="ender.error.generic">Váratlan hiba történt.</text>
+  <text key="ender.storage.document_write_conflict">A dokumentum megváltozott. Újratölteni, és újra.</text>
+  <text key="ender.storage.document_exists">Ez a dokumentum már létezik.</text>
+  <text key="ender.exception.mapping_invalid">A hibaüzenet leképezése érvénytelen kivételtípust használ.</text>
+  <text key="ender.messenger.delivery_incomplete">A kapott üzenet hiányos.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ez a fogyasztó már nem tudja feldolgozni az üzenetet.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ez a fogyasztó nem tudja befejezni az üzenetet.</text>
+  <text key="ender.messenger.identifier_incompatible">A tárolt üzenetazonosító nem kompatibilis a sorban álló konfigurációval.</text>
+  <text key="ender.routing.method_invalid">Az útvonal egy érvénytelen HTTP módszert határoz meg.</text>
+  <text key="ender.session.data_invalid">A munkamenet adatait nem lehet elmenteni.</text>
+  <text key="ender.session.expected_revision_invalid">A plenáris ülés felülvizsgálatának pozitívnak kell lennie.</text>
+  <text key="ender.session.stored_record_invalid">A mentett munkamenetet nem sikerült elolvasni.</text>
+  <text key="ender.storage.connection_incompatible">A kapcsolat nem egyeztethető össze a kijelölt dokumentumtárral.</text>
+  <text key="ender.storage.stored_document_invalid">A mentett dokumentum érvénytelen.</text>
+  <text key="ender.storage.stored_revision_invalid">A mentett dokumentum felülvizsgálata érvénytelen.</text>
+  <text key="ender.storage.write_requires_independent_operation">A dokumentumtárolás nem írható le egy meglévő műveleten belül.</text>
+</translations>

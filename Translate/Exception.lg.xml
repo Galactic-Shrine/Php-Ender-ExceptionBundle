@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Buli Buli Buli Buli Buli</text>
+  <text key="Error.NotFound">Inyanini, Inyanini, Inyanini</text>
+  <text key="Error.PermissionDenied">U U U U U U U U U U U U U U U U U U U</text>
+  <text key="ender.error.generic">Buli Buli Buli Buli Buli</text>
+  <text key="ender.storage.document_write_conflict">Dokumenti a waya. Reload it na retry.</text>
+  <text key="ender.storage.document_exists">Kino</text>
+  <text key="ender.exception.mapping_invalid">I-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message.</text>
+  <text key="ender.messenger.delivery_incomplete">Tuba Tuba Tuba Tuba</text>
+  <text key="ender.messenger.delivery_lease_lost">Wawakabini, wawakabini, wawakabini.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Tuba, Tuba, Tuba, Tuba, Tuba, Tuba</text>
+  <text key="ender.messenger.identifier_incompatible">I-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N</text>
+  <text key="ender.routing.method_invalid">Waya, waya, waya, waya, waya, waya</text>
+  <text key="ender.session.data_invalid">Buli Buli Buli Buli Buli Buli</text>
+  <text key="ender.session.expected_revision_invalid">Buli Buli Buli Buli Buli</text>
+  <text key="ender.session.stored_record_invalid">Buli Buli Buli Buli Buli Buli Buli Buli</text>
+  <text key="ender.storage.connection_incompatible">Lengo lengo lengo lengo lengo lengo lengo lengo</text>
+  <text key="ender.storage.stored_document_invalid">Inyanye ku-ku-ku.</text>
+  <text key="ender.storage.stored_revision_invalid">Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumenti ya ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+</translations>

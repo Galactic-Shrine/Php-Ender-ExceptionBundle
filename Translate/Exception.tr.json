@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Beklenmeyen bir hata oluştu.",
+  "Error.NotFound": "Talep edilen kaynak bulunamadı.",
+  "Error.InvalidArgument": "Geçersiz bağımsız değişken: {name}.",
+  "Error.PermissionDenied": "Bu eylemi gerçekleştirmek için izniniz yok.",
+  "ender.error.generic": "Beklenmeyen bir hata oluştu.",
+  "ender.storage.document_write_conflict": "Belge değişti. Reload it and retry.",
+  "ender.storage.document_exists": "Bu belge zaten var.",
+  "ender.exception.mapping_invalid": "Hata mesajı haritalama, geçersiz bir istisna türü kullanır.",
+  "ender.messenger.delivery_incomplete": "Alınan mesaj eksik.",
+  "ender.messenger.delivery_lease_lost": "Bu tüketici artık mesajı işlemez.",
+  "ender.messenger.delivery_owner_invalid": "Bu tüketici mesajı tamamlayamaz.",
+  "ender.messenger.identifier_incompatible": "Depolanmış mesaj tanımlayıcısı kuyruk konfigürasyonu ile uyumlu değildir.",
+  "ender.routing.method_invalid": "Yol geçersiz bir HTTP yöntemi belirtir.",
+  "ender.session.data_invalid": "Oturum verileri kurtarılamaz.",
+  "ender.session.expected_revision_invalid": "Oturum revizyonu olumlu olmalıdır.",
+  "ender.session.stored_record_invalid": "Kurtarılan seans okunamadı.",
+  "ender.storage.connection_incompatible": "Bağlantı, seçilmiş belge depolama ile uyumsuzdur.",
+  "ender.storage.stored_document_invalid": "Kurtarılan belge geçersizdir.",
+  "ender.storage.stored_revision_invalid": "Kurtarılan belge revizyonu geçersizdir.",
+  "ender.storage.write_requires_independent_operation": "Doküman depolama mevcut bir operasyon içinde yazamaz."
+}

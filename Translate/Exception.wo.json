@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Digg, digg, digg.",
+  "Error.NotFound": "Digg, digg, digg, digg.",
+  "Error.InvalidArgument": "Digg: {name}.",
+  "Error.PermissionDenied": "Yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii.",
+  "ender.error.generic": "Digg, digg, digg.",
+  "ender.storage.document_write_conflict": "Dokumend mu. Reload it & retry.",
+  "ender.storage.document_exists": "Yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii.",
+  "ender.exception.mapping_invalid": "Wolof, Wolof, Wolof",
+  "ender.messenger.delivery_incomplete": "Digg, digg, digg.",
+  "ender.messenger.delivery_lease_lost": "Digg, digg, digg, digg, digg, digg, digg, digg",
+  "ender.messenger.delivery_owner_invalid": "Tali-tél: Tali-tél: Tali-tél: Tali-tél: Tali-tél:",
+  "ender.messenger.identifier_incompatible": "Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg",
+  "ender.routing.method_invalid": "Route.com.lu.com.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu",
+  "ender.session.data_invalid": "Session data saag ko.",
+  "ender.session.expected_revision_invalid": "Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag",
+  "ender.session.stored_record_invalid": "Yu-Gi-Gi-Gi-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju",
+  "ender.storage.connection_incompatible": "Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag.",
+  "ender.storage.stored_document_invalid": "Digg-g-g-g-g-g-g-g-g-g-g",
+  "ender.storage.stored_revision_invalid": "Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g",
+  "ender.storage.write_requires_independent_operation": "Dokumenn saku ko bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi"
+}

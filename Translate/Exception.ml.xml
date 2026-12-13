@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">ഒരു അപ്രതീക്ഷിത തെറ്റാണ് സംഭവിച്ചത്.</text>
+  <text key="Error.NotFound">ആവശ്യമായ പണം കണ്ടെത്താനായില്ല.</text>
+  <text key="Error.InvalidArgument">അർത്ഥം അർത്ഥം: {name}.</text>
+  <text key="Error.PermissionDenied">നിങ്ങൾക്ക് ഈ പ്രവർത്തനത്തിന് അനുവദിക്കാനാവില്ല.</text>
+  <text key="ender.error.generic">ഒരു അപ്രതീക്ഷിത തെറ്റാണ് സംഭവിച്ചത്.</text>
+  <text key="ender.storage.document_write_conflict">മാറുന്നു, തിരിച്ചുവിടുന്നു, തിരിച്ചുവിടുന്നു</text>
+  <text key="ender.storage.document_exists">ഈ രേഖ ഇപ്പോൾ ഉണ്ടാകുന്നു.</text>
+  <text key="ender.exception.mapping_invalid">error message maping uses an invalid exception type എന്നത് ഒരു തെറ്റായ സന്ദേശം മാറ്റിംഗ് ഉപയോഗിക്കുന്നു.</text>
+  <text key="ender.messenger.delivery_incomplete">ലഭിച്ച സന്ദേശം അപ്രതീക്ഷിതമാണ്.</text>
+  <text key="ender.messenger.delivery_lease_lost">ഈ ഉപഭോക്താക്കൾ ഇനി ഈ സന്ദേശം പരിഹരിക്കാൻ കഴിയില്ല.</text>
+  <text key="ender.messenger.delivery_owner_invalid">ഈ ഉപഭോക്താക്കൾ ഈ സന്ദേശം പൂർത്തിയാക്കാൻ കഴിയില്ല.</text>
+  <text key="ender.messenger.identifier_incompatible">സംരക്ഷിച്ച സന്ദേശം അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട്</text>
+  <text key="ender.routing.method_invalid">ഒരു HTTP വഴി തെറ്റായ ഒരു HTTP വഴിയാണ്.</text>
+  <text key="ender.session.data_invalid">സെൻസസ് ഡാറ്റ സംരക്ഷിക്കാനാവില്ല.</text>
+  <text key="ender.session.expected_revision_invalid">സെൻസസ് പരിശോധന നല്ലതാണ്.</text>
+  <text key="ender.session.stored_record_invalid">സംരക്ഷിക്കപ്പെട്ട ആഘോഷം വായിക്കാനാവില്ല.</text>
+  <text key="ender.storage.connection_incompatible">ഈ ബന്ധം തിരഞ്ഞെടുത്ത ഡാക്സ്ട്രേഷൻ സംരക്ഷണവും തമ്മിൽ അസാധാരണമാണ്.</text>
+  <text key="ender.storage.stored_document_invalid">സംരക്ഷിച്ച രേഖ അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.storage.stored_revision_invalid">സംരക്ഷിക്കപ്പെട്ട രേഖയുടെ പരിശോധന അവിശ്വസനമാണ്.</text>
+  <text key="ender.storage.write_requires_independent_operation">ഫേസ്ബുക്ക് ഓപ്പറേഷൻ ഒരു നിലവിലുള്ള ഓപ്പറേഷൻ ഉള്ളിൽ എഴുതിയില്ല.</text>
+</translations>

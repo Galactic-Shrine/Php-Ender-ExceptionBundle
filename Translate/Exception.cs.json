@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Nastala neočekávaná chyba.",
+  "Error.NotFound": "Požadovaný zdroj nebyl nalezen.",
+  "Error.InvalidArgument": "Neplatný argument:{name}.",
+  "Error.PermissionDenied": "Nemáte povolení k provedení této akce.",
+  "ender.error.generic": "Nastala neočekávaná chyba.",
+  "ender.storage.document_write_conflict": "Dokument se změnil. Nabijte ho a zkuste to znovu.",
+  "ender.storage.document_exists": "Tento dokument již existuje.",
+  "ender.exception.mapping_invalid": "Mapování chybové zprávy používá neplatný typ výjimky.",
+  "ender.messenger.delivery_incomplete": "Přijatá zpráva je neúplná.",
+  "ender.messenger.delivery_lease_lost": "Tento spotřebitel již nemůže tuto zprávu zpracovávat.",
+  "ender.messenger.delivery_owner_invalid": "Tento spotřebitel nemůže dokončit zprávu.",
+  "ender.messenger.identifier_incompatible": "Uložený identifikátor zprávy je neslučitelný s konfigurací fronty.",
+  "ender.routing.method_invalid": "Trasa specifikuje neplatnou HTTP metodu.",
+  "ender.session.data_invalid": "Data relace nelze uložit.",
+  "ender.session.expected_revision_invalid": "Revize zasedání musí být pozitivní.",
+  "ender.session.stored_record_invalid": "Uložené sezení nebylo možné přečíst.",
+  "ender.storage.connection_incompatible": "Spojení je neslučitelné se zvoleným uložením dokumentů.",
+  "ender.storage.stored_document_invalid": "Uložený dokument je neplatný.",
+  "ender.storage.stored_revision_invalid": "Uložená revize dokumentu je neplatná.",
+  "ender.storage.write_requires_independent_operation": "Uložení dokumentů nemůže být zapsáno v rámci existující operace."
+}

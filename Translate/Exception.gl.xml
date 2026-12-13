@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Produciuse un erro inesperado.</text>
+  <text key="Error.NotFound">Non se atopou o recurso solicitado.</text>
+  <text key="Error.InvalidArgument">Artigo principal: {name}.</text>
+  <text key="Error.PermissionDenied">Non ten permiso para realizar esta acción.</text>
+  <text key="ender.error.generic">Produciuse un erro inesperado.</text>
+  <text key="ender.storage.document_write_conflict">O documento foi modificado, devolvelo e recuperalo.</text>
+  <text key="ender.storage.document_exists">Este documento xa existe.</text>
+  <text key="ender.exception.mapping_invalid">O mapeo da mensaxe de erro usa un tipo de excepción non válido.</text>
+  <text key="ender.messenger.delivery_incomplete">A mensaxe recibida está incompleta.</text>
+  <text key="ender.messenger.delivery_lease_lost">Este usuario xa non pode procesar a mensaxe.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Este usuario non pode enviar a mensaxe.</text>
+  <text key="ender.messenger.identifier_incompatible">O identificador de mensaxe almacenada é incompatible coa configuración da cola.</text>
+  <text key="ender.routing.method_invalid">A ruta especifica un método HTTP non válido.</text>
+  <text key="ender.session.data_invalid">Os datos da sesión non se poden gardar.</text>
+  <text key="ender.session.expected_revision_invalid">A revisión da sesión debe ser positiva.</text>
+  <text key="ender.session.stored_record_invalid">Non se puido ler a sesión gardada.</text>
+  <text key="ender.storage.connection_incompatible">A conexión é incompatible co almacenamento do documento seleccionado.</text>
+  <text key="ender.storage.stored_document_invalid">O documento gardado é inválido.</text>
+  <text key="ender.storage.stored_revision_invalid">A revisión do documento non é válida.</text>
+  <text key="ender.storage.write_requires_independent_operation">O almacenamento de documentos non se pode escribir dentro dunha operación existente.</text>
+</translations>

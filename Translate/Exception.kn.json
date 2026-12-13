@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ.",
+  "Error.NotFound": "ಆದ್ದರಿಂದ, ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯದ ಕಾನೂನು ಸಚಿವಾಲಯ.",
+  "Error.InvalidArgument": "ಸೊಸೈಟಿ ಕಾಯ್ದೆ: {name}.",
+  "Error.PermissionDenied": "ನೀವು ಈ ಹಕ್ಕುಗಳನ್ನು ಅಳವಡಿಸಬೇಕು ಎಂಬುದರ ಬಗ್ಗೆ ತಿಳಿದಿಲ್ಲ.",
+  "ender.error.generic": "ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ, ಅಷ್ಟೇ ಅಲ್ಲ.",
+  "ender.storage.document_write_conflict": "ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ: ನವದೆಹಲಿ",
+  "ender.storage.document_exists": "ಆದರೆ, ಈ ಸಂಶೋಧನೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಸಂಶೋಧನೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ.",
+  "ender.exception.mapping_invalid": "error message mapping ಬಳಸುವ ಒಂದು invalid exception type.",
+  "ender.messenger.delivery_incomplete": "ಅಪ್ಪನ ಕನಸು, ಅಪ್ಪನ ಕನಸು, ಅಪ್ಪನ ಕನಸು, ಅಪ್ಪನ ಕನಸು",
+  "ender.messenger.delivery_lease_lost": "ಇದರಿಂದಾಗಿ, ಈ ಕಾನೂನು ಸಚಿವಾಲಯವು ಈ ಕಾನೂನು ಸಚಿವಾಲಯವನ್ನು ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+  "ender.messenger.delivery_owner_invalid": "ಇದರಿಂದಾಗಿ ಈ ವಿಜ್ಞಾನಿಗಳು ಈ ವಿಜ್ಞಾನವನ್ನು ಪ್ರಸ್ತಾಪಿಸಬೇಕಾಗುತ್ತದೆ.",
+  "ender.messenger.identifier_incompatible": "Subscribe to Filmibeat Kannada ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ.",
+  "ender.routing.method_invalid": "HTTP ಗಳನ್ನು ಬಳಸಿಕೊಂಡು HTTP ಗಳನ್ನು ಸೇರಿಸುವ ಸಾಧ್ಯತೆ ಇದೆ.",
+  "ender.session.data_invalid": "ಅಧ್ಯಯನ ವಿನ್ಯಾಸಗಳು ಅಧ್ಯಯನ ವಿನ್ಯಾಸಗಳು ಅಧ್ಯಯನ ವಿನ್ಯಾಸಗಳು ಅಧ್ಯಯನ ವಿನ್ಯಾಸಗಳು ಅಧ್ಯಯನ.",
+  "ender.session.expected_revision_invalid": "ಕಲಬುರಗಿ ಸ 11:ಬರುವ ವರ್ಷದ ಅಕ್ಟೋಬರ್ 2 ರೊಳಗೆ ದೇಶವನ್ನು ಬಯಲು ಶೌಚ ಮುಕ್ತ ರಾಷ್ಟ್ರವನ್ನಾಗಿ ಘೋಷಿಸುವ ಉದ್ದೇಶವನ್ನು ಕೇಂದ್ರ ಸರಕಾರ ಹೊಂದಿದೆ.",
+  "ender.session.stored_record_invalid": "ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆ",
+  "ender.storage.connection_incompatible": "Subscribe is incompatible with the selected document storage. - ಈ ಪುಟವನ್ನು ಲೈಕ್ ಮಾಡಿ.",
+  "ender.storage.stored_document_invalid": "Subscribe to Filmibeat Kannada ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ಆಗಿತ್ತು.",
+  "ender.storage.stored_revision_invalid": "Subscribe to Filmibeat Kannada ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ.",
+  "ender.storage.write_requires_independent_operation": "Document storage does not write within an existing operation (ಕೊಪ್ಪು) ಒಂದು ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್"
+}

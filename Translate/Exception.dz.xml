@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="Error.Generic">རེ་བ་མེད་པའི་འཛོལ་བ་ཅིག་བྱུང་ཡི།</text>
+  <text key="Error.PermissionDenied">བྱ་བ་འདི་འབད་ནིའི་དབང་ཚད་མེདཔ་ཨིན།</text>
+  <text key="ender.error.generic">རེ་བ་མེད་པའི་འཛོལ་བ་ཅིག་བྱུང་ཡི།</text>
+  <text key="ender.storage.document_exists">ཡིག་ཆ་འདི་ཧེ་མ་ལས་ཡོདཔ་ཨིན།</text>
+</translations>

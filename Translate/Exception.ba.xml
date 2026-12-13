@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Бына несчастья ошибка була.</text>
+  <text key="Error.NotFound">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="Error.InvalidArgument">Цитата килтереү индексы: {name}.</text>
+  <text key="Error.PermissionDenied">Эй, ти нимә разрешением был.</text>
+  <text key="ender.error.generic">Бына несчастья ошибка була.</text>
+  <text key="ender.storage.document_write_conflict">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_exists">Цитата килтереү индексы әйтте.</text>
+  <text key="ender.exception.mapping_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.messenger.delivery_incomplete">Цитата килтереү индексы әйтәләр.</text>
+  <text key="ender.messenger.delivery_lease_lost">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.messenger.delivery_owner_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.messenger.identifier_incompatible">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.method_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.session.data_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.session.expected_revision_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.session.stored_record_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.connection_incompatible">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.stored_document_invalid">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль</text>
+  <text key="ender.storage.stored_revision_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.write_requires_independent_operation">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

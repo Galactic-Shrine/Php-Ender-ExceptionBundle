@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="vi" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>Có lỗi bất ngờ xảy ra.</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>Không tìm thấy tài nguyên đã yêu cầu.</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>Đối số không hợp lệ: {name}.</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>Bạn không có quyền thực hiện hành động này.</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>Có lỗi bất ngờ xảy ra.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>Tài liệu đã thay đổi. Nạp lại và thử lại.</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>Tài liệu này đã có.</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>Bản đồ thông điệp lỗi sử dụng kiểu ngoại lệ không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>Thông điệp đã nhận chưa đầy đủ.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>Người tiêu dùng này không thể xử lý thông điệp nữa.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>Người tiêu dùng này không thể hoàn thành thông điệp.</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>Bộ nhận diện thông điệp đã lưu không tương thích với cấu hình hàng đợi.</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>Đường dẫn chỉ định phương pháp HTTP không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>Không thể lưu dữ liệu phiên chạy.</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>Phiên chạy phải được hiệu đính.</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>Không thể đọc phiên chạy đã lưu.</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>Kết nối không tương thích với kho tài liệu đã chọn.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>Tài liệu đã lưu không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>Việc sửa đổi tài liệu đã lưu không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>Lưu trữ tài liệu không thể ghi trong thao tác đã có.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

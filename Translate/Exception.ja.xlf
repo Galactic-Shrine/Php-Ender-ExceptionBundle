@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ja" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>予期しないエラーが発生しました。</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>要求されたリソースが見つかりませんでした。</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>無効な引数です: {name}。</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>このアクションを実行する権限はありません。</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>予期しないエラーが発生しました。</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>ドキュメントが変更されました。リロードして再試行します。</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>このドキュメントは既に存在しています。</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>エラーメッセージマッピングは、無効な例外タイプを使用します。</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>受信したメッセージは不完全です。</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>この消費者は、もはやメッセージを処理することができません。</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>この消費者は、メッセージが完成できません。</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>保存されたメッセージ識別子は、キュー構成と互換性がありません。</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>ルートは無効なHTTPメソッドを指定します。</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>セッションデータは保存できません。</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>セッションのリビジョンは肯定的でなければなりません。</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>保存されたセッションは読み込めません。</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>接続は、選択したドキュメントストレージと互換性がありません。</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>保存された文書は無効です。</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>保存された文書のリビジョンは無効です。</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>既存の運用内での文書保存はできません。</target></trans-unit>
+    </body>
+  </file>
+</xliff>

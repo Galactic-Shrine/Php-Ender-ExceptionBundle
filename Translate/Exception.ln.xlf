@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ln" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>Na na na na na na na na na na na na na</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>ETENI YA ZOLO: {name}.</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>Na na na na na na na na na na na na na na na na na na</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>Dokumento ya mabaya. Reload it na retry.</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>Dokumento ya ya ya.</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>Makala makala makala makala makala makala makala makala makala makala makala makala</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>Mesage ya makolinhot na makolinhot.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>Na na na na na na na na na na na na na na na na na</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>Na na na na na na na na na na na na</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>Ruta na makolinhot na HTTP metodi.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>Sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon.</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>Sisi ya sesisi ya sesisi ya sesisi ya sesisi ya sesisi ya sesisi.</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>Sisi ya salama na na na na na na na na na na na na na na na na na.</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>Lelo ya makolinhot na makolinhot.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>Dokumento ya makolinhot na makolinhot na makolinhot na makolinhot.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>Lelo ya melo ya melo ya melo.</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>Dokumento ya makolinhot na makolinhot na makolinhot na makolinhot.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Aku ngandika ing salah yang tak dijangka.",
+  "Error.NotFound": "Resource sing diwashi iku ora ditemui.",
+  "Error.InvalidArgument": "Argumen ing nggunakake: {name}.",
+  "Error.PermissionDenied": "Kita ora bisa ngirimake tindakan iki.",
+  "ender.error.generic": "Aku ngandika ing salah yang tak dijangka.",
+  "ender.storage.document_write_conflict": "Dokumen wis diubah. Reload lan retry.",
+  "ender.storage.document_exists": "Dokumen iki wis wujud.",
+  "ender.exception.mapping_invalid": "Mapping pesan error nggunakake jenis pengecualian yang tidak sah.",
+  "ender.messenger.delivery_incomplete": "Pesan sing dijawab iku tidak lengkap.",
+  "ender.messenger.delivery_lease_lost": "Konsumen iki ora bisa ngatur pesan.",
+  "ender.messenger.delivery_owner_invalid": "Pengguna iki ora bisa ngandika pesan.",
+  "ender.messenger.identifier_incompatible": "Identifier pesan sing disimpan iku tidak kompatibel karo konfigurasi tali.",
+  "ender.routing.method_invalid": "Rute sing ditunjuk ing metode HTTP sing gagal.",
+  "ender.session.data_invalid": "Data sesi ora bisa disimpan.",
+  "ender.session.expected_revision_invalid": "Sesi revision kudu dadi positif.",
+  "ender.session.stored_record_invalid": "Sesi sing diselamatake ora bisa dibaca.",
+  "ender.storage.connection_incompatible": "Sambungan iku tidak kompatibel karo penyimpanan dokumen sing dipilih.",
+  "ender.storage.stored_document_invalid": "Dokumen sing dihapus iku tidak sah.",
+  "ender.storage.stored_revision_invalid": "Pindaan dokumen sing diselamatake tidak sah.",
+  "ender.storage.write_requires_independent_operation": "Penyimpanan dokumen ora bisa ditulis ing operasi lan sedia."
+}

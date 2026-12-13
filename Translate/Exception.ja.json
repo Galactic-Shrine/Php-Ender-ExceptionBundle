@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "予期しないエラーが発生しました。",
+  "Error.NotFound": "要求されたリソースが見つかりませんでした。",
+  "Error.InvalidArgument": "無効な引数です: {name}。",
+  "Error.PermissionDenied": "このアクションを実行する権限はありません。",
+  "ender.error.generic": "予期しないエラーが発生しました。",
+  "ender.storage.document_write_conflict": "ドキュメントが変更されました。リロードして再試行します。",
+  "ender.storage.document_exists": "このドキュメントは既に存在しています。",
+  "ender.exception.mapping_invalid": "エラーメッセージマッピングは、無効な例外タイプを使用します。",
+  "ender.messenger.delivery_incomplete": "受信したメッセージは不完全です。",
+  "ender.messenger.delivery_lease_lost": "この消費者は、もはやメッセージを処理することができません。",
+  "ender.messenger.delivery_owner_invalid": "この消費者は、メッセージが完成できません。",
+  "ender.messenger.identifier_incompatible": "保存されたメッセージ識別子は、キュー構成と互換性がありません。",
+  "ender.routing.method_invalid": "ルートは無効なHTTPメソッドを指定します。",
+  "ender.session.data_invalid": "セッションデータは保存できません。",
+  "ender.session.expected_revision_invalid": "セッションのリビジョンは肯定的でなければなりません。",
+  "ender.session.stored_record_invalid": "保存されたセッションは読み込めません。",
+  "ender.storage.connection_incompatible": "接続は、選択したドキュメントストレージと互換性がありません。",
+  "ender.storage.stored_document_invalid": "保存された文書は無効です。",
+  "ender.storage.stored_revision_invalid": "保存された文書のリビジョンは無効です。",
+  "ender.storage.write_requires_independent_operation": "既存の運用内での文書保存はできません。"
+}

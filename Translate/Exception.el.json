@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Συνέβη ένα απροσδόκητο σφάλμα.",
+  "Error.NotFound": "Ο ζητούμενος πόρος δε βρέθηκε.",
+  "Error.InvalidArgument": "Μη έγκυρη παράμετρος: {name}.",
+  "Error.PermissionDenied": "Δεν έχετε άδεια να εκτελέσετε αυτή την ενέργεια.",
+  "ender.error.generic": "Συνέβη ένα απροσδόκητο σφάλμα.",
+  "ender.storage.document_write_conflict": "Το έγγραφο έχει αλλάξει. Επαναφορτώστε το και ξαναδοκιμάστε.",
+  "ender.storage.document_exists": "Αυτό το έγγραφο υπάρχει ήδη.",
+  "ender.exception.mapping_invalid": "Η χαρτογράφηση μηνυμάτων σφάλματος χρησιμοποιεί έναν μη έγκυρο τύπο εξαίρεσης.",
+  "ender.messenger.delivery_incomplete": "Το ληφθέν μήνυμα είναι ατελές.",
+  "ender.messenger.delivery_lease_lost": "Αυτός ο καταναλωτής δεν μπορεί πλέον να επεξεργαστεί το μήνυμα.",
+  "ender.messenger.delivery_owner_invalid": "Αυτός ο καταναλωτής δεν μπορεί να ολοκληρώσει το μήνυμα.",
+  "ender.messenger.identifier_incompatible": "Το αποθηκευμένο αναγνωριστικό μηνύματος είναι ασυμβίβαστο με τις ρυθμίσεις της ουράς.",
+  "ender.routing.method_invalid": "Η διαδρομή ορίζει μια μη έγκυρη μέθοδο HTTP.",
+  "ender.session.data_invalid": "Τα δεδομένα συνεδρίας δεν μπορούν να αποθηκευτούν.",
+  "ender.session.expected_revision_invalid": "Η αναθεώρηση της συνόδου πρέπει να είναι θετική.",
+  "ender.session.stored_record_invalid": "Η αποθηκευμένη συνεδρία δεν μπορεί να διαβαστεί.",
+  "ender.storage.connection_incompatible": "Η σύνδεση είναι ασύμβατη με την επιλεγμένη αποθήκευση εγγράφων.",
+  "ender.storage.stored_document_invalid": "Το αποθηκευμένο έγγραφο δεν είναι έγκυρο.",
+  "ender.storage.stored_revision_invalid": "Η αναθεώρηση του αποθηκευμένου εγγράφου είναι άκυρη.",
+  "ender.storage.write_requires_independent_operation": "Η αποθήκευση εγγράφων δεν μπορεί να γράψει σε μια υπάρχουσα πράξη."
+}

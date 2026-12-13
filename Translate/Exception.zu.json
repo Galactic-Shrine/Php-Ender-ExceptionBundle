@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Ukukhanyisa isilinganiso.",
+  "Error.NotFound": "I-resource isicelo ayikeza.",
+  "Error.InvalidArgument": "Umthamo engcono: {name}.",
+  "Error.PermissionDenied": "Ingabe ufuna ukuxhumana lokhu ukunciphisa.",
+  "ender.error.generic": "Ukukhanyisa isilinganiso.",
+  "ender.storage.document_write_conflict": "I-Document has changed. Reload it and retry. I-Document has changed. I-Document has changed. I-Document has changed. I-Document has changed.",
+  "ender.storage.document_exists": "I-Document Ngaphezu kwalokho.",
+  "ender.exception.mapping_invalid": "I-Error Message Mapping usebenzisa i-Invalid Exception type.",
+  "ender.messenger.delivery_incomplete": "I-Message ye-Message ye-Message ye-Message ye-Message ye-Message ye-Message",
+  "ender.messenger.delivery_lease_lost": "I-Consumer ayikeza ku-process the message.",
+  "ender.messenger.delivery_owner_invalid": "Umgangatho ayikwazi ukufumanisa imizuzu.",
+  "ender.messenger.identifier_incompatible": "I-Identifier ye-message ye-Speed kuyinto isikhwama nge-configuration ye-coue.",
+  "ender.routing.method_invalid": "I-route isikhumba isikhumba isikhumba isikhumba isikhumba HTTP.",
+  "ender.session.data_invalid": "I-Session data ayikuthunyelwe.",
+  "ender.session.expected_revision_invalid": "Ukusebenza kwe-Session must be positive.",
+  "ender.session.stored_record_invalid": "I-Save Session ayikuthunyelwa.",
+  "ender.storage.connection_incompatible": "I-connection is incompatible with the selected document storage. I-connection is incompatible with the selected document storage.",
+  "ender.storage.stored_document_invalid": "I-Document isikhumba.",
+  "ender.storage.stored_revision_invalid": "I-Document Revision isikhwama.",
+  "ender.storage.write_requires_independent_operation": "I-Document storage ayikeza ku-writ within a existing operations."
+}

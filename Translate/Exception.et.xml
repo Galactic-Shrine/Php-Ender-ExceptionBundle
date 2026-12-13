@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Tekkis ootamatu viga.</text>
+  <text key="Error.NotFound">Soovitud ressurssi ei leitud.</text>
+  <text key="Error.InvalidArgument">Vigane argument: {name}.</text>
+  <text key="Error.PermissionDenied">Teil ei ole õigust seda toimingut teha.</text>
+  <text key="ender.error.generic">Tekkis ootamatu viga.</text>
+  <text key="ender.storage.document_write_conflict">Dokument on muutunud. Laadi see uuesti ja proovi uuesti.</text>
+  <text key="ender.storage.document_exists">See dokument on juba olemas.</text>
+  <text key="ender.exception.mapping_invalid">Veateate kaardistamine kasutab vigast erandi tüüpi.</text>
+  <text key="ender.messenger.delivery_incomplete">Saadud sõnum ei ole täielik.</text>
+  <text key="ender.messenger.delivery_lease_lost">See tarbija ei saa enam sõnumit töödelda.</text>
+  <text key="ender.messenger.delivery_owner_invalid">See tarbija ei saa sõnumit täita.</text>
+  <text key="ender.messenger.identifier_incompatible">Salvestatud sõnumi identifikaator ei sobi kokku järjekorrakonfiguratsiooniga.</text>
+  <text key="ender.routing.method_invalid">Marsruut määrab vigase HTTP meetodi.</text>
+  <text key="ender.session.data_invalid">Sessiooniandmeid ei saa salvestada.</text>
+  <text key="ender.session.expected_revision_invalid">Sessiooni revisjon peab olema positiivne.</text>
+  <text key="ender.session.stored_record_invalid">Salvestatud seanssi lugemine nurjus.</text>
+  <text key="ender.storage.connection_incompatible">Ühendus ei ühildu valitud dokumendimäluga.</text>
+  <text key="ender.storage.stored_document_invalid">Salvestatud dokument on vigane.</text>
+  <text key="ender.storage.stored_revision_invalid">Salvestatud dokumendi redaktsioon on vigane.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentide salvestamine ei saa olemasoleva toimingu raames kirjutada.</text>
+</translations>

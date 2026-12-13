@@ -9,9 +9,13 @@
  */
 namespace GalacticShrine\Ender\ExceptionBundle;
 
-use GalacticShrine\Ender\ExceptionBundle\Exception\LocalizedException;
+use Composer\InstalledVersions;
 use GalacticShrine\Ender\TextManager\TextManager;
 use GalacticShrine\Ender\TextManager\Exception\TextManagerException;
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
+use GalacticShrine\Translation\Contracts\TranslatableExceptionInterface;
+use GalacticShrine\Translation\Contracts\TranslatableMessage;
+use Throwable;
 
 /**
  * Maintains a translated catalog of public-facing exception messages.
@@ -24,7 +28,9 @@ use GalacticShrine\Ender\TextManager\Exception\TextManagerException;
  */
 final class ExceptionCatalog {
 
-    public const DOMAIN = 'exceptions';
+    public const DOMAIN = ExceptionMessages::DOMAIN;
+    private const FILE_DOMAIN = 'Exception';
+    private const PACKAGE_DOMAIN = 'PublicException';
 
     private readonly TextManager $texts;
 
@@ -33,61 +39,118 @@ final class ExceptionCatalog {
         $this->texts = $texts ?? new TextManager();
     }
 
-    /**
-     * Loads en.json, fr.json or another language from a package-specific
-     * TranslateException directory. Other file formats work via loadFile().
-     * 
-     * Charge en.json, fr.json ou une autre langue à partir d'un répertoire TranslateException spécifique au package.
-     * D'autres formats de fichiers fonctionnent via loadFile().
-     */
+    /** Loads one representation through TextManager. */
     public function loadDirectory(string $directory, string $extension = 'json'): void {
-
-        if (!is_dir($directory) || !is_readable($directory)) {
-
-            throw new TextManagerException(sprintf('Exception translation directory missing: %s', $directory));
+        if (!in_array($extension, ['json', 'xml', 'yaml', 'yml', 'xlf', 'xliff'], true)) {
+            throw TextManagerException::ForPublicMessage('ender.translation.catalogue_format_unsupported',
+                'This catalogue format is unsupported.', sprintf('Unsupported exception translation format: %s', $extension));
         }
+        $this->texts->loadDirectory($directory, self::DOMAIN, $extension, domainAliases: [
+            TextManager::DEFAULT_DOMAIN => self::DOMAIN,
+            self::FILE_DOMAIN => self::DOMAIN,
+            'exception' => self::DOMAIN,
+        ]);
+    }
 
-        if (!in_array($extension, ['json', 'xml', 'xlf', 'xliff'], true)) {
-
-            throw new TextManagerException(sprintf('Unsupported exception translation format: %s', $extension));
+    public static function populate(TextManager $texts, ?string $format = null): void
+    {
+        $format ??= $_SERVER['ENDER_EXCEPTION_CATALOG_FORMAT'] ?? $_ENV['ENDER_EXCEPTION_CATALOG_FORMAT']
+            ?? (getenv('ENDER_EXCEPTION_CATALOG_FORMAT') ?: 'json');
+        $extension = match ($format) {
+            'xliff' => 'xlf',
+            'yml' => 'yaml',
+            default => $format,
+        };
+        if (!in_array($extension, ['json', 'xml', 'yaml', 'xlf'], true)) {
+            throw TextManagerException::ForPublicMessage('ender.translation.catalogue_format_unsupported',
+                'This catalogue format is unsupported.', sprintf('Unsupported exception translation format: %s', $extension));
         }
-
-        $files = scandir($directory);
-
-        if ($files === false) {
-
-            throw new TextManagerException(sprintf('Could not scan exception translations: %s', $directory));
-        }
-
-        $count = 0;
-
-        foreach ($files as $file) {
-
-            if (!preg_match('/\A[a-z]{2}\.' . preg_quote($extension, '/') . '\z/D', $file)) {
-
-                continue;
-            }
-
-            $this->texts->loadFile($directory . DIRECTORY_SEPARATOR . $file, null, self::DOMAIN);
-            ++$count;
-        }
-
-        if ($count === 0) {
-
-            throw new TextManagerException(sprintf('No exception translations found in %s', $directory));
+        $locations = self::locations();
+        $load = static fn (?string $locale): TextManager => self::readCatalogues($locations, $extension, $locale);
+        if (method_exists($texts, 'deferCatalogues')) {
+            $texts->deferCatalogues($load);
+        } else {
+            $texts->merge($load(null));
         }
     }
 
-    public function render(LocalizedException $exception, ?string $language = null): string {
+    /** @return list<string> Catalogue paths through the filename domain. */
+    private static function locations(): array
+    {
+        $locations = [];
+        if (class_exists(InstalledVersions::class)) {
+            $packages = InstalledVersions::getInstalledPackages();
+            sort($packages, SORT_STRING);
+            foreach ($packages as $package) {
+                if (!str_starts_with($package, 'ender/')) {
+                    continue;
+                }
+                $directory = InstalledVersions::getInstallPath($package);
+                if ($directory !== null) {
+                    $prefix = $directory . '/Translate/' . self::PACKAGE_DOMAIN;
+                    if (is_file($prefix . '.en.json')) {
+                        $locations[] = $prefix;
+                    }
+                }
+            }
+        }
+        // The bundle's own messages and older monolithic catalogues keep precedence.
+        $locations[] = __DIR__ . '/Translate/' . self::FILE_DOMAIN;
+        return $locations;
+    }
 
-        $translated = $this->texts->getText(
-            key: $exception->translationKey(),
-            language: $language,
-            domain: self::DOMAIN,
-            parameters: $exception->parameters(),
-        );
+    private static function readCatalogues(array $locations, string $extension, ?string $locale): TextManager
+    {
+        $builtIn = new TextManager();
+        foreach ($locations as $prefix) {
+            $files = $locale === null ? (glob($prefix . '.*.' . $extension) ?: [])
+                : [$prefix . '.' . $locale . '.' . $extension];
+            foreach ($files as $file) {
+                if (!is_file($file)) {
+                    continue;
+                }
+                try {
+                    $builtIn->loadFile($file, domain: self::DOMAIN);
+                } catch (TextManagerException) {
+                    // A broken packaged representation can still fall back to another locale.
+                }
+            }
+        }
+        foreach ($builtIn->all()[self::DOMAIN] ?? [] as $locale => $entries) {
+            foreach ($entries as $key => $value) {
+                $domain = match (true) {
+                    str_starts_with($key, 'ender.http.') => 'http',
+                    str_starts_with($key, 'ender.console.') => 'console',
+                    str_starts_with($key, 'ender.session.') => 'security',
+                    default => null,
+                };
+                if ($domain !== null) {
+                    $builtIn->addText($locale, $key, $value, $domain);
+                }
+            }
+        }
+        return $builtIn;
+    }
 
-        return $translated !== 'Text not found' ? $translated : $this->texts->getText('Error.Generic', $language, self::DOMAIN);
+    public function render(TranslatableExceptionInterface|Throwable $exception, ?string $language = null): string {
+        $message = $exception instanceof TranslatableExceptionInterface
+            ? $exception->GetTranslatableMessage()
+            : ExceptionMessages::FindAttached($exception);
+        $message ??= new TranslatableMessage('Error.Generic', [], ExceptionMessages::GENERIC_FALLBACK, self::DOMAIN);
+        try {
+            $result = $this->texts->getText($message->Key, $language, self::DOMAIN, $message->Parameters);
+            if ($result !== 'Text not found') {
+                return $result;
+            }
+            // Historical users can override the generic key in their directory.
+            $generic = $this->texts->getText('Error.Generic', $language, self::DOMAIN);
+            if ($generic !== 'Text not found') {
+                return $generic;
+            }
+        } catch (Throwable) {
+            // Do not turn a translation failure into a second public error.
+        }
+        return $message->Fallback === '' ? ExceptionMessages::GENERIC_FALLBACK : $message->Render();
     }
 
     public function manager(): TextManager {

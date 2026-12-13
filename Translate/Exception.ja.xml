@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">予期しないエラーが発生しました。</text>
+  <text key="Error.NotFound">要求されたリソースが見つかりませんでした。</text>
+  <text key="Error.InvalidArgument">無効な引数です: {name}。</text>
+  <text key="Error.PermissionDenied">このアクションを実行する権限はありません。</text>
+  <text key="ender.error.generic">予期しないエラーが発生しました。</text>
+  <text key="ender.storage.document_write_conflict">ドキュメントが変更されました。リロードして再試行します。</text>
+  <text key="ender.storage.document_exists">このドキュメントは既に存在しています。</text>
+  <text key="ender.exception.mapping_invalid">エラーメッセージマッピングは、無効な例外タイプを使用します。</text>
+  <text key="ender.messenger.delivery_incomplete">受信したメッセージは不完全です。</text>
+  <text key="ender.messenger.delivery_lease_lost">この消費者は、もはやメッセージを処理することができません。</text>
+  <text key="ender.messenger.delivery_owner_invalid">この消費者は、メッセージが完成できません。</text>
+  <text key="ender.messenger.identifier_incompatible">保存されたメッセージ識別子は、キュー構成と互換性がありません。</text>
+  <text key="ender.routing.method_invalid">ルートは無効なHTTPメソッドを指定します。</text>
+  <text key="ender.session.data_invalid">セッションデータは保存できません。</text>
+  <text key="ender.session.expected_revision_invalid">セッションのリビジョンは肯定的でなければなりません。</text>
+  <text key="ender.session.stored_record_invalid">保存されたセッションは読み込めません。</text>
+  <text key="ender.storage.connection_incompatible">接続は、選択したドキュメントストレージと互換性がありません。</text>
+  <text key="ender.storage.stored_document_invalid">保存された文書は無効です。</text>
+  <text key="ender.storage.stored_revision_invalid">保存された文書のリビジョンは無効です。</text>
+  <text key="ender.storage.write_requires_independent_operation">既存の運用内での文書保存はできません。</text>
+</translations>

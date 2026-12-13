@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Notika negaidīta kļūda.",
+  "Error.NotFound": "Pieprasītais resurss netika atrasts.",
+  "Error.InvalidArgument": "Nederīgs arguments: {name}.",
+  "Error.PermissionDenied": "Jums nav atļauju veikt šo darbību.",
+  "ender.error.generic": "Notika negaidīta kļūda.",
+  "ender.storage.document_write_conflict": "Dokuments ir mainījies. Pārlādēt to un vēlreiz mēģināt.",
+  "ender.storage.document_exists": "Šis dokuments jau pastāv.",
+  "ender.exception.mapping_invalid": "Kļūdas ziņojuma kartēšana izmanto nederīgu izņēmumu tipu.",
+  "ender.messenger.delivery_incomplete": "Saņemtā vēsts ir nepilnīga.",
+  "ender.messenger.delivery_lease_lost": "Šis patērētājs vairs nevar apstrādāt šo vēstījumu.",
+  "ender.messenger.delivery_owner_invalid": "Šis patērētājs nevar pabeigt šo vēstījumu.",
+  "ender.messenger.identifier_incompatible": "Saglabātais ziņojuma identifikators nav savietojams ar rindas konfigurāciju.",
+  "ender.routing.method_invalid": "Maršruts norāda nederīgu HTTP metodi.",
+  "ender.session.data_invalid": "Neizdevās saglabāt sesijas datus.",
+  "ender.session.expected_revision_invalid": "Sesijas pārskatīšanai jābūt pozitīvai.",
+  "ender.session.stored_record_invalid": "Nevar nolasīt saglabāto sesiju.",
+  "ender.storage.connection_incompatible": "Savienojums nav savienojams ar izvēlēto dokumentu glabātuvi.",
+  "ender.storage.stored_document_invalid": "Saglabātais dokuments nav derīgs.",
+  "ender.storage.stored_revision_invalid": "Saglabātā dokumenta pārskatīšana nav derīga.",
+  "ender.storage.write_requires_independent_operation": "Dokumentu glabāšana nevar rakstīt esošas darbības laikā."
+}

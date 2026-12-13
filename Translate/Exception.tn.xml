@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">O nama</text>
+  <text key="Error.NotFound">O nama o nama.</text>
+  <text key="Error.InvalidArgument">O nama: {name}.</text>
+  <text key="Error.PermissionDenied">Mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo.</text>
+  <text key="ender.error.generic">O nama</text>
+  <text key="ender.storage.document_write_conflict">O nama go go go go go go go go go go.</text>
+  <text key="ender.storage.document_exists">O nama</text>
+  <text key="ender.exception.mapping_invalid">O nama go go go go go go go go.</text>
+  <text key="ender.messenger.delivery_incomplete">O nama o nama.</text>
+  <text key="ender.messenger.delivery_lease_lost">O nama o nama o nama o nama.</text>
+  <text key="ender.messenger.delivery_owner_invalid">O nama o nama o nama o nama.</text>
+  <text key="ender.messenger.identifier_incompatible">O nama o nama o nama o nama o nama</text>
+  <text key="ender.routing.method_invalid">O nama o nama o nama o nama o nama o nama.</text>
+  <text key="ender.session.data_invalid">O nama o nama o nama</text>
+  <text key="ender.session.expected_revision_invalid">O nama o nama o nama</text>
+  <text key="ender.session.stored_record_invalid">O nama go go go go go go go go go.</text>
+  <text key="ender.storage.connection_incompatible">O nama o nama o nama.</text>
+  <text key="ender.storage.stored_document_invalid">O nama o nama.</text>
+  <text key="ender.storage.stored_revision_invalid">O nama o nama o nama o nama</text>
+  <text key="ender.storage.write_requires_independent_operation">O nama ya dokumane mo mo mo mo mo mo mo mo mo mo mo mo mo.</text>
+</translations>

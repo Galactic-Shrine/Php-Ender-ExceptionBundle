@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Tapahtui odottamaton virhe.",
+  "Error.NotFound": "Pyydettyä resurssia ei löytynyt.",
+  "Error.InvalidArgument": "Virheellinen argumentti: {name}.",
+  "Error.PermissionDenied": "Sinulla ei ole lupaa suorittaa tätä toimenpidettä.",
+  "ender.error.generic": "Tapahtui odottamaton virhe.",
+  "ender.storage.document_write_conflict": "Lataa se uudelleen ja yritä uudelleen.",
+  "ender.storage.document_exists": "Tämä asiakirja on jo olemassa.",
+  "ender.exception.mapping_invalid": "Virheviestien kartoitus käyttää virheellinen poikkeustyyppiä.",
+  "ender.messenger.delivery_incomplete": "Vastaanotettu viesti ei ole täydellinen.",
+  "ender.messenger.delivery_lease_lost": "Kuluttaja ei voi enää käsitellä viestiä.",
+  "ender.messenger.delivery_owner_invalid": "Tämä kuluttaja ei voi täydentää viestiä.",
+  "ender.messenger.identifier_incompatible": "Tallennetun viestin tunniste on yhteensopimaton jonotuksen kanssa.",
+  "ender.routing.method_invalid": "Reitti määrittää virheellisen HTTP-menetelmän.",
+  "ender.session.data_invalid": "Istunnon tietoja ei voi tallentaa.",
+  "ender.session.expected_revision_invalid": "Istunnon tarkistuksen on oltava myönteinen.",
+  "ender.session.stored_record_invalid": "Tallennettua istuntoa ei voitu lukea.",
+  "ender.storage.connection_incompatible": "Yhteys ei ole yhteensopiva valitun asiakirjavaraston kanssa.",
+  "ender.storage.stored_document_invalid": "Tallennettu asiakirja on virheellinen.",
+  "ender.storage.stored_revision_invalid": "Tallennetun asiakirjan versio on virheellinen.",
+  "ender.storage.write_requires_independent_operation": "Asiakirjan tallennus ei voi kirjoittaa olemassa olevan toiminnon sisällä."
+}

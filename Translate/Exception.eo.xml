@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">neatendita eraro okazis.</text>
+  <text key="Error.NotFound">La petita rimedo ne estis trovita.</text>
+  <text key="Error.InvalidArgument">Invalida argumento: {name}.</text>
+  <text key="Error.PermissionDenied">Vi ne havas permeson plenumi tiun agon.</text>
+  <text key="ender.error.generic">neatendita eraro okazis.</text>
+  <text key="ender.storage.document_write_conflict">La dokumento ŝanĝiĝis. Reload ĝi kaj reiro.</text>
+  <text key="ender.storage.document_exists">Tiu dokumento jam ekzistas.</text>
+  <text key="ender.exception.mapping_invalid">La erarmesaĝo uzas malvalidan esceptospecon.</text>
+  <text key="ender.messenger.delivery_incomplete">La ricevita mesaĝo estas nekompleta.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ĉi tiu konsumanto ne plu povas prilabori la mesaĝon.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ĉi tiu konsumanto ne povas kompletigi la mesaĝon.</text>
+  <text key="ender.messenger.identifier_incompatible">La stokita mesaĝidentigilo estas malkongrua kun la atendokonfiguracio.</text>
+  <text key="ender.routing.method_invalid">La itinero precizigas malvalidan HTTP-metodon.</text>
+  <text key="ender.session.data_invalid">La sesiodatenoj ne povas esti savitaj.</text>
+  <text key="ender.session.expected_revision_invalid">La revizio de la sesio devas esti pozitiva.</text>
+  <text key="ender.session.stored_record_invalid">La savita sesio ne povus esti legata.</text>
+  <text key="ender.storage.connection_incompatible">La ligo estas malkongrua kun la elektita dokumentstokado.</text>
+  <text key="ender.storage.stored_document_invalid">La savita dokumento estas malvalida.</text>
+  <text key="ender.storage.stored_revision_invalid">La savita dokumento revizio estas malvalida.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumenta stokado ne povas skribi ene de ekzistanta operacio.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "ທີ່ບໍ່ຈໍາກັດໄດ້ເຮັດວຽກຮ່ວມກັບທ່ານ.",
+  "Error.NotFound": "ການບໍລິການທີ່ຕ້ອງການບໍ່ໄດ້ຮັບການຊອກຫາ.",
+  "Error.InvalidArgument": "ຄວາມຄິດເຫັນທີ່ Invalid: {name}.",
+  "Error.PermissionDenied": "ທ່ານຈະບໍ່ມີ permission to perform this action.",
+  "ender.error.generic": "ທີ່ບໍ່ຈໍາກັດໄດ້ເຮັດວຽກຮ່ວມກັບທ່ານ.",
+  "ender.storage.document_write_conflict": "ຮູບພາບ ສໍາ ລັບ Reload it and retry",
+  "ender.storage.document_exists": "ໃນປັດຈຸບັນ, ຂໍ້ມູນນີ້ໄດ້ຖືກສ້າງຕັ້ງຂຶ້ນ.",
+  "ender.exception.mapping_invalid": "ການ mapping ຄວາມຜິດຊອບ ມີການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້.",
+  "ender.messenger.delivery_incomplete": "ຄວາມຄິດເຫັນທີ່ໄດ້ຮັບແມ່ນ incomplete.",
+  "ender.messenger.delivery_lease_lost": "ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້.",
+  "ender.messenger.delivery_owner_invalid": "ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້ການນໍາໃຊ້.",
+  "ender.messenger.identifier_incompatible": "ລະຫັດ QR ແມ່ນ incompatible with the cheue configuration.",
+  "ender.routing.method_invalid": "ການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມ HTTP.",
+  "ender.session.data_invalid": "ຂໍ້ມູນຂອງ session ແມ່ນບໍ່ສາມາດບັນລຸ.",
+  "ender.session.expected_revision_invalid": "ການທົບທວນຄືນຂອງ session ຈະມີປະສິດທິພາບ.",
+  "ender.session.stored_record_invalid": "ການເດີນທາງທີ່ດີເລີດຈະບໍ່ໄດ້ຖືກນໍາໃຊ້ໄດ້.",
+  "ender.storage.connection_incompatible": "ການເຊື່ອມຕໍ່ແມ່ນ incompatible with the selected document storage.",
+  "ender.storage.stored_document_invalid": "ຮູບພາບ ສໍາ ລັບ ສັດ ລ້ຽງ ສໍາ ລັບ ສັດ ລ້ຽງ",
+  "ender.storage.stored_revision_invalid": "ການທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບທົດສອບ.",
+  "ender.storage.write_requires_independent_operation": "ການບໍລິການການການບໍລິການການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການ"
+}

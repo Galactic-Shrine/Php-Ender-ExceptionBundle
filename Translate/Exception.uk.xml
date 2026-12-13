@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Несподівалась помилка.</text>
+  <text key="Error.NotFound">Не знайдено запитаний ресурс.</text>
+  <text key="Error.InvalidArgument">Неточний аргумент: {name}.</text>
+  <text key="Error.PermissionDenied">Ви не маєте дозволу на виконання цієї дії.</text>
+  <text key="ender.error.generic">Несподівалась помилка.</text>
+  <text key="ender.storage.document_write_conflict">У документі змінено. Перезавантажити його і птиця.</text>
+  <text key="ender.storage.document_exists">Цей документ вже існує.</text>
+  <text key="ender.exception.mapping_invalid">Картування повідомлень про помилку використовує недійсний тип винятків.</text>
+  <text key="ender.messenger.delivery_incomplete">Надіслане повідомлення неповне.</text>
+  <text key="ender.messenger.delivery_lease_lost">Цей споживач не може обробляти повідомлення.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Цей споживач не може завершити повідомлення.</text>
+  <text key="ender.messenger.identifier_incompatible">Визначальник збережених повідомлень не сумісний з конфігурацією черги.</text>
+  <text key="ender.routing.method_invalid">Маршрут визначає недійсний метод HTTP.</text>
+  <text key="ender.session.data_invalid">Дані сеансу не можуть бути збережені.</text>
+  <text key="ender.session.expected_revision_invalid">Ревізія сеансу повинна бути позитивним.</text>
+  <text key="ender.session.stored_record_invalid">Не можна прочитати збережені сеанси.</text>
+  <text key="ender.storage.connection_incompatible">З&#x27;єднання несумісне з вибраним сховищем документів.</text>
+  <text key="ender.storage.stored_document_invalid">Збережений документ недійсним.</text>
+  <text key="ender.storage.stored_revision_invalid">Збережений документ недійсним.</text>
+  <text key="ender.storage.write_requires_independent_operation">Зберігання документів не може писати в межах існуючої операції.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Անհավանական սխալ է կատարվել.",
+  "Error.NotFound": "Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն:",
+  "Error.InvalidArgument": "Անհավատական բառը: {name}.",
+  "Error.PermissionDenied": "Դուք չեք թույլ տալիս կատարել այս գործունեությունը.",
+  "ender.error.generic": "Անհավանական սխալ է կատարվել.",
+  "ender.storage.document_write_conflict": "Գրքերը փոխվել են. վերցրեք եւ վերցրեք.",
+  "ender.storage.document_exists": "Այս գիրքը արդեն կա.",
+  "ender.exception.mapping_invalid": "Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.",
+  "ender.messenger.delivery_incomplete": "Հրատարակված հաղորդագրությունը անպայման է.",
+  "ender.messenger.delivery_lease_lost": "Այս հաճախորդը այլեւս չի կարող գործել հաղորդագրությունը:",
+  "ender.messenger.delivery_owner_invalid": "Այս հաճախորդը չի կարող ավելացնել հաղորդագրությունը:",
+  "ender.messenger.identifier_incompatible": "Հրատարակված հաղորդագրության ID-ը չպետք է համաձայն լինի սարքավորման հետ:",
+  "ender.routing.method_invalid": "Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.",
+  "ender.session.data_invalid": "Հրատարակման տվյալները չպետք է պահանջվի.",
+  "ender.session.expected_revision_invalid": "Կրթության արդյունքները պետք է լինեն բարի.",
+  "ender.session.stored_record_invalid": "Հաղթված սենյակը չի կարելի կարդալ.",
+  "ender.storage.connection_incompatible": "Հիմնական հոդված՝ Համագործակցությունը չպետք է համաձայն լինի ընտրված բուժման հետ։",
+  "ender.storage.stored_document_invalid": "Հրատարակված տվյալները անպայման են.",
+  "ender.storage.stored_revision_invalid": "Հրատարակված տվյալների վերականգնությունը անպայման է:",
+  "ender.storage.write_requires_independent_operation": "Գրքերի հեղափոխությունը չի կարելի գրել մանրամասների ներսում։"
+}

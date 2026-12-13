@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">En uventet feil oppstod.</text>
+  <text key="Error.NotFound">Den ønskede ressursen ble ikke funnet.</text>
+  <text key="Error.InvalidArgument">Ugyldig argument: {name}.</text>
+  <text key="Error.PermissionDenied">Du har ikke tillatelse til å utføre denne handlingen.</text>
+  <text key="ender.error.generic">En uventet feil oppstod.</text>
+  <text key="ender.storage.document_write_conflict">Dokumentet har endret seg. Last det på nytt og prøv igjen.</text>
+  <text key="ender.storage.document_exists">Dette dokumentet eksisterer allerede.</text>
+  <text key="ender.exception.mapping_invalid">Feilmeldingskartleggingen bruker en ugyldig unntakstype.</text>
+  <text key="ender.messenger.delivery_incomplete">Den mottatte meldingen er ufullstendig.</text>
+  <text key="ender.messenger.delivery_lease_lost">Forbrukeren kan ikke lenger behandle budskapet.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Forbrukeren kan ikke fullføre budskapet.</text>
+  <text key="ender.messenger.identifier_incompatible">Den lagrede meldingsidentifikatoren er ikke kompatibel med køkonfigurasjonen.</text>
+  <text key="ender.routing.method_invalid">Ruten angir en ugyldig HTTP-metode.</text>
+  <text key="ender.session.data_invalid">Sesjonsdataene kan ikke lagres.</text>
+  <text key="ender.session.expected_revision_invalid">Sesjonsrevisjonen må være positiv.</text>
+  <text key="ender.session.stored_record_invalid">Den lagrede sesjonen kunne ikke leses.</text>
+  <text key="ender.storage.connection_incompatible">Tilkoblingen er inkompatibel med det valgte dokumentlageret.</text>
+  <text key="ender.storage.stored_document_invalid">Det lagrede dokumentet er ugyldig.</text>
+  <text key="ender.storage.stored_revision_invalid">Den lagrede dokumentrevisjonen er ugyldig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentlagring kan ikke skrive innenfor en eksisterende operasjon.</text>
+</translations>

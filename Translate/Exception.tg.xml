@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="Error.Generic">Хатои ғайричашмдошт рух дод.</text>
+  <text key="Error.NotFound">Манбаи дархостшуда ёфт нашуд.</text>
+  <text key="Error.InvalidArgument">Аргументи нодуруст: {name}.</text>
+  <text key="Error.PermissionDenied">Шумо барои иҷрои ин амал иҷозат надоред.</text>
+  <text key="ender.error.generic">Хатои ғайричашмдошт рух дод.</text>
+  <text key="ender.storage.document_write_conflict">Ҳуҷҷат тағйир ёфтааст. Онро аз нав бор кунед ва такрор кунед.</text>
+  <text key="ender.storage.document_exists">Ин ҳуҷҷат аллакай вуҷуд дорад.</text>
+  <text key="ender.messenger.delivery_incomplete">Паёми қабулшуда нопурра аст.</text>
+  <text key="ender.routing.method_invalid">Дар масир усули нодурусти HTTP нишон дода шудааст.</text>
+  <text key="ender.session.data_invalid">Маълумоти сеансро захира кардан имкон надорад.</text>
+  <text key="ender.session.stored_record_invalid">Хондани сеанси захирашуда муяссар нашуд.</text>
+  <text key="ender.storage.stored_document_invalid">Ҳуҷҷати захирашуда нодуруст аст.</text>
+  <text key="ender.storage.stored_revision_invalid">Нусхаи ҳуҷҷати захирашуда нодуруст аст.</text>
+</translations>

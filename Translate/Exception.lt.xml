@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Įvyko netikėta klaida.</text>
+  <text key="Error.NotFound">Prašomas resursas nerastas.</text>
+  <text key="Error.InvalidArgument">Klaidingas argumentas: {name}.</text>
+  <text key="Error.PermissionDenied">Jūs neturite leidimo atlikti šį veiksmą.</text>
+  <text key="ender.error.generic">Įvyko netikėta klaida.</text>
+  <text key="ender.storage.document_write_conflict">@ info: whatsthis</text>
+  <text key="ender.storage.document_exists">Dokumentas jau egzistuoja.</text>
+  <text key="ender.exception.mapping_invalid">Klaidų pranešimo kartografavimui naudojamas netinkamas išimties tipas.</text>
+  <text key="ender.messenger.delivery_incomplete">Gaunamas pranešimas yra neišsamus.</text>
+  <text key="ender.messenger.delivery_lease_lost">Vartotojas nebegali apdoroti šios žinios.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Vartotojas negali užpildyti šios žinutės.</text>
+  <text key="ender.messenger.identifier_incompatible">Saugomas pranešimo identifikatorius nesuderinamas su eilės konfigūracija.</text>
+  <text key="ender.routing.method_invalid">Maršrutas nurodo neteisingą HTTP metodą.</text>
+  <text key="ender.session.data_invalid">Seanso duomenų įrašyti negalima.</text>
+  <text key="ender.session.expected_revision_invalid">Sesijos persvarstymas turi būti teigiamas.</text>
+  <text key="ender.session.stored_record_invalid">@ info: whatsthis</text>
+  <text key="ender.storage.connection_incompatible">Jungtis nesuderinama su pasirinkta dokumentų saugojimo.</text>
+  <text key="ender.storage.stored_document_invalid">Saugomas dokumentas yra neteisingas.</text>
+  <text key="ender.storage.stored_revision_invalid">@ info: whatsthis</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentų saugojimas negali būti įrašytas esamoje operacijoje.</text>
+</translations>

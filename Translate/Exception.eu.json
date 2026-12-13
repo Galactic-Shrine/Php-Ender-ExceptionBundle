@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Ustekabeko errore bat gertatu da.",
+  "Error.NotFound": "Eskatutako baliabidea ez da aurkitu.",
+  "Error.InvalidArgument": "Argumentu baliogabea: {name}.",
+  "Error.PermissionDenied": "Ez duzu ekintza hau egiteko baimenik.",
+  "ender.error.generic": "Ustekabeko errore bat gertatu da.",
+  "ender.storage.document_write_conflict": "Dokumentua aldatu egin da. Berriro kargatu eta berriro saiatu.",
+  "ender.storage.document_exists": "Dokumentu hau badago lehendik ere.",
+  "ender.exception.mapping_invalid": "Errore-mezuen mapak salbuespen mota baliogabea erabiltzen du.",
+  "ender.messenger.delivery_incomplete": "Jasotako mezua osatu gabe dago.",
+  "ender.messenger.delivery_lease_lost": "Kontsumitzaile honek ezin du mezua prozesatu.",
+  "ender.messenger.delivery_owner_invalid": "Kontsumitzaile honek ezin du mezua bete.",
+  "ender.messenger.identifier_incompatible": "Gordetako mezuen identifikatzailea ez da bateragarria ilararen konfigurazioarekin.",
+  "ender.routing.method_invalid": "Bideak HTTP metodo baliogabea zehazten du.",
+  "ender.session.data_invalid": "Saioko datuak ezin dira gorde.",
+  "ender.session.expected_revision_invalid": "Saioaren berrikuspena positiboa izan behar du.",
+  "ender.session.stored_record_invalid": "Gordetako saioa ezin izan da irakurri.",
+  "ender.storage.connection_incompatible": "Konexioa ez da bateragarria hautatutako dokumentuaren biltegiarekin.",
+  "ender.storage.stored_document_invalid": "Gordetako dokumentua ez da baliozkoa.",
+  "ender.storage.stored_revision_invalid": "Gordetako dokumentuaren berrikuspena ez da baliozkoa.",
+  "ender.storage.write_requires_independent_operation": "Dokumentuen biltegiak ezin du lehendik dagoen eragiketa batean idatzi."
+}

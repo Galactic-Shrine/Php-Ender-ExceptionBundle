@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "U ndesh një gabim i papritur.",
+  "Error.NotFound": "Nuk u gjet burimi i kërkuar.",
+  "Error.InvalidArgument": "Argument i pavlefshëm: {name}.",
+  "Error.PermissionDenied": "Nuk keni leje për të kryer këtë veprim.",
+  "ender.error.generic": "U ndesh një gabim i papritur.",
+  "ender.storage.document_write_conflict": "Dokumenti ka ndryshuar. Rilexo dhe riprovo.",
+  "ender.storage.document_exists": "Ky dokument ekziston.",
+  "ender.exception.mapping_invalid": "Kodifikimi i gabimit të mesazhit përdor një lloj përjashtimi të pavlefshëm.",
+  "ender.messenger.delivery_incomplete": "Mesazhi i marrë nuk është i plotë.",
+  "ender.messenger.delivery_lease_lost": "Ky konsumator nuk mund ta përpunojë më mesazhin.",
+  "ender.messenger.delivery_owner_invalid": "Ky konsumator nuk mund ta përfundojë mesazhin.",
+  "ender.messenger.identifier_incompatible": "Njohësi i mesazheve të ruajtur nuk është në përputhje me konfigurimin e rradhës.",
+  "ender.routing.method_invalid": "Rruga përcakton një metodë të pavlefshme HTTP.",
+  "ender.session.data_invalid": "Të dhënat e seancës nuk mund të ruhen.",
+  "ender.session.expected_revision_invalid": "revizioni i seancës duhet të jetë pozitiv.",
+  "ender.session.stored_record_invalid": "Seanca e ruajtur nuk mund të lexohet.",
+  "ender.storage.connection_incompatible": "Lidhja është e papërputhshme me arkivin e zgjedhur.",
+  "ender.storage.stored_document_invalid": "Dokumenti i ruajtur është i pavlefshëm.",
+  "ender.storage.stored_revision_invalid": "revizioni është i pavlefshëm.",
+  "ender.storage.write_requires_independent_operation": "Arkivi i dokumentit nuk mund të shkruajë brenda një operacioni ekzistues."
+}

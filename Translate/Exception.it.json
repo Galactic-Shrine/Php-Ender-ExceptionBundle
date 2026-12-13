@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Si è verificato un errore imprevisto.",
+  "Error.NotFound": "La risorsa richiesta non è stata trovata.",
+  "Error.InvalidArgument": "Argomento non valido: {name}.",
+  "Error.PermissionDenied": "Non hai il permesso di eseguire questa azione.",
+  "ender.error.generic": "Si è verificato un errore imprevisto.",
+  "ender.storage.document_write_conflict": "Il documento è cambiato. Ricaricalo e riprovare.",
+  "ender.storage.document_exists": "Questo documento esiste già.",
+  "ender.exception.mapping_invalid": "La mappatura dei messaggi di errore utilizza un tipo di eccezione non valido.",
+  "ender.messenger.delivery_incomplete": "Il messaggio ricevuto è incompleto.",
+  "ender.messenger.delivery_lease_lost": "Questo consumatore non può più elaborare il messaggio.",
+  "ender.messenger.delivery_owner_invalid": "Questo consumatore non può completare il messaggio.",
+  "ender.messenger.identifier_incompatible": "L'identificativo del messaggio memorizzato è incompatibile con la configurazione della coda.",
+  "ender.routing.method_invalid": "Il percorso specifica un metodo HTTP non valido.",
+  "ender.session.data_invalid": "I dati di sessione non possono essere salvati.",
+  "ender.session.expected_revision_invalid": "La revisione della sessione deve essere positiva.",
+  "ender.session.stored_record_invalid": "La sessione salvata non poteva essere letta.",
+  "ender.storage.connection_incompatible": "La connessione è incompatibile con l'archiviazione del documento selezionato.",
+  "ender.storage.stored_document_invalid": "Il documento salvato non è valido.",
+  "ender.storage.stored_revision_invalid": "La revisione del documento salvato non è valida.",
+  "ender.storage.write_requires_independent_operation": "L'archiviazione dei documenti non può scrivere all'interno di un'operazione esistente."
+}

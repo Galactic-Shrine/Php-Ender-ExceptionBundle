@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ.</text>
+  <text key="Error.NotFound">Ti o dara julọ ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="Error.InvalidArgument">Ti o dara julọ: {name}.</text>
+  <text key="Error.PermissionDenied">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.error.generic">Ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ ọpọlọpọ.</text>
+  <text key="ender.storage.document_write_conflict">Iṣakoso ni iṣakoso. iṣakoso ni iṣakoso ati iṣakoso.</text>
+  <text key="ender.storage.document_exists">O ni akọsilẹ ni akọsilẹ.</text>
+  <text key="ender.exception.mapping_invalid">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.messenger.delivery_incomplete">Iṣakoso ti o ti wa ni ibamu.</text>
+  <text key="ender.messenger.delivery_lease_lost">O ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.messenger.delivery_owner_invalid">O ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.messenger.identifier_incompatible">Iṣakoso iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.routing.method_invalid">Lẹhin ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.session.data_invalid">Ti o ba ti awọn data ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.session.expected_revision_invalid">Iṣakoso ti iṣakoso ti o ti wa ni ibamu.</text>
+  <text key="ender.session.stored_record_invalid">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.storage.connection_incompatible">Iṣakoso ti a ti wa ni iṣakoso pẹlu awọn iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.storage.stored_document_invalid">Iṣakoso awọn dokọkọ ti wa ni ife.</text>
+  <text key="ender.storage.stored_revision_invalid">Iṣakoso awọn akọkọ ti awọn akọkọ ti wa ni ibamu.</text>
+  <text key="ender.storage.write_requires_independent_operation">Iṣakoso awọn ọja ti awọn dokumọ ti o ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko.</text>
+</translations>

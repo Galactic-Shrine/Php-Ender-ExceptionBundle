@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Prišlo je do nepričakovane napake.</text>
+  <text key="Error.NotFound">Zahtevani vir ni bil najden.</text>
+  <text key="Error.InvalidArgument">Neveljaven argument: {name}.</text>
+  <text key="Error.PermissionDenied">Nimate dovoljenja za to dejanje.</text>
+  <text key="ender.error.generic">Prišlo je do nepričakovane napake.</text>
+  <text key="ender.storage.document_write_conflict">Dokument se je spremenil. Ponovno ga naložite in poskusite znova.</text>
+  <text key="ender.storage.document_exists">Ta dokument že obstaja.</text>
+  <text key="ender.exception.mapping_invalid">Kartiranje sporočila o napaki uporablja neveljavno vrsto izjeme.</text>
+  <text key="ender.messenger.delivery_incomplete">Prejeto sporočilo je nepopolno.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ta potrošnik ne more več obdelati sporočila.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ta potrošnik ne more izpolniti sporočila.</text>
+  <text key="ender.messenger.identifier_incompatible">Shranjen identifikator sporočila je nezdružljiv s konfiguracijo vrste.</text>
+  <text key="ender.routing.method_invalid">Trasa določa neveljavno metodo HTTP.</text>
+  <text key="ender.session.data_invalid">Podatki o seji ne morejo biti shranjeni.</text>
+  <text key="ender.session.expected_revision_invalid">Revizija seje mora biti pozitivna.</text>
+  <text key="ender.session.stored_record_invalid">Shranjene seje ni bilo moč prebrati.</text>
+  <text key="ender.storage.connection_incompatible">Povezava ni združljiva z izbranim shranjevanjem dokumentov.</text>
+  <text key="ender.storage.stored_document_invalid">Shranjen dokument je neveljaven.</text>
+  <text key="ender.storage.stored_revision_invalid">Revizija shranjenega dokumenta je neveljavna.</text>
+  <text key="ender.storage.write_requires_independent_operation">Shranjevanje dokumentov ne more pisati v okviru obstoječe operacije.</text>
+</translations>

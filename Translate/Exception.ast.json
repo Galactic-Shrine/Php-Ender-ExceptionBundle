@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Un error inesperáu tuvo llugar.",
+  "Error.NotFound": "La fonte solicitada nun foi atopada.",
+  "Error.InvalidArgument": "Argumentu Invalid: {name}.",
+  "Error.PermissionDenied": "La intención ye que nun se lleve a la práctica d'esta acción.",
+  "ender.error.generic": "Un error inesperáu tuvo llugar.",
+  "ender.storage.document_write_conflict": "El documentu foi modificáu. Reload y retire.",
+  "ender.storage.document_exists": "El documentu yá esiste.",
+  "ender.exception.mapping_invalid": "El mapa de mensaxe d'error utiliza un tipu d'excepción invalida.",
+  "ender.messenger.delivery_incomplete": "El mensaxe recibíu ye incompletu.",
+  "ender.messenger.delivery_lease_lost": "El consumidor nun puede más procesar la mensaxe.",
+  "ender.messenger.delivery_owner_invalid": "El consumidor nun puede completar la mensaxe.",
+  "ender.messenger.identifier_incompatible": "El identificador de mensaxes almacenáu ye incompatible cola configuración de la cueva.",
+  "ender.routing.method_invalid": "La ruta especifica un método HTTP inadecuáu.",
+  "ender.session.data_invalid": "Los datos de la sesión nun pueden ser salvados.",
+  "ender.session.expected_revision_invalid": "La revisión de la sesión debe ser positiva.",
+  "ender.session.stored_record_invalid": "La sesión salvada nun pudo ser escoyida.",
+  "ender.storage.connection_incompatible": "La conexión ye incompatible col almacenamientu del documentu escollíu.",
+  "ender.storage.stored_document_invalid": "El documentu salváu ye invalida.",
+  "ender.storage.stored_revision_invalid": "La revisión del documentu salváu ye invalida.",
+  "ender.storage.write_requires_independent_operation": "El archivu de documentos nun puede escribir dientro d'una operación existente."
+}

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Случи се неочаквана грешка.",
+  "Error.NotFound": "Поисканият ресурс не беше намерен.",
+  "Error.InvalidArgument": "Невалиден аргумент: {name}.",
+  "Error.PermissionDenied": "Нямате разрешение да извършите това действие.",
+  "ender.error.generic": "Случи се неочаквана грешка.",
+  "ender.storage.document_write_conflict": "Документът се промени, презареди го и опитай пак.",
+  "ender.storage.document_exists": "Този документ вече съществува.",
+  "ender.exception.mapping_invalid": "Картиране на съобщението за грешка използва невалиден вид изключение.",
+  "ender.messenger.delivery_incomplete": "Полученото съобщение е непълно.",
+  "ender.messenger.delivery_lease_lost": "Този потребител вече не може да обработва съобщението.",
+  "ender.messenger.delivery_owner_invalid": "Потребителят не може да завърши съобщението.",
+  "ender.messenger.identifier_incompatible": "Идентификационен код на съхраняваното съобщение е несъвместим с конфигурацията на опашката.",
+  "ender.routing.method_invalid": "Маршрутът определя невалиден метод на HTTP.",
+  "ender.session.data_invalid": "Данните от сесията не могат да бъдат записани.",
+  "ender.session.expected_revision_invalid": "Преразглеждането на сесията трябва да бъде положително.",
+  "ender.session.stored_record_invalid": "Записът на сесията не може да бъде прочетен.",
+  "ender.storage.connection_incompatible": "Връзката е несъвместима с избраното съхранение на документи.",
+  "ender.storage.stored_document_invalid": "Запазеният документ е невалиден.",
+  "ender.storage.stored_revision_invalid": "Прегледът на записания документ е невалиден.",
+  "ender.storage.write_requires_independent_operation": "Съхранението на документи не може да се записва в рамките на съществуваща операция."
+}

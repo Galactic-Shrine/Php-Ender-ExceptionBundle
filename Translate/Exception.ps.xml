@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">د غیرمنتظره غلطی رخ دی.</text>
+  <text key="Error.NotFound">د درخواست شوي منبع نه پایاشته.</text>
+  <text key="Error.InvalidArgument">د انګلیټ استدلال: {name}.</text>
+  <text key="Error.PermissionDenied">تاسو د دې عمل انجام د اجازه نه لري.</text>
+  <text key="ender.error.generic">د غیرمنتظره غلطی رخ دی.</text>
+  <text key="ender.storage.document_write_conflict">د اسناد بدلون شوي دي. دا لوړه کړئ او لوړه کړئ.</text>
+  <text key="ender.storage.document_exists">د دې سند په حال کې موجود دي.</text>
+  <text key="ender.exception.mapping_invalid">د خطا پیژندې کارپوریشن یو غیر فعال استثنا ډول کارول.</text>
+  <text key="ender.messenger.delivery_incomplete">د دریافت پیغام نامکمل دی.</text>
+  <text key="ender.messenger.delivery_lease_lost">دا مصرف کننده د پیژندل کولو لپاره د پیژندل کولو لپاره کولی شي.</text>
+  <text key="ender.messenger.delivery_owner_invalid">دا مصرف کننده د پیغام بشپړ نه کوي.</text>
+  <text key="ender.messenger.identifier_incompatible">د ذخیره شوي پیغام شناسې سره د چڼاسکې جوړښت غیر متوافق دی.</text>
+  <text key="ender.routing.method_invalid">د روټ د غیر فعال HTTP روش مشخص کوي.</text>
+  <text key="ender.session.data_invalid">د جلسې د معلوماتو د ذخیره نه شي.</text>
+  <text key="ender.session.expected_revision_invalid">د جلسه د تجزیه وضاحت باید مثبت دی.</text>
+  <text key="ender.session.stored_record_invalid">د ذخیره شوي جلسه کولای شي نه وي.</text>
+  <text key="ender.storage.connection_incompatible">د اتصال د انتخابې د سند ذخیره کولو سره غیر متوافق دی.</text>
+  <text key="ender.storage.stored_document_invalid">د ذخیره شوي سند نښلول دی.</text>
+  <text key="ender.storage.stored_revision_invalid">د ذخیره شوي سند د ویډیو نافل دی.</text>
+  <text key="ender.storage.write_requires_independent_operation">د اسناد د ذخیره کولو په موجودي عملیات کې د ثبت نه کوي.</text>
+</translations>

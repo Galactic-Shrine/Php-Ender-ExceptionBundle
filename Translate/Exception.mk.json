@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Неочекуваната грешка се случи.",
+  "Error.NotFound": "Потребниот ресурс не е пронајден.",
+  "Error.InvalidArgument": "Неважечки аргумент: {name}.",
+  "Error.PermissionDenied": "Вие немате дозвола да ја извршувате оваа акција.",
+  "ender.error.generic": "Неочекуваната грешка се случи.",
+  "ender.storage.document_write_conflict": "Документот се менува. преземете го и се вратете.",
+  "ender.storage.document_exists": "Овој документ веќе постои.",
+  "ender.exception.mapping_invalid": "Податоците за грешка користат невалиден тип на исклучок.",
+  "ender.messenger.delivery_incomplete": "Приманата порака е непотполна.",
+  "ender.messenger.delivery_lease_lost": "Овој потрошувач веќе не може да ја обработува пораката.",
+  "ender.messenger.delivery_owner_invalid": "Овој потрошувач не може да ја заврши пораката.",
+  "ender.messenger.identifier_incompatible": "Идентификувачот на запишаната порака е некомпатибилен со конфигурацијата на редот.",
+  "ender.routing.method_invalid": "На патот се наведува невалидна HTTP метода.",
+  "ender.session.data_invalid": "Не може да се чуваат податоците за сесијата.",
+  "ender.session.expected_revision_invalid": "Ревизијата на сесијата мора да биде позитивна.",
+  "ender.session.stored_record_invalid": "Спасената сесија не може да се прочита.",
+  "ender.storage.connection_incompatible": "Конекцијата е некомпатибилна со избраниот документ за складирање.",
+  "ender.storage.stored_document_invalid": "Спасениот документ е невалиден.",
+  "ender.storage.stored_revision_invalid": "Ревизијата на спасениот документ е невалидна.",
+  "ender.storage.write_requires_independent_operation": "Содржината на документот не може да се запише во рамките на постоечка операција."
+}

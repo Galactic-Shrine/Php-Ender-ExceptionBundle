@@ -1,0 +1,7 @@
+{
+  "Error.Generic": "ހީނުކުރާފަދަ ގޯހެއް މެދުވެރިވިއެވެ.",
+  "Error.NotFound": "އެދުނު ވަސީލަތް ފެނިފައެއް ނުވެއެވެ.",
+  "ender.error.generic": "ހީނުކުރާފަދަ ގޯހެއް މެދުވެރިވިއެވެ.",
+  "ender.messenger.delivery_incomplete": "ލިބިފައިވާ މެސެޖަކީ ފުރިހަމަ ނުވާ މެސެޖެކެވެ.",
+  "ender.session.stored_record_invalid": "ރައްކާކުރި ސެޝަން ކިޔެވޭކަށް ނުވެއެވެ."
+}

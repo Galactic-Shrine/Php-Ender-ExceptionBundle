@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Terjadi galat yang tak terduga.</text>
+  <text key="Error.NotFound">Sumber daya yang diminta tak ditemukan.</text>
+  <text key="Error.InvalidArgument">Argumen tidak valid: {name}.</text>
+  <text key="Error.PermissionDenied">Anda tidak memiliki izin untuk melakukan tindakan ini.</text>
+  <text key="ender.error.generic">Terjadi galat yang tak terduga.</text>
+  <text key="ender.storage.document_write_conflict">Dokumen telah berubah. Muat ulang dan coba lagi.</text>
+  <text key="ender.storage.document_exists">Dokumen ini sudah ada.</text>
+  <text key="ender.exception.mapping_invalid">Pemetaan pesan kesalahan menggunakan tipe eksepsi yang tidak valid.</text>
+  <text key="ender.messenger.delivery_incomplete">Pesan yang diterima tidak lengkap.</text>
+  <text key="ender.messenger.delivery_lease_lost">Konsumen ini tidak dapat lagi memproses pesan.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Konsumen ini tidak dapat menyelesaikan pesan.</text>
+  <text key="ender.messenger.identifier_incompatible">Pengenal pesan yang disimpan tidak kompatibel dengan konfigurasi antrian.</text>
+  <text key="ender.routing.method_invalid">Rute ini menentukan metode HTTP yang tidak valid.</text>
+  <text key="ender.session.data_invalid">Data sesi tidak dapat disimpan.</text>
+  <text key="ender.session.expected_revision_invalid">Revisi sesi mesti positif.</text>
+  <text key="ender.session.stored_record_invalid">Sesi yang disimpan tidak dapat dibaca.</text>
+  <text key="ender.storage.connection_incompatible">Koneksi tidak kompatibel dengan penyimpanan dokumen yang dipilih.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumen yang disimpan tidak valid.</text>
+  <text key="ender.storage.stored_revision_invalid">Revisi dokumen yang disimpan tidak valid.</text>
+  <text key="ender.storage.write_requires_independent_operation">Penyimpanan dokumen tidak dapat menulis dalam operasi yang telah ada.</text>
+</translations>

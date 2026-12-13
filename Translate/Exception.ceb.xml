@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Unsa ang mga error.</text>
+  <text key="Error.NotFound">Ang mga resource sa pagpatay sa pagpatay sa pagpatay.</text>
+  <text key="Error.InvalidArgument">Ang mga argumento sa pag-usud: {name}.</text>
+  <text key="Error.PermissionDenied">Wala mo ang permission sa pagpadala niini.</text>
+  <text key="ender.error.generic">Unsa ang mga error.</text>
+  <text key="ender.storage.document_write_conflict">Ang dokumento mao ang pagbabago. Reload it ug retry.</text>
+  <text key="ender.storage.document_exists">Kini mao ang usa ka dokumento.</text>
+  <text key="ender.exception.mapping_invalid">Ang error message mapaging usa sa usa ka invalid exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">Ang mensahe sa pag-aaral mao ang incomplete.</text>
+  <text key="ender.messenger.delivery_lease_lost">Kini mao ang mga consumer ug wala makakuha ka sa pagproseso sa mensahe.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Kini ang mga consumer wala mag-awan sa mensahe.</text>
+  <text key="ender.messenger.identifier_incompatible">Ang mga mensahe nga identifier mao ang usa ka incompatible sa mga configuration sa cue.</text>
+  <text key="ender.routing.method_invalid">Ang ruta nagpasok sa usa ka invalid HTTP method.</text>
+  <text key="ender.session.data_invalid">Ang mga data sa session mao ang wala sa salo.</text>
+  <text key="ender.session.expected_revision_invalid">Ang pagbabago sa session mao ang positibo.</text>
+  <text key="ender.session.stored_record_invalid">Ang salid sa session sa pag-aaral sa pag-aaral sa pag-aaral sa pag-aaral sa pag-aaral sa pag-aaral.</text>
+  <text key="ender.storage.connection_incompatible">Ang koneksyon mao ang usa ka incompatible sa selected document storage.</text>
+  <text key="ender.storage.stored_document_invalid">Ang dokumento sa paghimo mao ang invalid.</text>
+  <text key="ender.storage.stored_revision_invalid">Ang pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan.</text>
+  <text key="ender.storage.write_requires_independent_operation">Ang dokumento sa pag-usap sa pag-usap sa pag-usap sa pag-usap sa pag-usap sa pag-usap.</text>
+</translations>

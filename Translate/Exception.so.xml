@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Sidaas oo ay ka mid ka mid ah oo ay ka mid ah oo ku mid ah.</text>
+  <text key="Error.NotFound">Waxaan ku saabsan la mid ah oo ku saabsan ku saabsan la mid ah oo ku saabsan ku saabsan.</text>
+  <text key="Error.InvalidArgument">Xalabka ah oo ku saabsan: {name}.</text>
+  <text key="Error.PermissionDenied">Waxaad ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.error.generic">Sidaas oo ay ka mid ka mid ah oo ay ka mid ah oo ku mid ah.</text>
+  <text key="ender.storage.document_write_conflict">Haku waxaa laga laga laga yaabaa.Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Sidaas oo ku saabsan this document.</text>
+  <text key="ender.exception.mapping_invalid">Xalabka xalabka xalabka ah oo ku saabsan xalabka ah oo ku saabsan xalabka ah oo ku saabsan xalabka ah oo ku saabsan xalabka ah.</text>
+  <text key="ender.messenger.delivery_incomplete">Waxaan ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.messenger.delivery_lease_lost">Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Waxaan ka mid ka mid ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.messenger.identifier_incompatible">Haku soo xiriir oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.routing.method_invalid">HTTP waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ah.</text>
+  <text key="ender.session.data_invalid">Dada soo xiriir ayaa ka mid ka mid ka mid ah.</text>
+  <text key="ender.session.expected_revision_invalid">Saarka uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu.</text>
+  <text key="ender.session.stored_record_invalid">Saarka ah oo ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</text>
+  <text key="ender.storage.connection_incompatible">Saarka waxaa la soo xiriir ayaa la soo xiriir la xiriir la xiriir la xiriir.</text>
+  <text key="ender.storage.stored_document_invalid">Xalabka ah oo ah oo ku saabsan waa in aad in aad in aad.</text>
+  <text key="ender.storage.stored_revision_invalid">Xalabka ah oo ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.storage.write_requires_independent_operation">Xalabka ah ee dhismaha waxaa ka mid ka mid ka mid ka mid ka mid ka mid ah.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Makosa yasiyotarajiwa yalitokea.",
+  "Error.NotFound": "Rasilimali iliyoombwa haikupatikana.",
+  "Error.InvalidArgument": "Maoni ya kuzuia: {name}.",
+  "Error.PermissionDenied": "Huna ruhusa ya kufanya kitendo hiki.",
+  "ender.error.generic": "Makosa yasiyotarajiwa yalitokea.",
+  "ender.storage.document_write_conflict": "Mabadiliko ya hali ya hewa, kurekebisha na kurekebisha.",
+  "ender.storage.document_exists": "Hati hii tayari ipo.",
+  "ender.exception.mapping_invalid": "Ujumbe wa makosa ya ramani hutumia aina isiyo sahihi.",
+  "ender.messenger.delivery_incomplete": "Ujumbe uliopokelewa haujakamilika.",
+  "ender.messenger.delivery_lease_lost": "Mtumiaji huyu hawezi tena kuwasilisha ujumbe huo.",
+  "ender.messenger.delivery_owner_invalid": "Mtumiaji hawezi kukamilisha ujumbe huu.",
+  "ender.messenger.identifier_incompatible": "Kitambulisho cha ujumbe kilichohifadhiwa hakilingani na usanidi wa foleni.",
+  "ender.routing.method_invalid": "Njia hii inafafanua njia ya HTTP isiyo sahihi.",
+  "ender.session.data_invalid": "Data ya mkutano haiwezi kuhifadhiwa.",
+  "ender.session.expected_revision_invalid": "Mchakato wa uteuzi lazima uwe mzuri.",
+  "ender.session.stored_record_invalid": "Mkutano wa faragha haukuweza kusomwa.",
+  "ender.storage.connection_incompatible": "Uunganisho haulingani na uhifadhi wa hati iliyochaguliwa.",
+  "ender.storage.stored_document_invalid": "Hati ya kuhifadhi ni batili.",
+  "ender.storage.stored_revision_invalid": "Marekebisho ya hati iliyohifadhiwa ni batili.",
+  "ender.storage.write_requires_independent_operation": "Hifadhi ya nyaraka haiwezi kuandika ndani ya operesheni iliyopo."
+}

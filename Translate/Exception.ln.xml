@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot</text>
+  <text key="Error.NotFound">Na na na na na na na na na na na na na</text>
+  <text key="Error.InvalidArgument">ETENI YA ZOLO: {name}.</text>
+  <text key="Error.PermissionDenied">Na na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.error.generic">makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot makolinhot</text>
+  <text key="ender.storage.document_write_conflict">Dokumento ya mabaya. Reload it na retry.</text>
+  <text key="ender.storage.document_exists">Dokumento ya ya ya.</text>
+  <text key="ender.exception.mapping_invalid">Makala makala makala makala makala makala makala makala makala makala makala makala</text>
+  <text key="ender.messenger.delivery_incomplete">Mesage ya makolinhot na makolinhot.</text>
+  <text key="ender.messenger.delivery_lease_lost">Na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.messenger.delivery_owner_invalid">Na na na na na na na na na na na na</text>
+  <text key="ender.messenger.identifier_incompatible">Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango</text>
+  <text key="ender.routing.method_invalid">Ruta na makolinhot na HTTP metodi.</text>
+  <text key="ender.session.data_invalid">Sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon na sango ya sesyon.</text>
+  <text key="ender.session.expected_revision_invalid">Sisi ya sesisi ya sesisi ya sesisi ya sesisi ya sesisi ya sesisi.</text>
+  <text key="ender.session.stored_record_invalid">Sisi ya salama na na na na na na na na na na na na na na na na na.</text>
+  <text key="ender.storage.connection_incompatible">Lelo ya makolinhot na makolinhot.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumento ya makolinhot na makolinhot na makolinhot na makolinhot.</text>
+  <text key="ender.storage.stored_revision_invalid">Lelo ya melo ya melo ya melo.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumento ya makolinhot na makolinhot na makolinhot na makolinhot.</text>
+</translations>

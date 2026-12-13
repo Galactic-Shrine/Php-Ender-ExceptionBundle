@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">ایک غیر متوقع غلطی ہوئی.</text>
+  <text key="Error.NotFound">درخواست گزار ذرائع دریافت نہیں کیے گئے۔</text>
+  <text key="Error.InvalidArgument">بے نظیر بھٹو: {name}۔</text>
+  <text key="Error.PermissionDenied">آپ کو اس عمل کو انجام دینے کی اجازت نہیں ہے۔</text>
+  <text key="ender.error.generic">ایک غیر متوقع غلطی ہوئی.</text>
+  <text key="ender.storage.document_write_conflict">دستاویزات میں تبدیلی ہو گئی ہے ۔</text>
+  <text key="ender.storage.document_exists">یہ دستاویز پہلے ہی موجود ہے۔</text>
+  <text key="ender.exception.mapping_invalid">غلطی کا پیغام نقل کرنے کے لیے غلطی کی نوعیت استعمال ہوتا ہے.</text>
+  <text key="ender.messenger.delivery_incomplete">حاصل شدہ پیام نامکمل ہے۔</text>
+  <text key="ender.messenger.delivery_lease_lost">یہ صارف اب پیغام کو جاری نہیں رکھ سکتا ۔</text>
+  <text key="ender.messenger.delivery_owner_invalid">یہ صارف پیغام کو مکمل نہیں کر سکتا۔</text>
+  <text key="ender.messenger.identifier_incompatible">محفوظ کردہ پیغام شناخت کنندہ کو کوکیو کی حامل قرار دیا جاتا ہے۔</text>
+  <text key="ender.routing.method_invalid">راستے میں ایک غیر آئی ٹی پی کے طریقہ کار کو تبدیل کیا گیا.</text>
+  <text key="ender.session.data_invalid">سیشن ڈیٹا محفوظ نہیں کیا جا سکتا۔</text>
+  <text key="ender.session.expected_revision_invalid">سیشن کو مثبت ہونا چاہئے ۔</text>
+  <text key="ender.session.stored_record_invalid">محفوظ کردہ سیشن کو پڑھا نہیں جا سکا۔</text>
+  <text key="ender.storage.connection_incompatible">منتخب دستاویزات کے ذخیرے سے اتصال قائم کیا گیا ہے۔</text>
+  <text key="ender.storage.stored_document_invalid">محفوظ شدہ دستاویزات غیر قانونی ہیں۔</text>
+  <text key="ender.storage.stored_revision_invalid">محفوظ شدہ دستاویزات کی ترمیم غیر قانونی ہے ۔</text>
+  <text key="ender.storage.write_requires_independent_operation">دستاویزی ذخیرہ کسی موجودہ عمل کے اندر نہیں لکھ سکتا ۔</text>
+</translations>

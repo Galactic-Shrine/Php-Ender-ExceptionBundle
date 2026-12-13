@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "אירעה שגיאה בלתי צפויה.",
+  "Error.NotFound": "המשאב המבוקש לא נמצא.",
+  "Error.InvalidArgument": "ארגומנט לא תקין: {name}.",
+  "Error.PermissionDenied": "אין לך רשות לבצע את הפעולה הזו.",
+  "ender.error.generic": "אירעה שגיאה בלתי צפויה.",
+  "ender.storage.document_write_conflict": "המסמך השתנה, ריתוך אותו וחזור.",
+  "ender.storage.document_exists": "מסמך זה כבר קיים.",
+  "ender.exception.mapping_invalid": "מיפוי הודעת השגיאה משתמש בסוג יוצא דופן לא חוקי.",
+  "ender.messenger.delivery_incomplete": "המסר המתקבל אינו שלם.",
+  "ender.messenger.delivery_lease_lost": "צרכן זה כבר לא יכול לעבד את ההודעה.",
+  "ender.messenger.delivery_owner_invalid": "צרכן זה לא יכול להשלים את ההודעה.",
+  "ender.messenger.identifier_incompatible": "מזהה ההודעה המאוחסן אינו תואם את תצורת התור.",
+  "ender.routing.method_invalid": "המסלול מפרט שיטה HTTP לא חוקית.",
+  "ender.session.data_invalid": "לא ניתן להציל את נתוני הישיבה.",
+  "ender.session.expected_revision_invalid": "תיקון הפגישה חייב להיות חיובי.",
+  "ender.session.stored_record_invalid": "לא ניתן לקרוא את הישיבה המחוסנת.",
+  "ender.storage.connection_incompatible": "הקשר אינו עולה בקנה אחד עם אחסון המסמכים שנבחר.",
+  "ender.storage.stored_document_invalid": "המסמך שנשמר הוא בלתי חוקי.",
+  "ender.storage.stored_revision_invalid": "שחזור המסמך שנשמר הוא בלתי חוקי.",
+  "ender.storage.write_requires_independent_operation": "אחסון מסמכים אינו יכול לכתוב במסגרת פעולה קיימת."
+}

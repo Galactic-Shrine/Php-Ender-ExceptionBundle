@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ocorreu um erro inesperado.</text>
+  <text key="Error.NotFound">O recurso solicitado não foi encontrado.</text>
+  <text key="Error.InvalidArgument">Argumento inválido: {name}.</text>
+  <text key="Error.PermissionDenied">Você não tem permissão para executar esta ação.</text>
+  <text key="ender.error.generic">Ocorreu um erro inesperado.</text>
+  <text key="ender.storage.document_write_conflict">O documento mudou. Recarregue- o e tente novamente.</text>
+  <text key="ender.storage.document_exists">Este documento já existe.</text>
+  <text key="ender.exception.mapping_invalid">O mapeamento de mensagens de erro usa um tipo de exceção inválido.</text>
+  <text key="ender.messenger.delivery_incomplete">A mensagem recebida está incompleta.</text>
+  <text key="ender.messenger.delivery_lease_lost">Este consumidor já não pode processar a mensagem.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Este consumidor não pode completar a mensagem.</text>
+  <text key="ender.messenger.identifier_incompatible">O identificador de mensagem armazenado é incompatível com a configuração da fila.</text>
+  <text key="ender.routing.method_invalid">A rota especifica um método HTTP inválido.</text>
+  <text key="ender.session.data_invalid">Os dados da sessão não podem ser salvos.</text>
+  <text key="ender.session.expected_revision_invalid">A revisão da sessão deve ser positiva.</text>
+  <text key="ender.session.stored_record_invalid">Não foi possível ler a sessão gravada.</text>
+  <text key="ender.storage.connection_incompatible">A conexão é incompatível com o armazenamento do documento selecionado.</text>
+  <text key="ender.storage.stored_document_invalid">O documento salvo é inválido.</text>
+  <text key="ender.storage.stored_revision_invalid">A revisão do documento salva é inválida.</text>
+  <text key="ender.storage.write_requires_independent_operation">O armazenamento de documentos não pode ser gravado dentro de uma operação existente.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "یک خطای غیرمنتظره رخ داد.",
+  "Error.NotFound": "منبع درخواست شده یافت نشد.",
+  "Error.InvalidArgument": "بی عدالتی استدلال: {name}.",
+  "Error.PermissionDenied": "اجازه ندارید که این عمل را انجام دهید.",
+  "ender.error.generic": "یک خطای غیرمنتظره رخ داد.",
+  "ender.storage.document_write_conflict": "این سند تغییر کرده است و آن را دوباره بارگذاری می کند.",
+  "ender.storage.document_exists": "این سند در حال حاضر وجود دارد.",
+  "ender.exception.mapping_invalid": "نقشه برداری پیام خطا از یک نوع استثناء بی اعتبار استفاده می کند.",
+  "ender.messenger.delivery_incomplete": "پیام دریافت شده ناقص است.",
+  "ender.messenger.delivery_lease_lost": "این مصرف کننده دیگر نمی تواند پیام را پردازش کند.",
+  "ender.messenger.delivery_owner_invalid": "این مصرف کننده نمی تواند پیام را کامل کند.",
+  "ender.messenger.identifier_incompatible": "شناسه پیام ذخیره شده با پیکربندی صف ناسازگار است.",
+  "ender.routing.method_invalid": "این مسیر یک روش HTTP نامعتبر را مشخص می کند.",
+  "ender.session.data_invalid": "داده های جلسه را نمی توان نجات داد.",
+  "ender.session.expected_revision_invalid": "تجدید نظر جلسه باید مثبت باشد.",
+  "ender.session.stored_record_invalid": "جلسه نجات یافتگان را نمی توان خواند.",
+  "ender.storage.connection_incompatible": "این اتصال با ذخیره سازی سند انتخاب شده ناسازگار است.",
+  "ender.storage.stored_document_invalid": "سند ذخیره شده بی اعتبار است.",
+  "ender.storage.stored_revision_invalid": "تجدید نظر اسناد ذخیره شده بی اعتبار است.",
+  "ender.storage.write_requires_independent_operation": "ذخیره سازی سند نمی تواند در یک عملیات موجود بنویسد."
+}

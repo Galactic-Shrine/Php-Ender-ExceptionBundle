@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">حدث خطأ غير متوقع.</text>
+  <text key="Error.NotFound">ولم يعثر على الموارد المطلوبة.</text>
+  <text key="Error.InvalidArgument">وسيط غير صالح: {name}.</text>
+  <text key="Error.PermissionDenied">ليس لديك إذن للقيام بهذا العمل</text>
+  <text key="ender.error.generic">حدث خطأ غير متوقع.</text>
+  <text key="ender.storage.document_write_conflict">لقد تغيرت الوثيقة، أعيد تحميلها واعادة صياغتها.</text>
+  <text key="ender.storage.document_exists">وهذه الوثيقة موجودة بالفعل.</text>
+  <text key="ender.exception.mapping_invalid">ويستخدم رسم خرائط رسالة الخطأ نوع استثناء غير صحيح.</text>
+  <text key="ender.messenger.delivery_incomplete">الرسالة المستلمة غير كاملة</text>
+  <text key="ender.messenger.delivery_lease_lost">هذا المستهلك لم يعد يستطيع تجهيز الرسالة</text>
+  <text key="ender.messenger.delivery_owner_invalid">هذا المستهلك لا يمكنه إكمال الرسالة</text>
+  <text key="ender.messenger.identifier_incompatible">ولا يتوافق تحديد هوية الرسالة المخزنة مع تشكيلة التساؤل.</text>
+  <text key="ender.routing.method_invalid">ويحدد المسار طريقة غير صحيحة لحزب نمور التاميل.</text>
+  <text key="ender.session.data_invalid">ولا يمكن توفير بيانات الدورة.</text>
+  <text key="ender.session.expected_revision_invalid">ويجب أن يكون تنقيح الدورة إيجابيا.</text>
+  <text key="ender.session.stored_record_invalid">ولا يمكن قراءة الدورة الموفرة.</text>
+  <text key="ender.storage.connection_incompatible">والصلة لا تتوافق مع تخزين الوثائق المختارة.</text>
+  <text key="ender.storage.stored_document_invalid">المستند المنقذ غير صحيح</text>
+  <text key="ender.storage.stored_revision_invalid">تنقيح الوثيقة المنقذ غير صحيح.</text>
+  <text key="ender.storage.write_requires_independent_operation">ولا يمكن أن يكتب تخزين الوثائق في إطار عملية قائمة.</text>
+</translations>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="Error.Generic">Garaşylmadyk ýalňyşlyk ýüze çykdy.</text>
+  <text key="Error.NotFound">Soralan çeşme tapylmady.</text>
+  <text key="Error.InvalidArgument">Nädogry argument: {name}.</text>
+  <text key="Error.PermissionDenied">Bu amaly ýerine ýetirmäge rugsadyňyz ýok.</text>
+  <text key="ender.error.generic">Garaşylmadyk ýalňyşlyk ýüze çykdy.</text>
+  <text key="ender.storage.document_write_conflict">Resminama üýtgedi. Ony täzeden ýükläp, gaýtadan synanyşyň.</text>
+  <text key="ender.storage.document_exists">Bu resminama eýýäm bar.</text>
+  <text key="ender.messenger.delivery_incomplete">Alnan habar doly däl.</text>
+  <text key="ender.routing.method_invalid">Marşrutda nädogry HTTP usuly görkezilen.</text>
+  <text key="ender.session.data_invalid">Sessiýanyň maglumatlaryny ýatda saklap bolmaýar.</text>
+  <text key="ender.session.stored_record_invalid">Ýatda saklanan sessiýany okap bolmady.</text>
+  <text key="ender.storage.stored_document_invalid">Ýatda saklanan resminama nädogry.</text>
+  <text key="ender.storage.stored_revision_invalid">Ýatda saklanan resminamanyň wersiýasy nädogry.</text>
+</translations>

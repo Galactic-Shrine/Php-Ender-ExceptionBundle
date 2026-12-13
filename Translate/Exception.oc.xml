@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Un error inesperat se faguèt.</text>
+  <text key="Error.NotFound">Lo fonci demandat es pas trobat.</text>
+  <text key="Error.InvalidArgument">Argument invalid: {name}.</text>
+  <text key="Error.PermissionDenied">Se pòt pas permetre d&#x27;executar aquesta accion.</text>
+  <text key="ender.error.generic">Un error inesperat se faguèt.</text>
+  <text key="ender.storage.document_write_conflict">Lo document es cambiat, lo reload e lo retiri.</text>
+  <text key="ender.storage.document_exists">Aqueste document existís.</text>
+  <text key="ender.exception.mapping_invalid">Lo messatge d&#x27;error utilizèt un tipe d&#x27;excepcion invalida.</text>
+  <text key="ender.messenger.delivery_incomplete">Lo messatge recebut es incomplet.</text>
+  <text key="ender.messenger.delivery_lease_lost">Aqueste consumidor pòt pas mai processar lo missatge.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Aqueste consumidor pòt pas completar lo missatge.</text>
+  <text key="ender.messenger.identifier_incompatible">L&#x27;identificator de messatge enregistrat es incompatible amb la configuracion de la cèl.</text>
+  <text key="ender.routing.method_invalid">La rota especifica un mètode HTTP invalida.</text>
+  <text key="ender.session.data_invalid">Los registres de la session se pòdon pas salvar.</text>
+  <text key="ender.session.expected_revision_invalid">La revisió de la sessió pòt èsser positiva.</text>
+  <text key="ender.session.stored_record_invalid">La sessió salvatge se pòt pas legir.</text>
+  <text key="ender.storage.connection_incompatible">La conneccion es incompatibla amb l&#x27;emmagatzematge del document seleccionat.</text>
+  <text key="ender.storage.stored_document_invalid">Lo document salvat es invalid.</text>
+  <text key="ender.storage.stored_revision_invalid">La revisió del document salvat es invalida.</text>
+  <text key="ender.storage.write_requires_independent_operation">L&#x27;emmagatzematge de documents pòt pas escriure dins una operacion existenta.</text>
+</translations>

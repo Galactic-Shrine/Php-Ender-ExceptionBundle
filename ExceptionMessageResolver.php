@@ -10,7 +10,7 @@
 namespace GalacticShrine\Ender\ExceptionBundle;
 
 use GalacticShrine\Translation\Contracts\TranslatorInterface;
-use GalacticShrine\Translation\Contracts\TranslatableExceptionInterface;
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Translation\Contracts\TranslatableMessage;
 use Throwable;
 
@@ -33,25 +33,26 @@ final class ExceptionMessageResolver {
 
         if (!is_a($Class, Throwable::class, true)) {
 
-            throw new \InvalidArgumentException('Expected a Throwable class.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Expected a Throwable class.'),
+                'ender.exception.mapping_invalid',
+            );
         }
 
         $this->Mappings[$Class] = $Message;
     }
 
     public function Resolve(Throwable $Error, ?TranslatorInterface $Translator = null, ?string $Locale = null): string {
-
-        if ($Error instanceof TranslatableExceptionInterface) {
-
-            return $Error->GetTranslatableMessage()->Render($Translator, $Locale);
+        $Descriptor = ExceptionMessages::Find($Error);
+        if ($Descriptor !== null && $Descriptor->Key !== ExceptionMessages::GENERIC_KEY) {
+            return ExceptionMessages::Render($Descriptor, $Translator, $Locale);
         }
 
         foreach ($this->Mappings as $Type => $Message) {
 
-            if ($Error instanceof $Type) { return $Message->Render($Translator, $Locale); }
+            if ($Error instanceof $Type) { return ExceptionMessages::Render($Message, $Translator, $Locale); }
         }
         
-        return (new TranslatableMessage('ender.error.generic', [], 'An unexpected error occurred.', 'exceptions'))
-            ->Render($Translator, $Locale);
+        return ExceptionMessages::Render(ExceptionMessages::Generic(), $Translator, $Locale);
     }
 }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Күтүлбөгөн ката кетирилген.</text>
+  <text key="Error.NotFound">Сураныч, ресурс табылган эмес.</text>
+  <text key="Error.InvalidArgument">&quot;Анын айтымында, &quot;&quot;адамдын жашоосу&quot;&quot; деген сөздүн мааниси {name}-жылы пайда болгон.&quot;</text>
+  <text key="Error.PermissionDenied">Сизде бул иш-аракетти жасоого уруксат жок.</text>
+  <text key="ender.error.generic">Күтүлбөгөн ката кетирилген.</text>
+  <text key="ender.storage.document_write_conflict">Документ өзгөрдү. Аны кайра жүктөп, кайра аракет кылыңыз.</text>
+  <text key="ender.storage.document_exists">Бул документ буга чейин эле бар.</text>
+  <text key="ender.exception.mapping_invalid">Ката билдирүүсүн карталоодо жараксыз өзгөчө учур түрү колдонулат.</text>
+  <text key="ender.messenger.delivery_incomplete">Алынган билдирүү толук эмес.</text>
+  <text key="ender.messenger.delivery_lease_lost">Бул керектөөчү мындан ары билдирүүнү иштете албайт.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Бул керектөөчү билдирүүнү толуктай албайт.</text>
+  <text key="ender.messenger.identifier_incompatible">Сакталган билдирүү идентификатору кезек конфигурациясы менен шайкеш келбейт.</text>
+  <text key="ender.routing.method_invalid">Маршрут жараксыз HTTP ыкмасын көрсөтөт.</text>
+  <text key="ender.session.data_invalid">Сессиянын маалыматтарын сактоо мүмкүн эмес.</text>
+  <text key="ender.session.expected_revision_invalid">Сессиянын кайра кароосу оң болушу керек.</text>
+  <text key="ender.session.stored_record_invalid">Куткарылган сеансты окууга мүмкүн эмес болчу.</text>
+  <text key="ender.storage.connection_incompatible">Байланыш тандалган документтерди сактоо менен шайкеш келбейт.</text>
+  <text key="ender.storage.stored_document_invalid">Сакталган документ жараксыз.</text>
+  <text key="ender.storage.stored_revision_invalid">Сакталган документти кайра карап чыгуу жараксыз.</text>
+  <text key="ender.storage.write_requires_independent_operation">Документтерди сактоо учурдагы операциянын алкагында жаза албайт.</text>
+</translations>

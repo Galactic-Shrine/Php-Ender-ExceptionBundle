@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">یک خطای غیرمنتظره رخ داد.</text>
+  <text key="Error.NotFound">منبع درخواست شده یافت نشد.</text>
+  <text key="Error.InvalidArgument">بی عدالتی استدلال: {name}.</text>
+  <text key="Error.PermissionDenied">اجازه ندارید که این عمل را انجام دهید.</text>
+  <text key="ender.error.generic">یک خطای غیرمنتظره رخ داد.</text>
+  <text key="ender.storage.document_write_conflict">این سند تغییر کرده است و آن را دوباره بارگذاری می کند.</text>
+  <text key="ender.storage.document_exists">این سند در حال حاضر وجود دارد.</text>
+  <text key="ender.exception.mapping_invalid">نقشه برداری پیام خطا از یک نوع استثناء بی اعتبار استفاده می کند.</text>
+  <text key="ender.messenger.delivery_incomplete">پیام دریافت شده ناقص است.</text>
+  <text key="ender.messenger.delivery_lease_lost">این مصرف کننده دیگر نمی تواند پیام را پردازش کند.</text>
+  <text key="ender.messenger.delivery_owner_invalid">این مصرف کننده نمی تواند پیام را کامل کند.</text>
+  <text key="ender.messenger.identifier_incompatible">شناسه پیام ذخیره شده با پیکربندی صف ناسازگار است.</text>
+  <text key="ender.routing.method_invalid">این مسیر یک روش HTTP نامعتبر را مشخص می کند.</text>
+  <text key="ender.session.data_invalid">داده های جلسه را نمی توان نجات داد.</text>
+  <text key="ender.session.expected_revision_invalid">تجدید نظر جلسه باید مثبت باشد.</text>
+  <text key="ender.session.stored_record_invalid">جلسه نجات یافتگان را نمی توان خواند.</text>
+  <text key="ender.storage.connection_incompatible">این اتصال با ذخیره سازی سند انتخاب شده ناسازگار است.</text>
+  <text key="ender.storage.stored_document_invalid">سند ذخیره شده بی اعتبار است.</text>
+  <text key="ender.storage.stored_revision_invalid">تجدید نظر اسناد ذخیره شده بی اعتبار است.</text>
+  <text key="ender.storage.write_requires_independent_operation">ذخیره سازی سند نمی تواند در یک عملیات موجود بنویسد.</text>
+</translations>

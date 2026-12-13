@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "發生未預期的錯誤。",
+  "Error.NotFound": "找不到所要求資源。",
+  "Error.InvalidArgument": "引數無效：{name}。",
+  "Error.PermissionDenied": "您沒有權限執行此動作。",
+  "ender.error.generic": "發生未預期的錯誤。",
+  "ender.storage.document_write_conflict": "文件已變更。 重新載入并重試。",
+  "ender.storage.document_exists": "此文件已存在。",
+  "ender.exception.mapping_invalid": "錯誤訊息映射使用無效的例外類型。",
+  "ender.messenger.delivery_incomplete": "收到的消息是不完整的.",
+  "ender.messenger.delivery_lease_lost": "他無法再接通訊息了.",
+  "ender.messenger.delivery_owner_invalid": "他無法完成訊息。",
+  "ender.messenger.identifier_incompatible": "已儲存的信件标识符與队列設定不相容。",
+  "ender.routing.method_invalid": "该路由指定了不合法的 HTTP 方法。",
+  "ender.session.data_invalid": "無法儲存会話數據。",
+  "ender.session.expected_revision_invalid": "第 二 章",
+  "ender.session.stored_record_invalid": "已儲存的会話無法被讀取。",
+  "ender.storage.connection_incompatible": "此連接與所選取的文件儲存相不相容。",
+  "ender.storage.stored_document_invalid": "已儲存的相關文件不合法。",
+  "ender.storage.stored_revision_invalid": "已儲存的文件版本不合法。",
+  "ender.storage.write_requires_independent_operation": "文件儲存無法在已存在的操作中寫入。"
+}

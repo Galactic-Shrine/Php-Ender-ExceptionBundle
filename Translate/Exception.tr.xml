@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Beklenmeyen bir hata oluştu.</text>
+  <text key="Error.NotFound">Talep edilen kaynak bulunamadı.</text>
+  <text key="Error.InvalidArgument">Geçersiz bağımsız değişken: {name}.</text>
+  <text key="Error.PermissionDenied">Bu eylemi gerçekleştirmek için izniniz yok.</text>
+  <text key="ender.error.generic">Beklenmeyen bir hata oluştu.</text>
+  <text key="ender.storage.document_write_conflict">Belge değişti. Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Bu belge zaten var.</text>
+  <text key="ender.exception.mapping_invalid">Hata mesajı haritalama, geçersiz bir istisna türü kullanır.</text>
+  <text key="ender.messenger.delivery_incomplete">Alınan mesaj eksik.</text>
+  <text key="ender.messenger.delivery_lease_lost">Bu tüketici artık mesajı işlemez.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Bu tüketici mesajı tamamlayamaz.</text>
+  <text key="ender.messenger.identifier_incompatible">Depolanmış mesaj tanımlayıcısı kuyruk konfigürasyonu ile uyumlu değildir.</text>
+  <text key="ender.routing.method_invalid">Yol geçersiz bir HTTP yöntemi belirtir.</text>
+  <text key="ender.session.data_invalid">Oturum verileri kurtarılamaz.</text>
+  <text key="ender.session.expected_revision_invalid">Oturum revizyonu olumlu olmalıdır.</text>
+  <text key="ender.session.stored_record_invalid">Kurtarılan seans okunamadı.</text>
+  <text key="ender.storage.connection_incompatible">Bağlantı, seçilmiş belge depolama ile uyumsuzdur.</text>
+  <text key="ender.storage.stored_document_invalid">Kurtarılan belge geçersizdir.</text>
+  <text key="ender.storage.stored_revision_invalid">Kurtarılan belge revizyonu geçersizdir.</text>
+  <text key="ender.storage.write_requires_independent_operation">Doküman depolama mevcut bir operasyon içinde yazamaz.</text>
+</translations>

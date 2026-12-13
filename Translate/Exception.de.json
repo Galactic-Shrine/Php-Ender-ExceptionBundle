@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Es ist ein unerwarteter Fehler aufgetreten.",
+  "Error.NotFound": "Die angeforderte Ressource wurde nicht gefunden.",
+  "Error.InvalidArgument": "Ungültiges Argument: {name}.",
+  "Error.PermissionDenied": "Sie haben keine Erlaubnis, diese Aktion durchzuführen.",
+  "ender.error.generic": "Es ist ein unerwarteter Fehler aufgetreten.",
+  "ender.storage.document_write_conflict": "Das Dokument hat sich geändert. Laden Sie es neu und versuchen Sie es erneut.",
+  "ender.storage.document_exists": "Dieses Dokument existiert bereits.",
+  "ender.exception.mapping_invalid": "Die Fehlermeldungszuordnung verwendet einen ungültigen Ausnahmetyp.",
+  "ender.messenger.delivery_incomplete": "Die empfangene Nachricht ist unvollständig.",
+  "ender.messenger.delivery_lease_lost": "Dieser Verbraucher kann die Nachricht nicht mehr verarbeiten.",
+  "ender.messenger.delivery_owner_invalid": "Dieser Verbraucher kann die Nachricht nicht vervollständigen.",
+  "ender.messenger.identifier_incompatible": "Die gespeicherte Nachrichtenkennung ist mit der Warteschlangenkonfiguration inkompatibel.",
+  "ender.routing.method_invalid": "Die Route gibt eine ungültige HTTP-Methode an.",
+  "ender.session.data_invalid": "Die Sitzungsdaten können nicht gespeichert werden.",
+  "ender.session.expected_revision_invalid": "Die Revision der Sitzung muss positiv sein.",
+  "ender.session.stored_record_invalid": "Die gespeicherte Sitzung konnte nicht gelesen werden.",
+  "ender.storage.connection_incompatible": "Die Verbindung ist mit dem ausgewählten Dokumentenspeicher nicht kompatibel.",
+  "ender.storage.stored_document_invalid": "Das gespeicherte Dokument ist ungültig.",
+  "ender.storage.stored_revision_invalid": "Die gespeicherte Dokumentenrevision ist ungültig.",
+  "ender.storage.write_requires_independent_operation": "Die Dokumentenspeicherung kann nicht innerhalb eines bestehenden Vorgangs schreiben."
+}

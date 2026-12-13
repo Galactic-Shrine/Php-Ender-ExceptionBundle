@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Нэвтжүүлэггүй багц байсан.</text>
+  <text key="Error.NotFound">Загвартай ресурс нь олжгүй байна.</text>
+  <text key="Error.InvalidArgument">Хязгааргүй аргумент: {name}.</text>
+  <text key="Error.PermissionDenied">Хэрэв та энэ үйл явц хийх боломжтой биш юм.</text>
+  <text key="ender.error.generic">Нэвтжүүлэггүй багц байсан.</text>
+  <text key="ender.storage.document_write_conflict">Документ өөрчилж байна. Энэ нь татаж авах, татаж авах.</text>
+  <text key="ender.storage.document_exists">Энэ документ нь одоо байдаг.</text>
+  <text key="ender.exception.mapping_invalid">Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр</text>
+  <text key="ender.messenger.delivery_incomplete">Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр</text>
+  <text key="ender.messenger.delivery_lease_lost">Энэ хэрэглэгчид нь илүү мэдээлэл боловсруулах болно.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Эдгээр хэрэглэгчийн мэдээлэл бүрэн хийхгүй.</text>
+  <text key="ender.messenger.identifier_incompatible">Загвартой мэдээ идентификатор ширхэг конфигурацийн нь суулгахгүй юм.</text>
+  <text key="ender.routing.method_invalid">Энэ маршрут нь хязгааргүй HTTP методорын тодорхойлолт байна.</text>
+  <text key="ender.session.data_invalid">Сессийн мэдээлэл нь татаж авах болно.</text>
+  <text key="ender.session.expected_revision_invalid">Энэ сеанс шинэчлэл нь үр дүнтэй байх ёстой.</text>
+  <text key="ender.session.stored_record_invalid">Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр</text>
+  <text key="ender.storage.connection_incompatible">Холбоо барих нь сонголттай документуудын гар утасгүй байна.</text>
+  <text key="ender.storage.stored_document_invalid">Загварын документ нь негварын юм.</text>
+  <text key="ender.storage.stored_revision_invalid">Saveed Document Review нь ямар ч зүйл юм.</text>
+  <text key="ender.storage.write_requires_independent_operation">Декст нь одоогийн үйл явц нь бүртгэлгүй байх болно.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Tharla earráid gan choinne.",
+  "Error.NotFound": "Ní bhfuarthas an acmhainn a iarradh.",
+  "Error.InvalidArgument": "argóint luachmhar: {name}.",
+  "Error.PermissionDenied": "Níl cead agat an gníomh seo a dhéanamh.",
+  "ender.error.generic": "Tharla earráid gan choinne.",
+  "ender.storage.document_write_conflict": "Tá athrú tagtha ar an doiciméad.",
+  "ender.storage.document_exists": "Tá an doiciméad seo ann cheana féin.",
+  "ender.exception.mapping_invalid": "Úsáideann an mapáil teachtaireacht earráide cineál eisceacht neamhbhailí.",
+  "ender.messenger.delivery_incomplete": "Tá an teachtaireacht a fuarthas neamhiomlán.",
+  "ender.messenger.delivery_lease_lost": "Ní féidir leis an tomhaltóir seo an teachtaireacht a phróiseáil a thuilleadh.",
+  "ender.messenger.delivery_owner_invalid": "Ní féidir leis an tomhaltóir seo an teachtaireacht a chomhlánú.",
+  "ender.messenger.identifier_incompatible": "Tá an t-aitheantóir teachtaireacht a stóráil ag luí leis an chumraíocht scuaine.",
+  "ender.routing.method_invalid": "Sonraíonn an bealach modh HTTP neamhbhailí.",
+  "ender.session.data_invalid": "Ní féidir na sonraí seisiúin a shábháil.",
+  "ender.session.expected_revision_invalid": "Ní mór athbhreithniú an tseisiúin a bheith dearfach.",
+  "ender.session.stored_record_invalid": "Níorbh fhéidir an seisiún a shábháil a léamh.",
+  "ender.storage.connection_incompatible": "Níl an nasc comhoiriúnach leis an stóráil doiciméad roghnaithe.",
+  "ender.storage.stored_document_invalid": "Tá an doiciméad a shábháil neamhbhailí.",
+  "ender.storage.stored_revision_invalid": "Tá an t-athbhreithniú doiciméad a shábháil neamhbhailí.",
+  "ender.storage.write_requires_independent_operation": "Ní féidir le stóráil doiciméid scríobh laistigh d'oibríocht atá ann cheana féin."
+}

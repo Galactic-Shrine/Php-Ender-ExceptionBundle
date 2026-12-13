@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "တစ်ဦးအချိန်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်",
+  "Error.NotFound": "အဆိုပါ requested source ကိုရရှိမဟုတ်။",
+  "Error.InvalidArgument": "အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ {name}",
+  "Error.PermissionDenied": "သငျသညျဤအလုပ်လုပ်လုပ်ဖို့အခွင့်မရှိပါတယ်.",
+  "ender.error.generic": "တစ်ဦးအချိန်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်",
+  "ender.storage.document_write_conflict": "အဆိုပါစာမျက်နှာပြင်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်",
+  "ender.storage.document_exists": "အဆိုပါ document ကို ယခုရှိပါတယ်.",
+  "ender.exception.mapping_invalid": "အဆိုပါ Error Message Mapping အဆိုပါ invalid exception type ကိုအသုံးပြုသည်။",
+  "ender.messenger.delivery_incomplete": "အဆိုပါ မေးခွင့်မေးခွင့်မေးခွင့်မေးခွင့်မေးခွင့်မေးခွင့်မေးခွင့်",
+  "ender.messenger.delivery_lease_lost": "အဆိုပါ Consumer ကို သို့မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်",
+  "ender.messenger.delivery_owner_invalid": "အဆိုပါသုံးသပ်သူမဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်",
+  "ender.messenger.identifier_incompatible": "အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အဆိုပါ Message Identifier အ",
+  "ender.routing.method_invalid": "အဆိုပါ Route တစ်ခု HTTP အနည်းလမ်းကိုပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန့်ပြန်.",
+  "ender.session.data_invalid": "အဆိုပါ Session Data ကိုသုံးသပ်နိုင်ပါတယ်.",
+  "ender.session.expected_revision_invalid": "အဆိုပါ session ကိုအပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်",
+  "ender.session.stored_record_invalid": "အဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမ",
+  "ender.storage.connection_incompatible": "အဆိုပါ Connection ကို အဆိုပါ select document storage ကိုအတူ incompatible ဖြစ်ပါသည်။",
+  "ender.storage.stored_document_invalid": "အဆိုပါဆောက်ပံ့ပိုးရေးအမှတ်တံဆိပ် invalid ဖြစ်ပါတယ်.",
+  "ender.storage.stored_revision_invalid": "အဆိုပါဆောက်ပံ့ဖြိုးတိုးတက်မှုအမှတ်တံဆိပ်အမှတ်တံဆိပ် invalid ဖြစ်ပါတယ်.",
+  "ender.storage.write_requires_independent_operation": "အဆိုပါ document storage အတွက်တည်ရှိသော function ကိုအတွင်းတည်ရှိနိုင်မဟုတ်."
+}

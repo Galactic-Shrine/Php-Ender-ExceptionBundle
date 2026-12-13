@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Mae'r ffeil awyr yn cael eu ffeil.",
+  "Error.NotFound": "Mae'r cwsmeriaid yn cael ei ffatri.",
+  "Error.InvalidArgument": "Mae'r argent yn cael ei ddefnyddio: {name}.",
+  "Error.PermissionDenied": "Mae'n cael ei wneud yn cael ei wneud yn cael ei wneud yn ôl.",
+  "ender.error.generic": "Mae'r ffeil awyr yn cael eu ffeil.",
+  "ender.storage.document_write_conflict": "Mae'r ffatri wedi'i cael ei ffatri. Mae'r ffatri wedi'i ffatri. Mae'r ffatri wedi'i ffatri.",
+  "ender.storage.document_exists": "Mae'r ffatri yn cael ei ddefnyddio.",
+  "ender.exception.mapping_invalid": "Mae'r ffeil message maping yn cael ei ddefnyddio'r ffeil gwahanol.",
+  "ender.messenger.delivery_incomplete": "Mae'r messenger yn cael ei wneud yn unfeb.",
+  "ender.messenger.delivery_lease_lost": "Mae'r cwsmeriaid yn cael ei ddefnyddio'r message.",
+  "ender.messenger.delivery_owner_invalid": "Mae'r cynhyrchion yn cael ei ddefnyddio i'r messenger.",
+  "ender.messenger.identifier_incompatible": "Mae'r ffeilion y ffeilion yn cael eu ffeilion yn cael eu ffeilion yn cael eu ffeilion.",
+  "ender.routing.method_invalid": "Mae'r tragedio yn cael ei ddefnyddio yn y metodol HTTP neu defnydd.",
+  "ender.session.data_invalid": "Mae'r data o sesion yn cael ei ddefnyddio.",
+  "ender.session.expected_revision_invalid": "Mae'r ffatri yn cael eu ffatri yn cael eu ffatri positiv.",
+  "ender.session.stored_record_invalid": "Mae'r ffeil yn cael ei leedu.",
+  "ender.storage.connection_incompatible": "Mae'r cwsmeriaid yn cael ei ddefnyddio gyda'r cwsmeriaid yn cael ei ddefnyddio gyda'r cwsmeriaid yn ôl.",
+  "ender.storage.stored_document_invalid": "Mae'r ffatri yn cael ei ffatri yn ffatri.",
+  "ender.storage.stored_revision_invalid": "Mae'r ffeil o'r ffeil o'r ffeil o'r ffeil o'r ffeil.",
+  "ender.storage.write_requires_independent_operation": "Mae'r ffatri yn cael ei ddefnyddio yn y ffatri yn y ffatri yn y ffatri."
+}

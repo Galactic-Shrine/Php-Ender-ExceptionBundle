@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic">
+        <source>Error.Generic</source>
+        <target>Garaşylmadyk ýalňyşlyk ýüze çykdy.</target>
+      </trans-unit>
+      <trans-unit id="Error.NotFound">
+        <source>Error.NotFound</source>
+        <target>Soralan çeşme tapylmady.</target>
+      </trans-unit>
+      <trans-unit id="Error.InvalidArgument">
+        <source>Error.InvalidArgument</source>
+        <target>Nädogry argument: {name}.</target>
+      </trans-unit>
+      <trans-unit id="Error.PermissionDenied">
+        <source>Error.PermissionDenied</source>
+        <target>Bu amaly ýerine ýetirmäge rugsadyňyz ýok.</target>
+      </trans-unit>
+      <trans-unit id="ender.error.generic">
+        <source>ender.error.generic</source>
+        <target>Garaşylmadyk ýalňyşlyk ýüze çykdy.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict">
+        <source>ender.storage.document_write_conflict</source>
+        <target>Resminama üýtgedi. Ony täzeden ýükläp, gaýtadan synanyşyň.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.document_exists">
+        <source>ender.storage.document_exists</source>
+        <target>Bu resminama eýýäm bar.</target>
+      </trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete">
+        <source>ender.messenger.delivery_incomplete</source>
+        <target>Alnan habar doly däl.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.method_invalid">
+        <source>ender.routing.method_invalid</source>
+        <target>Marşrutda nädogry HTTP usuly görkezilen.</target>
+      </trans-unit>
+      <trans-unit id="ender.session.data_invalid">
+        <source>ender.session.data_invalid</source>
+        <target>Sessiýanyň maglumatlaryny ýatda saklap bolmaýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid">
+        <source>ender.session.stored_record_invalid</source>
+        <target>Ýatda saklanan sessiýany okap bolmady.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid">
+        <source>ender.storage.stored_document_invalid</source>
+        <target>Ýatda saklanan resminama nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid">
+        <source>ender.storage.stored_revision_invalid</source>
+        <target>Ýatda saklanan resminamanyň wersiýasy nädogry.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

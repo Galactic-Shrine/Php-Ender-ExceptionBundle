@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">U&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi.</text>
+  <text key="Error.NotFound">İsteyiz kaynadi yetimdi.</text>
+  <text key="Error.InvalidArgument">U‘qotni bilan bilan bilan bilan bilan bilan bilan: {name}.</text>
+  <text key="Error.PermissionDenied">Siz bu aktiviyizdirni yetimizdir.</text>
+  <text key="ender.error.generic">U&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi.</text>
+  <text key="ender.storage.document_write_conflict">Dokumenti qaytadi. qaytadi. qaytadi. qaytadi.</text>
+  <text key="ender.storage.document_exists">Bu dokument o‘yadi.</text>
+  <text key="ender.exception.mapping_invalid">Mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord-mord.</text>
+  <text key="ender.messenger.delivery_incomplete">U‘zizga bilan bilan bilan bilan yetimlikdir.</text>
+  <text key="ender.messenger.delivery_lease_lost">Bu consumer o‘yadi bu mesajga qaytarmaygan.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Bu consumer bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.messenger.identifier_incompatible">U&#x27;ziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz</text>
+  <text key="ender.routing.method_invalid">Ruta&#x27;da HTTP metadi&#x27;ni invalidir.</text>
+  <text key="ender.session.data_invalid">Sesi data bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.session.expected_revision_invalid">Sesi bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.session.stored_record_invalid">Sa&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz.</text>
+  <text key="ender.storage.connection_incompatible">Koneksiya seçkin dokumansayla uyumsizdir.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumenti bilan bilan bilan valib.</text>
+  <text key="ender.storage.stored_revision_invalid">Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+</translations>

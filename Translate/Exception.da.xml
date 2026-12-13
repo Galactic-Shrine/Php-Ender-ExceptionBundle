@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Der opstod en uventet fejl.</text>
+  <text key="Error.NotFound">Den ønskede ressource blev ikke fundet.</text>
+  <text key="Error.InvalidArgument">Ugyldigt argument: {name}.</text>
+  <text key="Error.PermissionDenied">Du har ikke tilladelse til at udføre denne handling.</text>
+  <text key="ender.error.generic">Der opstod en uventet fejl.</text>
+  <text key="ender.storage.document_write_conflict">Dokumentet har ændret sig. Genindlæs det og prøv igen.</text>
+  <text key="ender.storage.document_exists">Dette dokument eksisterer allerede.</text>
+  <text key="ender.exception.mapping_invalid">Den fejlmeddelelse kortlægning bruger en ugyldig undtagelse type.</text>
+  <text key="ender.messenger.delivery_incomplete">Den modtagne meddelelse er ufuldstændig.</text>
+  <text key="ender.messenger.delivery_lease_lost">Denne forbruger kan ikke længere bearbejde budskabet.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Denne forbruger kan ikke udfylde budskabet.</text>
+  <text key="ender.messenger.identifier_incompatible">Den lagrede meddelelsesidentifikator er uforenelig med køens konfiguration.</text>
+  <text key="ender.routing.method_invalid">Ruten angiver en ugyldig HTTP-metode.</text>
+  <text key="ender.session.data_invalid">Sessionsdata kan ikke gemmes.</text>
+  <text key="ender.session.expected_revision_invalid">Revisionen af mødet skal være positiv.</text>
+  <text key="ender.session.stored_record_invalid">Den gemte session kunne ikke læses.</text>
+  <text key="ender.storage.connection_incompatible">Forbindelsen er uforenelig med det valgte dokumentlager.</text>
+  <text key="ender.storage.stored_document_invalid">Det gemte dokument er ugyldigt.</text>
+  <text key="ender.storage.stored_revision_invalid">Den gemte dokumentrevision er ugyldig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentlagring kan ikke skrives inden for en eksisterende operation.</text>
+</translations>

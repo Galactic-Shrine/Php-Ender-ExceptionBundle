@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Došla je neočekivana greška.</text>
+  <text key="Error.NotFound">Zahtjevani izvor nije pronađen.</text>
+  <text key="Error.InvalidArgument">Nevažeći argument: {name}.</text>
+  <text key="Error.PermissionDenied">Vi nemate dozvolu da izvršite tu akciju.</text>
+  <text key="ender.error.generic">Došla je neočekivana greška.</text>
+  <text key="ender.storage.document_write_conflict">Dokument je promijenjen. preuzmite ga i povući.</text>
+  <text key="ender.storage.document_exists">Ovaj dokument već postoji.</text>
+  <text key="ender.exception.mapping_invalid">Mapevanje poruke o pogreškama koristi nevažeću iznimku.</text>
+  <text key="ender.messenger.delivery_incomplete">Poruka koju ste primili je nepotpuna.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ovaj potrošač više ne može obrađivati poruku.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ovaj potrošač ne može ispuniti poruku.</text>
+  <text key="ender.messenger.identifier_incompatible">Shraničeni identifikator poruke je nesuglasan sa konfiguracijom kutije.</text>
+  <text key="ender.routing.method_invalid">Na putu se navodi nevažeća HTTP metoda.</text>
+  <text key="ender.session.data_invalid">Informacije o sastanku se ne mogu sačuvati.</text>
+  <text key="ender.session.expected_revision_invalid">Revizija sjednice mora biti pozitivna.</text>
+  <text key="ender.session.stored_record_invalid">Sačuvana sjednica se ne može pročitati.</text>
+  <text key="ender.storage.connection_incompatible">Priključak je neusklađen sa odabranim skladištenjem dokumenta.</text>
+  <text key="ender.storage.stored_document_invalid">Sačuvani dokument je nevažeći.</text>
+  <text key="ender.storage.stored_revision_invalid">Revizija sačuvane dokumentacije je nevažeća.</text>
+  <text key="ender.storage.write_requires_independent_operation">Skladištenje dokumenata ne može biti zapisano u postojećoj operaciji.</text>
+</translations>

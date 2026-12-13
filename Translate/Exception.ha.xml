@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Yanzuwa da yanzuwa da yanzuwa.</text>
+  <text key="Error.NotFound">The kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan.</text>
+  <text key="Error.InvalidArgument">Invalid argumen: {name}.</text>
+  <text key="Error.PermissionDenied">Yana da ka iya sauke da wannan aiki.</text>
+  <text key="ender.error.generic">Yanzuwa da yanzuwa da yanzuwa.</text>
+  <text key="ender.storage.document_write_conflict">The document has changed. Reload it da kuma retry.</text>
+  <text key="ender.storage.document_exists">Wannan document ya ce.</text>
+  <text key="ender.exception.mapping_invalid">The error message maping uses a invalid exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an</text>
+  <text key="ender.messenger.delivery_lease_lost">Wannan abokan ciniki ne mai amfani da kayayyakin.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Wannan amfani yana da wani amfani da za a iya samar da wannan message.</text>
+  <text key="ender.messenger.identifier_incompatible">The kayayyakin message identifier ne incompatible tare da kayayyakin configuration.</text>
+  <text key="ender.routing.method_invalid">Ruta yana da ƙarfi a kan HTTP na&#x27;urorin.</text>
+  <text key="ender.session.data_invalid">The session data ne ka iya sauke.</text>
+  <text key="ender.session.expected_revision_invalid">Sa&#x27;an aiki da aka yi a yi a yi a yi a yi.</text>
+  <text key="ender.session.stored_record_invalid">The sauri session zai iya sauke.</text>
+  <text key="ender.storage.connection_incompatible">Sa&#x27;an ne mai sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa.</text>
+  <text key="ender.storage.stored_document_invalid">The kayayyakin da kuma kayayyakin ne mai amfani.</text>
+  <text key="ender.storage.stored_revision_invalid">The kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</text>
+  <text key="ender.storage.write_requires_independent_operation">Kayan aiki ne mai amfani da kayan aiki a cikin kayan aiki.</text>
+</translations>

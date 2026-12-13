@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "አንድ አስደናቂ ስሜት ተደርጓል.",
+  "Error.NotFound": "የሚፈልጉ የኃይል ማግኘት አይችልም.",
+  "Error.InvalidArgument": "አግኝቷል: {name}.",
+  "Error.PermissionDenied": "እርስዎ ይህ መሣሪያ ለማስተካከል ማረጋገጫ አይችልም.",
+  "ender.error.generic": "አንድ አስደናቂ ስሜት ተደርጓል.",
+  "ender.storage.document_write_conflict": "የኮምፒውተር ተለዋጭ ነው. የኮምፒውተር ተለዋጭ ነው. የኮምፒውተር ተለዋጭ ነው.",
+  "ender.storage.document_exists": "ይህ ቪዲዮ አሁን ነው.",
+  "ender.exception.mapping_invalid": "ስሪት ልክ ማውጫ አንድ ምልክት ምልክት ምልክት ምልክት ምልክት ምልክት ምልክት.",
+  "ender.messenger.delivery_incomplete": "ያግኙን ያግኙን ያግኙን ያግኙን ያግኙን ያግኙን.",
+  "ender.messenger.delivery_lease_lost": "ይህ ደንበኞች ተጨማሪ ያግኙ አይችልም.",
+  "ender.messenger.delivery_owner_invalid": "ይህ ደንበኞች እባክዎን ይመልከቱ.",
+  "ender.messenger.identifier_incompatible": "የተቀደበቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀ",
+  "ender.routing.method_invalid": "የ маршрут በ HTTP መሣሪያ አግኝቷል.",
+  "ender.session.data_invalid": "የሙከራ መረጃ ማውረድ አይችልም.",
+  "ender.session.expected_revision_invalid": "የሽያጭ ልምምድ ይሆናል 긍정적.",
+  "ender.session.stored_record_invalid": "የሙከራ መጋቢት ሊሆን ይችላል አይደለም.",
+  "ender.storage.connection_incompatible": "የኮምፒውተር የተወሰነ የኮምፒውተር መሣሪያዎች ጋር የተወሰነ የኮምፒውተር መሣሪያዎች ጋር የተወሰነ የኮምፒውተር መሣሪያዎች ነው.",
+  "ender.storage.stored_document_invalid": "የተጠበቀ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ.",
+  "ender.storage.stored_revision_invalid": "የተጠበቀ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ",
+  "ender.storage.write_requires_independent_operation": "የኮምፒውተር መሣሪያዎች ውስጥ የተመሠረተ መሣሪያዎች ሊሆን ይችላል."
+}

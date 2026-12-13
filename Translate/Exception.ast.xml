@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Un error inesperáu tuvo llugar.</text>
+  <text key="Error.NotFound">La fonte solicitada nun foi atopada.</text>
+  <text key="Error.InvalidArgument">Argumentu Invalid: {name}.</text>
+  <text key="Error.PermissionDenied">La intención ye que nun se lleve a la práctica d&#x27;esta acción.</text>
+  <text key="ender.error.generic">Un error inesperáu tuvo llugar.</text>
+  <text key="ender.storage.document_write_conflict">El documentu foi modificáu. Reload y retire.</text>
+  <text key="ender.storage.document_exists">El documentu yá esiste.</text>
+  <text key="ender.exception.mapping_invalid">El mapa de mensaxe d&#x27;error utiliza un tipu d&#x27;excepción invalida.</text>
+  <text key="ender.messenger.delivery_incomplete">El mensaxe recibíu ye incompletu.</text>
+  <text key="ender.messenger.delivery_lease_lost">El consumidor nun puede más procesar la mensaxe.</text>
+  <text key="ender.messenger.delivery_owner_invalid">El consumidor nun puede completar la mensaxe.</text>
+  <text key="ender.messenger.identifier_incompatible">El identificador de mensaxes almacenáu ye incompatible cola configuración de la cueva.</text>
+  <text key="ender.routing.method_invalid">La ruta especifica un método HTTP inadecuáu.</text>
+  <text key="ender.session.data_invalid">Los datos de la sesión nun pueden ser salvados.</text>
+  <text key="ender.session.expected_revision_invalid">La revisión de la sesión debe ser positiva.</text>
+  <text key="ender.session.stored_record_invalid">La sesión salvada nun pudo ser escoyida.</text>
+  <text key="ender.storage.connection_incompatible">La conexión ye incompatible col almacenamientu del documentu escollíu.</text>
+  <text key="ender.storage.stored_document_invalid">El documentu salváu ye invalida.</text>
+  <text key="ender.storage.stored_revision_invalid">La revisión del documentu salváu ye invalida.</text>
+  <text key="ender.storage.write_requires_independent_operation">El archivu de documentos nun puede escribir dientro d&#x27;una operación existente.</text>
+</translations>

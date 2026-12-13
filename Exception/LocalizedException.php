@@ -13,6 +13,7 @@ use RuntimeException;
 use Throwable;
 use GalacticShrine\Translation\Contracts\TranslatableExceptionInterface;
 use GalacticShrine\Translation\Contracts\TranslatableMessage;
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 
 /** 
  * Stores a translation key and safe display parameters independently of HTTP.
@@ -33,8 +34,8 @@ class LocalizedException extends RuntimeException implements TranslatableExcepti
         return new TranslatableMessage(
             $this->translationKey, 
             $this->parameters, 
-            'An unexpected error occurred.', 
-            'exceptions'
+            ExceptionMessages::GENERIC_FALLBACK,
+            ExceptionMessages::DOMAIN
         );
     }
 

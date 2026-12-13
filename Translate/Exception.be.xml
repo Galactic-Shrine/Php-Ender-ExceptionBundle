@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Але адбылася нечаканая няўдача.</text>
+  <text key="Error.NotFound">Запрашаны рэсурс не знайшоў.</text>
+  <text key="Error.InvalidArgument">Агульны аргумент: {name}.</text>
+  <text key="Error.PermissionDenied">У вас няма дазволу выконваць гэтую справу.</text>
+  <text key="ender.error.generic">Але адбылася нечаканая няўдача.</text>
+  <text key="ender.storage.document_write_conflict">Усё змянілася, а потым з&#x27;явілася.</text>
+  <text key="ender.storage.document_exists">Гэтая кніга ўжо існуе.</text>
+  <text key="ender.exception.mapping_invalid">Заявы і абмоўкі пра абмежаванне адказнасці.</text>
+  <text key="ender.messenger.delivery_incomplete">Апошняе паведамленне непаўнавартасна.</text>
+  <text key="ender.messenger.delivery_lease_lost">Такая віза не можа быць прадоўжана.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Таму абмінуць яе ў тэксце Статута ніяк нельга было.</text>
+  <text key="ender.messenger.identifier_incompatible">Аналіз паказаў, што выдатак кармавых адзінак на 1 кг прыбаўлення на старых комплексах значна перавышае гэтае значэнне.</text>
+  <text key="ender.routing.method_invalid">У дадзеным выпадку маршрут пазначае невялікую HTTP методу.</text>
+  <text key="ender.session.data_invalid">Дадатковыя дадзеныя сесіі не могуць быць захаваныя.</text>
+  <text key="ender.session.expected_revision_invalid">Аналіз паказаў на пытанне: “Куды падзеўся Men’s Fest?”.</text>
+  <text key="ender.session.stored_record_invalid">Засяроджаная сесія не можа быць чытана.</text>
+  <text key="ender.storage.connection_incompatible">Заявы і абмоўкі пра абмежаванне адказнасці</text>
+  <text key="ender.storage.stored_document_invalid">Заявы і абмоўкі пра абмежаванне адказнасці</text>
+  <text key="ender.storage.stored_revision_invalid">Уступнае слова і пераклад Уладзіміра Правасуда.</text>
+  <text key="ender.storage.write_requires_independent_operation">Спадзяёмся, што матэрыяльная падтрымка не можа быць прынята ў дадзены момант.</text>
+</translations>

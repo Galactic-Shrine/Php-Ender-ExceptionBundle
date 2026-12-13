@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Það gerðist óþekkt mistök.",
+  "Error.NotFound": "Þess vegna var ekki fundið eftirspurðri vöru.",
+  "Error.InvalidArgument": "Ákvarðanir í staðreynd: {name}.",
+  "Error.PermissionDenied": "Þú hefur ekki leyfi til að framkvæma þessa aðgerða.",
+  "ender.error.generic": "Það gerðist óþekkt mistök.",
+  "ender.storage.document_write_conflict": "Myndin hefur breyst.Lettu það aftur og hættu.",
+  "ender.storage.document_exists": "Þessi bók er nú þegar til.",
+  "ender.exception.mapping_invalid": "Erfiðlegan skilaboð mapping notar óþekkt skilaboð typi.",
+  "ender.messenger.delivery_incomplete": "Þessar skilaboð er ófullkomlega.",
+  "ender.messenger.delivery_lease_lost": "Þetta notandi getur ekki lengur beint skilaboðina.",
+  "ender.messenger.delivery_owner_invalid": "Þessar notendur geta ekki fylgst skilaboðinu.",
+  "ender.messenger.identifier_incompatible": "The geymt skilaboðinn er óþekkt við hönnun.",
+  "ender.routing.method_invalid": "Á leiðinni er tilkynnt ólöglegt HTTP aðferð.",
+  "ender.session.data_invalid": "Þess vegna er ekki hægt að bjarga gögn um sammála.",
+  "ender.session.expected_revision_invalid": "Ákvarðanir á ráðstefnu ættu að vera jákvætt.",
+  "ender.session.stored_record_invalid": "Sessionin var ekki hægt að lesa.",
+  "ender.storage.connection_incompatible": "Sambandinn er óþekkt með valda skammtöfnuna.",
+  "ender.storage.stored_document_invalid": "Sjálfsögnin sem er sparaður er neikvæð.",
+  "ender.storage.stored_revision_invalid": "Sjálfsögnin sem er sparaður er neikvæð.",
+  "ender.storage.write_requires_independent_operation": "Skrifvarp er ekki hægt að skrifa inn í núverandi starfsemi."
+}

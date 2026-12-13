@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Es ist ein unerwarteter Fehler aufgetreten.</text>
+  <text key="Error.NotFound">Die angeforderte Ressource wurde nicht gefunden.</text>
+  <text key="Error.InvalidArgument">Ungültiges Argument: {name}.</text>
+  <text key="Error.PermissionDenied">Sie haben keine Erlaubnis, diese Aktion durchzuführen.</text>
+  <text key="ender.error.generic">Es ist ein unerwarteter Fehler aufgetreten.</text>
+  <text key="ender.storage.document_write_conflict">Das Dokument hat sich geändert. Laden Sie es neu und versuchen Sie es erneut.</text>
+  <text key="ender.storage.document_exists">Dieses Dokument existiert bereits.</text>
+  <text key="ender.exception.mapping_invalid">Die Fehlermeldungszuordnung verwendet einen ungültigen Ausnahmetyp.</text>
+  <text key="ender.messenger.delivery_incomplete">Die empfangene Nachricht ist unvollständig.</text>
+  <text key="ender.messenger.delivery_lease_lost">Dieser Verbraucher kann die Nachricht nicht mehr verarbeiten.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Dieser Verbraucher kann die Nachricht nicht vervollständigen.</text>
+  <text key="ender.messenger.identifier_incompatible">Die gespeicherte Nachrichtenkennung ist mit der Warteschlangenkonfiguration inkompatibel.</text>
+  <text key="ender.routing.method_invalid">Die Route gibt eine ungültige HTTP-Methode an.</text>
+  <text key="ender.session.data_invalid">Die Sitzungsdaten können nicht gespeichert werden.</text>
+  <text key="ender.session.expected_revision_invalid">Die Revision der Sitzung muss positiv sein.</text>
+  <text key="ender.session.stored_record_invalid">Die gespeicherte Sitzung konnte nicht gelesen werden.</text>
+  <text key="ender.storage.connection_incompatible">Die Verbindung ist mit dem ausgewählten Dokumentenspeicher nicht kompatibel.</text>
+  <text key="ender.storage.stored_document_invalid">Das gespeicherte Dokument ist ungültig.</text>
+  <text key="ender.storage.stored_revision_invalid">Die gespeicherte Dokumentenrevision ist ungültig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Die Dokumentenspeicherung kann nicht innerhalb eines bestehenden Vorgangs schreiben.</text>
+</translations>

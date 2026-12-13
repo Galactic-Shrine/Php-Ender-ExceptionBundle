@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ur" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>ایک غیر متوقع غلطی ہوئی.</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>درخواست گزار ذرائع دریافت نہیں کیے گئے۔</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>بے نظیر بھٹو: {name}۔</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>آپ کو اس عمل کو انجام دینے کی اجازت نہیں ہے۔</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>ایک غیر متوقع غلطی ہوئی.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>دستاویزات میں تبدیلی ہو گئی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>یہ دستاویز پہلے ہی موجود ہے۔</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>غلطی کا پیغام نقل کرنے کے لیے غلطی کی نوعیت استعمال ہوتا ہے.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>حاصل شدہ پیام نامکمل ہے۔</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>یہ صارف اب پیغام کو جاری نہیں رکھ سکتا ۔</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>یہ صارف پیغام کو مکمل نہیں کر سکتا۔</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>محفوظ کردہ پیغام شناخت کنندہ کو کوکیو کی حامل قرار دیا جاتا ہے۔</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>راستے میں ایک غیر آئی ٹی پی کے طریقہ کار کو تبدیل کیا گیا.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>سیشن ڈیٹا محفوظ نہیں کیا جا سکتا۔</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>سیشن کو مثبت ہونا چاہئے ۔</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>محفوظ کردہ سیشن کو پڑھا نہیں جا سکا۔</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>منتخب دستاویزات کے ذخیرے سے اتصال قائم کیا گیا ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>محفوظ شدہ دستاویزات غیر قانونی ہیں۔</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>محفوظ شدہ دستاویزات کی ترمیم غیر قانونی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>دستاویزی ذخیرہ کسی موجودہ عمل کے اندر نہیں لکھ سکتا ۔</target></trans-unit>
+    </body>
+  </file>
+</xliff>

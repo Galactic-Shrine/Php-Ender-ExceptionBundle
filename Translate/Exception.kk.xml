@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Одан да некеу қанақтықты бар.</text>
+  <text key="Error.NotFound">Қаланың ең айқын ресурсы не айтылады.</text>
+  <text key="Error.InvalidArgument">Қаланың тұрақты тұрғындарының саны: {name}.</text>
+  <text key="Error.PermissionDenied">Қазіргі уақытта, оның операцияларымен таныстырылған жоқ.</text>
+  <text key="ender.error.generic">Одан да некеу қанақтықты бар.</text>
+  <text key="ender.storage.document_write_conflict">Қазіргі таңда бүкіл әлем қаржылық дағдарыста.Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Бұл тек тек тек іс-әрекет.</text>
+  <text key="ender.exception.mapping_invalid">Олардың ішіндегі ең көне апеллятив – үңгір.</text>
+  <text key="ender.messenger.delivery_incomplete">Қазіргі уақытта қағидалар мен қағидалар мен қағидалармен танымал.</text>
+  <text key="ender.messenger.delivery_lease_lost">Қазіргі уақытта, клиентiнiнiнiнiкiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнi.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Қазіргі уақытта, клиентiң қағидалардан тұтынуды.</text>
+  <text key="ender.messenger.identifier_incompatible">Қаланың ең айқын көрмесі ержеткен балалардың бір-бірімен танымал.</text>
+  <text key="ender.routing.method_invalid">Қазіргі таңда HTTP методологиясы бар.</text>
+  <text key="ender.session.data_invalid">Серіктің дағдарыстағы дағдарыстағы дағдарыстағы дағдарыстағы.</text>
+  <text key="ender.session.expected_revision_invalid">Серіктің қағидалар мен идеялар мен идеялар мен идеялар мен идеялар бар.</text>
+  <text key="ender.session.stored_record_invalid">Олардың сессиялар мен сессиялар мен сессиялар мен сессиялар бар.</text>
+  <text key="ender.storage.connection_incompatible">Қазіргі таңда бүкіл әлемнің бір-бірімен бір-бірімен бір-бірімен танымал.</text>
+  <text key="ender.storage.stored_document_invalid">Серіктің қағидалар мен қағидалар мен қағидалар мен қағидалар.</text>
+  <text key="ender.storage.stored_revision_invalid">Серіктің қағидалар мен қағидалар мен қағидалар мен қағидалар бар.</text>
+  <text key="ender.storage.write_requires_independent_operation">Олардың ішіндегі ең көне апеллятив – үңгір.</text>
+</translations>

@@ -1,0 +1,21 @@
+{
+  "Error.Generic": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "Error.NotFound": "ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ ଏତେ.",
+  "Error.PermissionDenied": "କେଉଁ ଲୋକମାନେ ଅଦା ଖାଇବା କଥା ନୁହେଁ!",
+  "ender.error.generic": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_write_conflict": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_exists": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.exception.mapping_invalid": "Straight to the Point କାମ ଦେଉନି ସଚେତନତା!",
+  "ender.messenger.delivery_incomplete": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.messenger.delivery_lease_lost": "ଏତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ କହିଥିଲେ.",
+  "ender.messenger.delivery_owner_invalid": "ଏତେବେଳେ ଏତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ ସେତେବେଳେ କହିଥିଲେ.",
+  "ender.messenger.identifier_incompatible": "Straight to the Point କାମ ଦେଉନି ସଚେତନତା!",
+  "ender.routing.method_invalid": "HTTP ଋଣ ଋଣ ଋଣ ଋଣ ଋଣ ଋଣ ଋଣ",
+  "ender.session.data_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.session.expected_revision_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.session.stored_record_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.connection_incompatible": "ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ ସତରେ.",
+  "ender.storage.stored_document_invalid": "ସତରେ ପଢନ୍ତୁ: The Saved Document is invalid.",
+  "ender.storage.stored_revision_invalid": "ସତରେ ପଢନ୍ତୁ ଏହି ସତରେ ପଢନ୍ତୁ.",
+  "ender.storage.write_requires_independent_operation": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st."
+}

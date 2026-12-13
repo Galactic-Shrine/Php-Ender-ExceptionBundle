@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Si è verificato un errore imprevisto.</text>
+  <text key="Error.NotFound">La risorsa richiesta non è stata trovata.</text>
+  <text key="Error.InvalidArgument">Argomento non valido: {name}.</text>
+  <text key="Error.PermissionDenied">Non hai il permesso di eseguire questa azione.</text>
+  <text key="ender.error.generic">Si è verificato un errore imprevisto.</text>
+  <text key="ender.storage.document_write_conflict">Il documento è cambiato. Ricaricalo e riprovare.</text>
+  <text key="ender.storage.document_exists">Questo documento esiste già.</text>
+  <text key="ender.exception.mapping_invalid">La mappatura dei messaggi di errore utilizza un tipo di eccezione non valido.</text>
+  <text key="ender.messenger.delivery_incomplete">Il messaggio ricevuto è incompleto.</text>
+  <text key="ender.messenger.delivery_lease_lost">Questo consumatore non può più elaborare il messaggio.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Questo consumatore non può completare il messaggio.</text>
+  <text key="ender.messenger.identifier_incompatible">L&#x27;identificativo del messaggio memorizzato è incompatibile con la configurazione della coda.</text>
+  <text key="ender.routing.method_invalid">Il percorso specifica un metodo HTTP non valido.</text>
+  <text key="ender.session.data_invalid">I dati di sessione non possono essere salvati.</text>
+  <text key="ender.session.expected_revision_invalid">La revisione della sessione deve essere positiva.</text>
+  <text key="ender.session.stored_record_invalid">La sessione salvata non poteva essere letta.</text>
+  <text key="ender.storage.connection_incompatible">La connessione è incompatibile con l&#x27;archiviazione del documento selezionato.</text>
+  <text key="ender.storage.stored_document_invalid">Il documento salvato non è valido.</text>
+  <text key="ender.storage.stored_revision_invalid">La revisione del documento salvato non è valida.</text>
+  <text key="ender.storage.write_requires_independent_operation">L&#x27;archiviazione dei documenti non può scrivere all&#x27;interno di un&#x27;operazione esistente.</text>
+</translations>

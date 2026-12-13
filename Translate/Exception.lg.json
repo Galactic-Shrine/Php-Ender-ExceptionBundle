@@ -1,0 +1,21 @@
+{
+  "Error.Generic": "Buli Buli Buli Buli Buli",
+  "Error.NotFound": "Inyanini, Inyanini, Inyanini",
+  "Error.PermissionDenied": "U U U U U U U U U U U U U U U U U U U",
+  "ender.error.generic": "Buli Buli Buli Buli Buli",
+  "ender.storage.document_write_conflict": "Dokumenti a waya. Reload it na retry.",
+  "ender.storage.document_exists": "Kino",
+  "ender.exception.mapping_invalid": "I-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message, i-Maping ye-Error Message.",
+  "ender.messenger.delivery_incomplete": "Tuba Tuba Tuba Tuba",
+  "ender.messenger.delivery_lease_lost": "Wawakabini, wawakabini, wawakabini.",
+  "ender.messenger.delivery_owner_invalid": "Tuba, Tuba, Tuba, Tuba, Tuba, Tuba",
+  "ender.messenger.identifier_incompatible": "I-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N-N",
+  "ender.routing.method_invalid": "Waya, waya, waya, waya, waya, waya",
+  "ender.session.data_invalid": "Buli Buli Buli Buli Buli Buli",
+  "ender.session.expected_revision_invalid": "Buli Buli Buli Buli Buli",
+  "ender.session.stored_record_invalid": "Buli Buli Buli Buli Buli Buli Buli Buli",
+  "ender.storage.connection_incompatible": "Lengo lengo lengo lengo lengo lengo lengo lengo",
+  "ender.storage.stored_document_invalid": "Inyanye ku-ku-ku.",
+  "ender.storage.stored_revision_invalid": "Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino Kino",
+  "ender.storage.write_requires_independent_operation": "Dokumenti ya ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku."
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Hi ha hagut un error inesperat.</text>
+  <text key="Error.NotFound">No s&#x27; ha trobat el recurs sol· licitat.</text>
+  <text key="Error.InvalidArgument">argument no vàlid: {name}.</text>
+  <text key="Error.PermissionDenied">No teniu permís per dur a terme aquesta acció.</text>
+  <text key="ender.error.generic">Hi ha hagut un error inesperat.</text>
+  <text key="ender.storage.document_write_conflict">El document ha canviat. Recarrega- lo i torneu- ho a provar.</text>
+  <text key="ender.storage.document_exists">Aquest document ja existeix.</text>
+  <text key="ender.exception.mapping_invalid">El mapa del missatge d&#x27; error usa un tipus d&#x27; excepció no vàlid.</text>
+  <text key="ender.messenger.delivery_incomplete">El missatge rebut és incomplet.</text>
+  <text key="ender.messenger.delivery_lease_lost">Aquest consumidor ja no pot processar el missatge.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Aquest consumidor no pot completar el missatge.</text>
+  <text key="ender.messenger.identifier_incompatible">L&#x27; identificador desat del missatge és incompatible amb la configuració de la cua.</text>
+  <text key="ender.routing.method_invalid">La ruta especifica un mètode HTTP no vàlid.</text>
+  <text key="ender.session.data_invalid">Les dades de la sessió no es poden desar.</text>
+  <text key="ender.session.expected_revision_invalid">La revisió de la sessió ha de ser positiva.</text>
+  <text key="ender.session.stored_record_invalid">No s&#x27; ha pogut llegir la sessió desada.</text>
+  <text key="ender.storage.connection_incompatible">La connexió és incompatible amb l&#x27; emmagatzematge del document seleccionat.</text>
+  <text key="ender.storage.stored_document_invalid">El document desat no és vàlid.</text>
+  <text key="ender.storage.stored_revision_invalid">La revisió del document desada no és vàlida.</text>
+  <text key="ender.storage.write_requires_independent_operation">L&#x27; emmagatzematge del document no pot escriure en una operació existent.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Prišlo je do nepričakovane napake.",
+  "Error.NotFound": "Zahtevani vir ni bil najden.",
+  "Error.InvalidArgument": "Neveljaven argument: {name}.",
+  "Error.PermissionDenied": "Nimate dovoljenja za to dejanje.",
+  "ender.error.generic": "Prišlo je do nepričakovane napake.",
+  "ender.storage.document_write_conflict": "Dokument se je spremenil. Ponovno ga naložite in poskusite znova.",
+  "ender.storage.document_exists": "Ta dokument že obstaja.",
+  "ender.exception.mapping_invalid": "Kartiranje sporočila o napaki uporablja neveljavno vrsto izjeme.",
+  "ender.messenger.delivery_incomplete": "Prejeto sporočilo je nepopolno.",
+  "ender.messenger.delivery_lease_lost": "Ta potrošnik ne more več obdelati sporočila.",
+  "ender.messenger.delivery_owner_invalid": "Ta potrošnik ne more izpolniti sporočila.",
+  "ender.messenger.identifier_incompatible": "Shranjen identifikator sporočila je nezdružljiv s konfiguracijo vrste.",
+  "ender.routing.method_invalid": "Trasa določa neveljavno metodo HTTP.",
+  "ender.session.data_invalid": "Podatki o seji ne morejo biti shranjeni.",
+  "ender.session.expected_revision_invalid": "Revizija seje mora biti pozitivna.",
+  "ender.session.stored_record_invalid": "Shranjene seje ni bilo moč prebrati.",
+  "ender.storage.connection_incompatible": "Povezava ni združljiva z izbranim shranjevanjem dokumentov.",
+  "ender.storage.stored_document_invalid": "Shranjen dokument je neveljaven.",
+  "ender.storage.stored_revision_invalid": "Revizija shranjenega dokumenta je neveljavna.",
+  "ender.storage.write_requires_independent_operation": "Shranjevanje dokumentov ne more pisati v okviru obstoječe operacije."
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">א טעות אין צפייה.</text>
+  <text key="Error.NotFound">אין די רענן איז א רענן.</text>
+  <text key="Error.InvalidArgument">אין טעלעפאָנירן טעלעפאָנירן {name}.</text>
+  <text key="Error.PermissionDenied">אין די אפשרות לערוך דעם מעשה.</text>
+  <text key="ender.error.generic">א טעות אין צפייה.</text>
+  <text key="ender.storage.document_write_conflict">ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער</text>
+  <text key="ender.storage.document_exists">די מסמך כבר קיים.</text>
+  <text key="ender.exception.mapping_invalid">די טענע טענע טענע טענע טענע טענע טענע טענע.</text>
+  <text key="ender.messenger.delivery_incomplete">די הודעה איז לא מלאה.</text>
+  <text key="ender.messenger.delivery_lease_lost">עס איז אין די מסעדה.</text>
+  <text key="ender.messenger.delivery_owner_invalid">עס איז לא יכול להשלים את ההודעה.</text>
+  <text key="ender.messenger.identifier_incompatible">די פּרייַזאַם איז אינפֿאָרמאַציע מיט אינפֿאָרמאַציע מיט אינפֿאָרמאַציע.</text>
+  <text key="ender.routing.method_invalid">די פּרייַז איז אַ פאַל HTTP שיטה.</text>
+  <text key="ender.session.data_invalid">דעריבער אין דעריבער נתונים.</text>
+  <text key="ender.session.expected_revision_invalid">די ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת</text>
+  <text key="ender.session.stored_record_invalid">דער ישיבה איז לא יכול לקרא.</text>
+  <text key="ender.storage.connection_incompatible">די קישור איז אינטראקטיבי מיט די בחירת תיעוד אחסון.</text>
+  <text key="ender.storage.stored_document_invalid">די טקסט איז געווען אפעל.</text>
+  <text key="ender.storage.stored_revision_invalid">די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז.</text>
+  <text key="ender.storage.write_requires_independent_operation">אין די טעלעפאָנירן אין די טעלעפאָנירן אין די טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן.</text>
+</translations>

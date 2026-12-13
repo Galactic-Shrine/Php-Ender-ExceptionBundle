@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Yn it eardere eilân is in onverwachte fout gebeurd.</text>
+  <text key="Error.NotFound">De begjinde brûken wurde noch net fûn.</text>
+  <text key="Error.PermissionDenied">U hat gjin toestemming om dizze aksje te meitsjen.</text>
+  <text key="ender.error.generic">Yn it eardere eilân is in onverwachte fout gebeurd.</text>
+  <text key="ender.storage.document_write_conflict">It dokumint is gewoan. Reload it en retry.</text>
+  <text key="ender.storage.document_exists">Dit dokumint is al út.</text>
+  <text key="ender.exception.mapping_invalid">De foardere melding mapping brûkt in invalid exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">De beskriuwing is incomplete.</text>
+  <text key="ender.messenger.delivery_lease_lost">It konsument is no langer yn staat om de boodschap te ferhâlden.</text>
+  <text key="ender.messenger.delivery_owner_invalid">It konsument is noch gjin beskriuwing oan.</text>
+  <text key="ender.messenger.identifier_incompatible">De ynstallearre melding identifier is incompatible mei de koal konfiguraasje.</text>
+  <text key="ender.routing.method_invalid">De rute spesifisearret in falle HTTP methode.</text>
+  <text key="ender.session.data_invalid">De sesje gegevens binne ek noch ûnbekend.</text>
+  <text key="ender.session.expected_revision_invalid">De revision fan de sesje moet posityf wees.</text>
+  <text key="ender.session.stored_record_invalid">De beskermde sesje waard no leart.</text>
+  <text key="ender.storage.connection_incompatible">De verbinding is incompatible mei it selektearre dokumint opslaan.</text>
+  <text key="ender.storage.stored_document_invalid">De ynspirearre dokumint is ynleefd.</text>
+  <text key="ender.storage.stored_revision_invalid">De ynspirearre dokumint revisje is in feroar.</text>
+  <text key="ender.storage.write_requires_independent_operation">It dokumint opslaan wurdt no yn &#x27;e existente operaasje skriuwe.</text>
+</translations>

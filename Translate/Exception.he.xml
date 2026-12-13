@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">אירעה שגיאה בלתי צפויה.</text>
+  <text key="Error.NotFound">המשאב המבוקש לא נמצא.</text>
+  <text key="Error.InvalidArgument">ארגומנט לא תקין: {name}.</text>
+  <text key="Error.PermissionDenied">אין לך רשות לבצע את הפעולה הזו.</text>
+  <text key="ender.error.generic">אירעה שגיאה בלתי צפויה.</text>
+  <text key="ender.storage.document_write_conflict">המסמך השתנה, ריתוך אותו וחזור.</text>
+  <text key="ender.storage.document_exists">מסמך זה כבר קיים.</text>
+  <text key="ender.exception.mapping_invalid">מיפוי הודעת השגיאה משתמש בסוג יוצא דופן לא חוקי.</text>
+  <text key="ender.messenger.delivery_incomplete">המסר המתקבל אינו שלם.</text>
+  <text key="ender.messenger.delivery_lease_lost">צרכן זה כבר לא יכול לעבד את ההודעה.</text>
+  <text key="ender.messenger.delivery_owner_invalid">צרכן זה לא יכול להשלים את ההודעה.</text>
+  <text key="ender.messenger.identifier_incompatible">מזהה ההודעה המאוחסן אינו תואם את תצורת התור.</text>
+  <text key="ender.routing.method_invalid">המסלול מפרט שיטה HTTP לא חוקית.</text>
+  <text key="ender.session.data_invalid">לא ניתן להציל את נתוני הישיבה.</text>
+  <text key="ender.session.expected_revision_invalid">תיקון הפגישה חייב להיות חיובי.</text>
+  <text key="ender.session.stored_record_invalid">לא ניתן לקרוא את הישיבה המחוסנת.</text>
+  <text key="ender.storage.connection_incompatible">הקשר אינו עולה בקנה אחד עם אחסון המסמכים שנבחר.</text>
+  <text key="ender.storage.stored_document_invalid">המסמך שנשמר הוא בלתי חוקי.</text>
+  <text key="ender.storage.stored_revision_invalid">שחזור המסמך שנשמר הוא בלתי חוקי.</text>
+  <text key="ender.storage.write_requires_independent_operation">אחסון מסמכים אינו יכול לכתוב במסגרת פעולה קיימת.</text>
+</translations>

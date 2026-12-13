@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="Error.Generic">ހީނުކުރާފަދަ ގޯހެއް މެދުވެރިވިއެވެ.</text>
+  <text key="Error.NotFound">އެދުނު ވަސީލަތް ފެނިފައެއް ނުވެއެވެ.</text>
+  <text key="ender.error.generic">ހީނުކުރާފަދަ ގޯހެއް މެދުވެރިވިއެވެ.</text>
+  <text key="ender.messenger.delivery_incomplete">ލިބިފައިވާ މެސެޖަކީ ފުރިހަމަ ނުވާ މެސެޖެކެވެ.</text>
+  <text key="ender.session.stored_record_invalid">ރައްކާކުރި ސެޝަން ކިޔެވޭކަށް ނުވެއެވެ.</text>
+</translations>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Un eau eau eau eau eau eau.</text>
+  <text key="Error.NotFound">D&#x27;aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul a</text>
+  <text key="Error.PermissionDenied">U e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.error.generic">Un eau eau eau eau eau eau.</text>
+  <text key="ender.storage.document_write_conflict">D&#x27;Arte e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e.</text>
+  <text key="ender.storage.document_exists">Dat e e e dat e dat e dat e dat.</text>
+  <text key="ender.exception.mapping_invalid">De Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping.</text>
+  <text key="ender.messenger.delivery_incomplete">D&#x27;e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.messenger.delivery_lease_lost">D&#x27;euro euro euro euro euro euro euro euro euro euro euro.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Un consumer e po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po</text>
+  <text key="ender.messenger.identifier_incompatible">D&#x27;eid de messenger e eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid</text>
+  <text key="ender.routing.method_invalid">D&#x27;aul an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP.</text>
+  <text key="ender.session.data_invalid">Datas de la sedision e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.session.expected_revision_invalid">D&#x27;aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.session.stored_record_invalid">D&#x27;aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.storage.connection_incompatible">Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.storage.stored_document_invalid">D&#x27;Arte e&#x27;l document e&#x27;l e&#x27;l e&#x27;l e&#x27;l e&#x27;l e&#x27;l e&#x27;l e.</text>
+  <text key="ender.storage.stored_revision_invalid">D&#x27;a&#x27;m e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</text>
+  <text key="ender.storage.write_requires_independent_operation">D&#x27;Arte e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Nisy fahadisoana tsy nahatratra.",
+  "Error.NotFound": "Tsy hita ny vokatry ny vokatry ny fangatahana.",
+  "Error.InvalidArgument": "Ny antontan-taratasy tsy voatery: {name}.",
+  "Error.PermissionDenied": "Tsy manana fahazoan-dàlana hanaovana izany asa izany.",
+  "ender.error.generic": "Nisy fahadisoana tsy nahatratra.",
+  "ender.storage.document_write_conflict": "Ny dokam-barotra dia niova. ny fametrahana sy ny fandefasana.",
+  "ender.storage.document_exists": "Ny dokam-barotra dia efa misy.",
+  "ender.exception.mapping_invalid": "Ny fametrahana ny hafatra fahadisoana dia mampiasa karazana fahalalahana tsy misy.",
+  "ender.messenger.delivery_incomplete": "Ny hafatra efa nandray dia tsy feno.",
+  "ender.messenger.delivery_lease_lost": "Ny mpanjifa dia tsy afaka manatanteraka ny hafatra intsony.",
+  "ender.messenger.delivery_owner_invalid": "Ny mpanjifa dia tsy afaka manatanteraka ny hafatra.",
+  "ender.messenger.identifier_incompatible": "Ny fametrahana ny hafatra dia tsy mifanaraka amin'ny fametrahana ny kintana.",
+  "ender.routing.method_invalid": "Ny lalana dia manamarika ny fomba HTTP tsy misy.",
+  "ender.session.data_invalid": "Tsy afaka mamonjy ny angon-drakitra.",
+  "ender.session.expected_revision_invalid": "Ny fanadihadiana amin'ny fivoriana dia tokony ho tsara.",
+  "ender.session.stored_record_invalid": "Tsy azo jerena ny fivoriana voatahiry.",
+  "ender.storage.connection_incompatible": "Ny fifandraisana dia tsy mifanaraka amin'ny fametrahana ny dokam-barotra voafidy.",
+  "ender.storage.stored_document_invalid": "Ny dokam-barotra voatahiry dia tsy voafetra.",
+  "ender.storage.stored_revision_invalid": "Ny famerenana ny dokam-barotra dia tsy azo atao.",
+  "ender.storage.write_requires_independent_operation": "Ny fametrahana ny dokam-barotra dia tsy azo jerena ao anatin'ny asa misy."
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">አንድ አስደናቂ ስሜት ተደርጓል.</text>
+  <text key="Error.NotFound">የሚፈልጉ የኃይል ማግኘት አይችልም.</text>
+  <text key="Error.InvalidArgument">አግኝቷል: {name}.</text>
+  <text key="Error.PermissionDenied">እርስዎ ይህ መሣሪያ ለማስተካከል ማረጋገጫ አይችልም.</text>
+  <text key="ender.error.generic">አንድ አስደናቂ ስሜት ተደርጓል.</text>
+  <text key="ender.storage.document_write_conflict">የኮምፒውተር ተለዋጭ ነው. የኮምፒውተር ተለዋጭ ነው. የኮምፒውተር ተለዋጭ ነው.</text>
+  <text key="ender.storage.document_exists">ይህ ቪዲዮ አሁን ነው.</text>
+  <text key="ender.exception.mapping_invalid">ስሪት ልክ ማውጫ አንድ ምልክት ምልክት ምልክት ምልክት ምልክት ምልክት ምልክት.</text>
+  <text key="ender.messenger.delivery_incomplete">ያግኙን ያግኙን ያግኙን ያግኙን ያግኙን ያግኙን.</text>
+  <text key="ender.messenger.delivery_lease_lost">ይህ ደንበኞች ተጨማሪ ያግኙ አይችልም.</text>
+  <text key="ender.messenger.delivery_owner_invalid">ይህ ደንበኞች እባክዎን ይመልከቱ.</text>
+  <text key="ender.messenger.identifier_incompatible">የተቀደበቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀቀ</text>
+  <text key="ender.routing.method_invalid">የ маршрут በ HTTP መሣሪያ አግኝቷል.</text>
+  <text key="ender.session.data_invalid">የሙከራ መረጃ ማውረድ አይችልም.</text>
+  <text key="ender.session.expected_revision_invalid">የሽያጭ ልምምድ ይሆናል 긍정적.</text>
+  <text key="ender.session.stored_record_invalid">የሙከራ መጋቢት ሊሆን ይችላል አይደለም.</text>
+  <text key="ender.storage.connection_incompatible">የኮምፒውተር የተወሰነ የኮምፒውተር መሣሪያዎች ጋር የተወሰነ የኮምፒውተር መሣሪያዎች ጋር የተወሰነ የኮምፒውተር መሣሪያዎች ነው.</text>
+  <text key="ender.storage.stored_document_invalid">የተጠበቀ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ.</text>
+  <text key="ender.storage.stored_revision_invalid">የተጠበቀ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ</text>
+  <text key="ender.storage.write_requires_independent_operation">የኮምፒውተር መሣሪያዎች ውስጥ የተመሠረተ መሣሪያዎች ሊሆን ይችላል.</text>
+</translations>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ukukhanyisa isilinganiso.</text>
+  <text key="Error.NotFound">I-resource isicelo ayikeza.</text>
+  <text key="Error.InvalidArgument">Umthamo engcono: {name}.</text>
+  <text key="Error.PermissionDenied">Ingabe ufuna ukuxhumana lokhu ukunciphisa.</text>
+  <text key="ender.error.generic">Ukukhanyisa isilinganiso.</text>
+  <text key="ender.storage.document_write_conflict">I-Document has changed. Reload it and retry. I-Document has changed. I-Document has changed. I-Document has changed. I-Document has changed.</text>
+  <text key="ender.storage.document_exists">I-Document Ngaphezu kwalokho.</text>
+  <text key="ender.exception.mapping_invalid">I-Error Message Mapping usebenzisa i-Invalid Exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">I-Message ye-Message ye-Message ye-Message ye-Message ye-Message ye-Message</text>
+  <text key="ender.messenger.delivery_lease_lost">I-Consumer ayikeza ku-process the message.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Umgangatho ayikwazi ukufumanisa imizuzu.</text>
+  <text key="ender.messenger.identifier_incompatible">I-Identifier ye-message ye-Speed kuyinto isikhwama nge-configuration ye-coue.</text>
+  <text key="ender.routing.method_invalid">I-route isikhumba isikhumba isikhumba isikhumba isikhumba HTTP.</text>
+  <text key="ender.session.data_invalid">I-Session data ayikuthunyelwe.</text>
+  <text key="ender.session.expected_revision_invalid">Ukusebenza kwe-Session must be positive.</text>
+  <text key="ender.session.stored_record_invalid">I-Save Session ayikuthunyelwa.</text>
+  <text key="ender.storage.connection_incompatible">I-connection is incompatible with the selected document storage. I-connection is incompatible with the selected document storage.</text>
+  <text key="ender.storage.stored_document_invalid">I-Document isikhumba.</text>
+  <text key="ender.storage.stored_revision_invalid">I-Document Revision isikhwama.</text>
+  <text key="ender.storage.write_requires_independent_operation">I-Document storage ayikeza ku-writ within a existing operations.</text>
+</translations>

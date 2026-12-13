@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="th" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>เกิดข้อผิดพลาดที่ไม่คาดคิดขึ้น</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>ไม่พบทรัพยากรที่ร้องขอมา</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>คําอธิบายที่ไม่ถูกต้อง: {name}</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>คุณไม่ได้รับอนุญาตให้ทําการกระทํานี้</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>เกิดข้อผิดพลาดที่ไม่คาดคิดขึ้น</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>เอกสารมีการเปลี่ยนแปลง โปรดเรียกมันใหม่อีกครั้งแล้วลองใหม่</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>มีเอกสารนี้อยู่แล้ว</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>การส่งข้อความผิดพลาดใช้ชนิดยกเว้นไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>ข้อความที่ได้รับยังไม่สมบูรณ์</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>ผู้ บริโภค คน นี้ ไม่ สามารถ ประมวล ข้อ ความ ได้ อีก ต่อ ไป.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>ผู้ บริโภค คน นี้ ไม่ สามารถ ทํา ให้ ข่าวสาร นั้น สําเร็จ ได้.</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>ส่วนแสดงตัวจดหมายที่เก็บไว้ไม่เข้ากันกับการปรับแต่งคิว</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>เส้นทางนี้กําหนดวิธีการ HTTP ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>ไม่สามารถบันทึกข้อมูลกลุ่มงานได้</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>การแก้ไขกลุ่มงานจะต้องเป็นบวก</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>ไม่สามารถอ่านกลุ่มงานที่ถูกบันทึกได้</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>การเชื่อมต่อไม่เข้ากันกับที่เก็บเอกสารที่เลือกไว้</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>เอกสารที่ถูกบันทึกใช้งานไม่ได้</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>เอกสารที่บันทึกไว้แก้ไขไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>ไม่สามารถเขียนบันทึกเอกสารภายในปฏิบัติการที่มีอยู่ได้</target></trans-unit>
+    </body>
+  </file>
+</xliff>

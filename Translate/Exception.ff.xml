@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="Error.NotFound">Mo, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="Error.PermissionDenied">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.error.generic">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.storage.document_write_conflict">Dokumenti ko. Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Dokumenti, ko, ko.</text>
+  <text key="ender.exception.mapping_invalid">Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi Modi M</text>
+  <text key="ender.messenger.delivery_incomplete">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.messenger.delivery_lease_lost">Taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan, taan.</text>
+  <text key="ender.messenger.identifier_incompatible">Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, M</text>
+  <text key="ender.routing.method_invalid">HTTP، HTTP، HTTP، HTTP، HTTP، HTTP، HTTP، HTTP.</text>
+  <text key="ender.session.data_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.session.expected_revision_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.session.stored_record_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.storage.connection_incompatible">Sa so, sa so, sa so, sa so, sa so.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumenti sa so, sa so, sa so, sa so.</text>
+  <text key="ender.storage.stored_revision_invalid">Dokumenta&#x27;s Revision is invalid.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumenta&#x27;s storage cannot write within an existing operation.</text>
+</translations>

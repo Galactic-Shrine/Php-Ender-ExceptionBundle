@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Se produjo un error inesperado.",
+  "Error.NotFound": "No se encontró el recurso solicitado.",
+  "Error.InvalidArgument": "Argumento no válido: {name}.",
+  "Error.PermissionDenied": "Usted no tiene permiso para realizar esta acción.",
+  "ender.error.generic": "Se produjo un error inesperado.",
+  "ender.storage.document_write_conflict": "El documento ha cambiado. Recargarlo y reingresar.",
+  "ender.storage.document_exists": "Este documento ya existe.",
+  "ender.exception.mapping_invalid": "El mapeo del mensaje de error utiliza un tipo de excepción inválido.",
+  "ender.messenger.delivery_incomplete": "El mensaje recibido es incompleto.",
+  "ender.messenger.delivery_lease_lost": "Este consumidor ya no puede procesar el mensaje.",
+  "ender.messenger.delivery_owner_invalid": "Este consumidor no puede completar el mensaje.",
+  "ender.messenger.identifier_incompatible": "El identificador de mensajes almacenados es incompatible con la configuración de cola.",
+  "ender.routing.method_invalid": "La ruta especifica un método HTTP invalidado.",
+  "ender.session.data_invalid": "Los datos de la sesión no se pueden guardar.",
+  "ender.session.expected_revision_invalid": "La revisión del período de sesiones debe ser positiva.",
+  "ender.session.stored_record_invalid": "No se podía leer la sesión salvada.",
+  "ender.storage.connection_incompatible": "La conexión es incompatible con el almacenamiento de documentos seleccionado.",
+  "ender.storage.stored_document_invalid": "El documento guardado es inválido.",
+  "ender.storage.stored_revision_invalid": "La revisión del documento guardada es nula.",
+  "ender.storage.write_requires_independent_operation": "El almacenamiento de documentos no puede escribir dentro de una operación existente."
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">ਨਹੀ ਹੈ, ਜੋ ਕਿ ਇੱਕ ਨਹੀ ਹੈ, ਇੱਕ ਨਹੀ ਹੈ.</text>
+  <text key="Error.NotFound">ਖੋਜ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ.</text>
+  <text key="Error.InvalidArgument">Invalid arguments: {name} ਅਲਮੀਨੀਅਮ.</text>
+  <text key="Error.PermissionDenied">ਤੁਹਾਨੂੰ ਇਸ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.error.generic">ਨਹੀ ਹੈ, ਜੋ ਕਿ ਇੱਕ ਨਹੀ ਹੈ, ਇੱਕ ਨਹੀ ਹੈ.</text>
+  <text key="ender.storage.document_write_conflict">ਟਿੱਪਣੀ ਤਬਦੀਲ ਕੀਤਾ ਗਿਆ ਹੈ. ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਡਾਊਨਲੋਡ ਕਰੋ.</text>
+  <text key="ender.storage.document_exists">ਇਹ ਸਿਸਟਮ ਇੱਥੇ ਹੈ.</text>
+  <text key="ender.exception.mapping_invalid">ਇਲੈਕਟ੍ਰਿਕ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ</text>
+  <text key="ender.messenger.delivery_incomplete">ਪੋਸਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ.</text>
+  <text key="ender.messenger.delivery_lease_lost">ਇਸ ਗਾਹਕ ਨੂੰ ਹੋਰ ਸੰਪਰਕ ਕਰ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.messenger.delivery_owner_invalid">ਇਹ ਗਾਹਕ ਸੰਪਰਕ ਨੂੰ ਪੂਰਾ ਕਰ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.messenger.identifier_incompatible">ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;</text>
+  <text key="ender.routing.method_invalid">ਲੰਬਾਈ ਦੇ ਤੌਰ ਤੇ HTTP ਦਾ ਨੁਕਸਾਨ ਹੈ.</text>
+  <text key="ender.session.data_invalid">ਸਿਸਟਮ ਡਾਟਾ ਨੂੰ ਰੀਅਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.session.expected_revision_invalid">ਸਿਸਟਮ ਦੀ ਨਿਯਮ ਨੂੰ ਚੰਗਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ</text>
+  <text key="ender.session.stored_record_invalid">ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ</text>
+  <text key="ender.storage.connection_incompatible">ਸੰਪਰਕ ਦੇ ਤੌਰ ਤੇ, ਇਹ ਸੰਪਰਕ ਦੇ ਤੌਰ ਤੇ ਸੰਪਰਕ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਕਿ ਚੋਣ ਕੀਤਾ ਗਿਆ ਹੈ.</text>
+  <text key="ender.storage.stored_document_invalid">ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ</text>
+  <text key="ender.storage.stored_revision_invalid">ਪ੍ਰਸਿੱਧ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਸਿੱਧ ਨਹੀ ਹੈ.</text>
+  <text key="ender.storage.write_requires_independent_operation">ਫੀਚਰ ਦੀ ਰਜਿਸਟਰੇਸ਼ਨ ਇੱਕ ਇਲੈਕਟ੍ਰਿਕ ਫੀਚਰ ਵਿੱਚ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ.</text>
+</translations>

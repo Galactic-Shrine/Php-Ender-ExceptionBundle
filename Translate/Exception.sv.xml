@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ett oväntat fel inträffade.</text>
+  <text key="Error.NotFound">Den begärda resursen hittades inte.</text>
+  <text key="Error.PermissionDenied">Du har inte tillåtelse att utföra denna åtgärd.</text>
+  <text key="ender.error.generic">Ett oväntat fel inträffade.</text>
+  <text key="ender.storage.document_write_conflict">Dokumentet har ändrats. Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Detta dokument finns redan.</text>
+  <text key="ender.exception.mapping_invalid">Felmeddelandet kartläggning använder en ogiltig undantagstyp.</text>
+  <text key="ender.messenger.delivery_incomplete">Det mottagna budskapet är ofullständigt.</text>
+  <text key="ender.messenger.delivery_lease_lost">Denna konsument kan inte längre bearbeta meddelandet.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Denna konsument kan inte slutföra meddelandet.</text>
+  <text key="ender.messenger.identifier_incompatible">Den lagrade meddelandeidentifieraren är oförenlig med kökonfigurationen.</text>
+  <text key="ender.routing.method_invalid">Rutten anger en ogiltig HTTP-metod.</text>
+  <text key="ender.session.data_invalid">sessionsdata kan inte sparas.</text>
+  <text key="ender.session.expected_revision_invalid">Sessionens revidering måste vara positiv.</text>
+  <text key="ender.session.stored_record_invalid">Den sparade sessionen kunde inte läsas.</text>
+  <text key="ender.storage.connection_incompatible">Anslutningen är oförenlig med den valda dokumentlagringen.</text>
+  <text key="ender.storage.stored_document_invalid">Det sparade dokumentet är ogiltigt.</text>
+  <text key="ender.storage.stored_revision_invalid">Den sparade dokumentrevideringen är ogiltig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentlagring kan inte skriva inom en befintlig operation.</text>
+</translations>

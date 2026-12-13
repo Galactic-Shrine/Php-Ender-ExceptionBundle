@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Бына несчастья ошибка була.",
+  "Error.NotFound": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "Error.InvalidArgument": "Цитата килтереү индексы: {name}.",
+  "Error.PermissionDenied": "Эй, ти нимә разрешением был.",
+  "ender.error.generic": "Бына несчастья ошибка була.",
+  "ender.storage.document_write_conflict": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.storage.document_exists": "Цитата килтереү индексы әйтте.",
+  "ender.exception.mapping_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.messenger.delivery_incomplete": "Цитата килтереү индексы әйтәләр.",
+  "ender.messenger.delivery_lease_lost": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.messenger.delivery_owner_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.messenger.identifier_incompatible": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.routing.method_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.session.data_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.session.expected_revision_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.session.stored_record_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.storage.connection_incompatible": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.storage.stored_document_invalid": "Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль",
+  "ender.storage.stored_revision_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.",
+  "ender.storage.write_requires_independent_operation": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда ("
+}

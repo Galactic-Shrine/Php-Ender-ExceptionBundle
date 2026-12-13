@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Digg, digg, digg.</text>
+  <text key="Error.NotFound">Digg, digg, digg, digg.</text>
+  <text key="Error.InvalidArgument">Digg: {name}.</text>
+  <text key="Error.PermissionDenied">Yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii.</text>
+  <text key="ender.error.generic">Digg, digg, digg.</text>
+  <text key="ender.storage.document_write_conflict">Dokumend mu. Reload it &amp; retry.</text>
+  <text key="ender.storage.document_exists">Yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii.</text>
+  <text key="ender.exception.mapping_invalid">Wolof, Wolof, Wolof</text>
+  <text key="ender.messenger.delivery_incomplete">Digg, digg, digg.</text>
+  <text key="ender.messenger.delivery_lease_lost">Digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.messenger.delivery_owner_invalid">Tali-tél: Tali-tél: Tali-tél: Tali-tél: Tali-tél:</text>
+  <text key="ender.messenger.identifier_incompatible">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.routing.method_invalid">Route.com.lu.com.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu.lu</text>
+  <text key="ender.session.data_invalid">Session data saag ko.</text>
+  <text key="ender.session.expected_revision_invalid">Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag</text>
+  <text key="ender.session.stored_record_invalid">Yu-Gi-Gi-Gi-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju-Ju</text>
+  <text key="ender.storage.connection_incompatible">Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag.</text>
+  <text key="ender.storage.stored_document_invalid">Digg-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.storage.stored_revision_invalid">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumenn saku ko bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi</text>
+</translations>

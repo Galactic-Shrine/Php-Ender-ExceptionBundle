@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "एक अप्रत्याशित त्रुटि हो ।",
+  "Error.NotFound": "अनुरोधित संसाधन खोजिएको छ ।",
+  "Error.InvalidArgument": "अयोग्य तर्क: {name}।",
+  "Error.PermissionDenied": "यो प्रक्रियाको अनुमति नै छ ।",
+  "ender.error.generic": "एक अप्रत्याशित त्रुटि हो ।",
+  "ender.storage.document_write_conflict": "यो प्रक्रिया परिवर्तन हुन सक्छ, पुनः पुनः पुनः पुनः पुनः पुनः।",
+  "ender.storage.document_exists": "यो पुस्तक अब मौजूद छ ।",
+  "ender.exception.mapping_invalid": "त्रुटि संदेशको मानचित्रमा एक अयोग्य अपवाद प्रकारको प्रयोग हुन सक्छ।",
+  "ender.messenger.delivery_incomplete": "यसका लागि प्राप्त संदेश अनि पूर्ण हो ।",
+  "ender.messenger.delivery_lease_lost": "यसका लागि उपभोक्ताको संदेश अब संसाधित नै हो ।",
+  "ender.messenger.delivery_owner_invalid": "यसका लागि उपभोक्ताको संदेश पूरा गर्न सकेको छैन ।",
+  "ender.messenger.identifier_incompatible": "यसकाे मूल कन्टेक्चर र कन्टेक्चर र कन्टेक्चर र कन्टेक्चर पनि छ ।",
+  "ender.routing.method_invalid": "यसका लागि विफल HTTP विधि निर्दिष्ट छ ।",
+  "ender.session.data_invalid": "बैठकको डेटा संग्रहीत हुन सकेको छैन ।",
+  "ender.session.expected_revision_invalid": "बैठकको सुधार सकारात्मक हो ।",
+  "ender.session.stored_record_invalid": "यसमा बचाए गए सत्र को पढ़ाई हुन सकेन ।",
+  "ender.storage.connection_incompatible": "यसका लागि विशिष्ट दस्तावेज संग्रहीत हुनुपर्छ ।",
+  "ender.storage.stored_document_invalid": "असुरक्षा छ र असुरक्षा छ ।",
+  "ender.storage.stored_revision_invalid": "रद्द दस्तावेज परिवर्तन अभाव छ ।",
+  "ender.storage.write_requires_independent_operation": "पुस्तकालय हुनुभन्दा महत्त्वपूर्ण पक्ष हो– त्यहाँ उत्कृष्ट पुस्तक उपलब्ध हुनु ।"
+}

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "एक अप्रत्याशित त्रुटि हुई।",
+  "Error.NotFound": "अनुरोधित संसाधन नहीं मिला था।",
+  "Error.InvalidArgument": "अवैध तर्क: {name}।",
+  "Error.PermissionDenied": "इस कार्रवाई को करने के लिए आपको अनुमति नहीं है।",
+  "ender.error.generic": "एक अप्रत्याशित त्रुटि हुई।",
+  "ender.storage.document_write_conflict": "दस्तावेज़ बदल गया है। इसे फिर से लोड करें और पुनः प्रयास करें।",
+  "ender.storage.document_exists": "यह दस्तावेज़ पहले से ही मौजूद है।",
+  "ender.exception.mapping_invalid": "त्रुटि संदेश मानचित्रण एक अवैध अपवाद प्रकार का उपयोग करता है।",
+  "ender.messenger.delivery_incomplete": "प्राप्त संदेश अपूर्ण है।",
+  "ender.messenger.delivery_lease_lost": "यह उपभोक्ता अब संदेश की प्रक्रिया नहीं कर सकता है।",
+  "ender.messenger.delivery_owner_invalid": "यह उपभोक्ता संदेश को पूरा नहीं कर सकता।",
+  "ender.messenger.identifier_incompatible": "संग्रहीत संदेश पहचानकर्ता कतार विन्यास के साथ असंगत है।",
+  "ender.routing.method_invalid": "मार्ग एक अवैध HTTP विधि निर्दिष्ट करता है।",
+  "ender.session.data_invalid": "सत्र डेटा को बचाया नहीं जा सकता है।",
+  "ender.session.expected_revision_invalid": "सत्र संशोधन सकारात्मक होना चाहिए।",
+  "ender.session.stored_record_invalid": "सहेजे गए सत्र को पढ़ा नहीं जा सकता।",
+  "ender.storage.connection_incompatible": "कनेक्शन चयनित दस्तावेज़ भंडारण के साथ असंगत है।",
+  "ender.storage.stored_document_invalid": "सहेजा गया दस्तावेज़ अमान्य है।",
+  "ender.storage.stored_revision_invalid": "सहेजे गए दस्तावेज़ संशोधन अमान्य है।",
+  "ender.storage.write_requires_independent_operation": "दस्तावेज़ भंडारण मौजूदा संचालन के भीतर नहीं लिख सकता है।"
+}

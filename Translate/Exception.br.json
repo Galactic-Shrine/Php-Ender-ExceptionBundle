@@ -1,0 +1,21 @@
+{
+  "Error.Generic": "Un eau eau eau eau eau eau.",
+  "Error.NotFound": "D'aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul a",
+  "Error.PermissionDenied": "U e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.error.generic": "Un eau eau eau eau eau eau.",
+  "ender.storage.document_write_conflict": "D'Arte e'u e'u e'u e'u e'u e'u e'u e'u e'u e.",
+  "ender.storage.document_exists": "Dat e e e dat e dat e dat e dat.",
+  "ender.exception.mapping_invalid": "De Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping e Mapping.",
+  "ender.messenger.delivery_incomplete": "D'e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.messenger.delivery_lease_lost": "D'euro euro euro euro euro euro euro euro euro euro euro.",
+  "ender.messenger.delivery_owner_invalid": "Un consumer e po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po",
+  "ender.messenger.identifier_incompatible": "D'eid de messenger e eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid eid",
+  "ender.routing.method_invalid": "D'aul an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP methode an HTTP.",
+  "ender.session.data_invalid": "Datas de la sedision e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.session.expected_revision_invalid": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.session.stored_record_invalid": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.connection_incompatible": "Sa' e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.stored_document_invalid": "D'Arte e'l document e'l e'l e'l e'l e'l e'l e'l e.",
+  "ender.storage.stored_revision_invalid": "D'a'm e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e",
+  "ender.storage.write_requires_independent_operation": "D'Arte e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document e-Document."
+}

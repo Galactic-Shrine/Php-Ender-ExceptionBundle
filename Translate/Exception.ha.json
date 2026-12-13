@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Yanzuwa da yanzuwa da yanzuwa.",
+  "Error.NotFound": "The kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan kayan.",
+  "Error.InvalidArgument": "Invalid argumen: {name}.",
+  "Error.PermissionDenied": "Yana da ka iya sauke da wannan aiki.",
+  "ender.error.generic": "Yanzuwa da yanzuwa da yanzuwa.",
+  "ender.storage.document_write_conflict": "The document has changed. Reload it da kuma retry.",
+  "ender.storage.document_exists": "Wannan document ya ce.",
+  "ender.exception.mapping_invalid": "The error message maping uses a invalid exception type.",
+  "ender.messenger.delivery_incomplete": "Sa'an sa'an sa'an sa'an sa'an sa'an",
+  "ender.messenger.delivery_lease_lost": "Wannan abokan ciniki ne mai amfani da kayayyakin.",
+  "ender.messenger.delivery_owner_invalid": "Wannan amfani yana da wani amfani da za a iya samar da wannan message.",
+  "ender.messenger.identifier_incompatible": "The kayayyakin message identifier ne incompatible tare da kayayyakin configuration.",
+  "ender.routing.method_invalid": "Ruta yana da ƙarfi a kan HTTP na'urorin.",
+  "ender.session.data_invalid": "The session data ne ka iya sauke.",
+  "ender.session.expected_revision_invalid": "Sa'an aiki da aka yi a yi a yi a yi a yi.",
+  "ender.session.stored_record_invalid": "The sauri session zai iya sauke.",
+  "ender.storage.connection_incompatible": "Sa'an ne mai sa'an sa'an sa'an sa'an sa'an sa'an sa.",
+  "ender.storage.stored_document_invalid": "The kayayyakin da kuma kayayyakin ne mai amfani.",
+  "ender.storage.stored_revision_invalid": "The kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.",
+  "ender.storage.write_requires_independent_operation": "Kayan aiki ne mai amfani da kayan aiki a cikin kayan aiki."
+}

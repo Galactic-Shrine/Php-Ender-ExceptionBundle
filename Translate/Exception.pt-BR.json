@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Um erro inesperado ocorreu.",
+  "Error.NotFound": "O recurso solicitado não foi encontrado.",
+  "Error.InvalidArgument": "Argumento inválido: {name}.",
+  "Error.PermissionDenied": "Você não tem permissão para realizar essa ação.",
+  "ender.error.generic": "Um erro inesperado ocorreu.",
+  "ender.storage.document_write_conflict": "O documento mudou, recarregue e tente novamente.",
+  "ender.storage.document_exists": "Este documento já existe.",
+  "ender.exception.mapping_invalid": "O mapeamento de mensagens de erro usa um tipo de exceção inválido.",
+  "ender.messenger.delivery_incomplete": "A mensagem recebida está incompleta.",
+  "ender.messenger.delivery_lease_lost": "Este consumidor não pode mais processar a mensagem.",
+  "ender.messenger.delivery_owner_invalid": "Este consumidor não pode completar a mensagem.",
+  "ender.messenger.identifier_incompatible": "O identificador de mensagem armazenado é incompatível com a configuração da fila.",
+  "ender.routing.method_invalid": "A rota especifica um método HTTP inválido.",
+  "ender.session.data_invalid": "Os dados da sessão não podem ser salvos.",
+  "ender.session.expected_revision_invalid": "A revisão da sessão deve ser positiva.",
+  "ender.session.stored_record_invalid": "A sessão salva não pôde ser lida.",
+  "ender.storage.connection_incompatible": "A conexão é incompatível com o armazenamento de documentos selecionado.",
+  "ender.storage.stored_document_invalid": "O documento salvo é inválido.",
+  "ender.storage.stored_revision_invalid": "A revisão do documento salva é inválida.",
+  "ender.storage.write_requires_independent_operation": "O armazenamento de documentos não pode ser escrito dentro de uma operação existente."
+}

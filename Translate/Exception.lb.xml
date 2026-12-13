@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Et gëtt eng unerwartete Fehler.</text>
+  <text key="Error.NotFound">Déi geféierte Ressourcen goufen net entdeckt.</text>
+  <text key="Error.InvalidArgument">D&#x27;Bewegung vum Argument: {name}.</text>
+  <text key="Error.PermissionDenied">Et ass eng Autorisatioun fir dës Aktioun ze maachen.</text>
+  <text key="ender.error.generic">Et gëtt eng unerwartete Fehler.</text>
+  <text key="ender.storage.document_write_conflict">D&#x27;Dokument gëtt geändert. Reload et retry.</text>
+  <text key="ender.storage.document_exists">Dat Dokument existéiert.</text>
+  <text key="ender.exception.mapping_invalid">D&#x27;Error Message Mapping benotzt eng invalid Exception Type.</text>
+  <text key="ender.messenger.delivery_incomplete">De Message ass ufullst.</text>
+  <text key="ender.messenger.delivery_lease_lost">D&#x27;Verbraucher kann de Message méi verarbeitet ginn.</text>
+  <text key="ender.messenger.delivery_owner_invalid">D&#x27;Verbraucher kann d&#x27;Message nicht ausfüllen.</text>
+  <text key="ender.messenger.identifier_incompatible">D&#x27;Speed Message Identifier ass incompatibel mat der Reed Konfiguratioun.</text>
+  <text key="ender.routing.method_invalid">D&#x27;Route definéiert eng invalid HTTP Method.</text>
+  <text key="ender.session.data_invalid">D&#x27;Sessiondaten können net gespeichert ginn.</text>
+  <text key="ender.session.expected_revision_invalid">De Revisioun muss positiv sinn.</text>
+  <text key="ender.session.stored_record_invalid">Déi geschaf Session kann net geléiert ginn.</text>
+  <text key="ender.storage.connection_incompatible">D&#x27;Verbindung ass incompatibel mat der ausgewählten Dokumenten Lagerung.</text>
+  <text key="ender.storage.stored_document_invalid">D&#x27;Dokument ass invalid.</text>
+  <text key="ender.storage.stored_revision_invalid">De Revisioun vum Dokument ass invalid.</text>
+  <text key="ender.storage.write_requires_independent_operation">D&#x27;Dokumenten kann net an enger existent Operatioun geschriwwen ginn.</text>
+</translations>

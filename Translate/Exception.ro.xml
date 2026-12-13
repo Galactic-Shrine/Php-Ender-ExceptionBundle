@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">S-a produs o eroare neaşteptată.</text>
+  <text key="Error.NotFound">Resursa solicitată nu a fost găsită.</text>
+  <text key="Error.InvalidArgument">Argument nevalabil: {name}.</text>
+  <text key="Error.PermissionDenied">Nu aveți permisiunea de a efectua această acțiune.</text>
+  <text key="ender.error.generic">S-a produs o eroare neaşteptată.</text>
+  <text key="ender.storage.document_write_conflict">Documentul s-a schimbat.</text>
+  <text key="ender.storage.document_exists">Acest document există deja.</text>
+  <text key="ender.exception.mapping_invalid">Cartografierea mesajelor de eroare utilizează un tip de excepție invalid.</text>
+  <text key="ender.messenger.delivery_incomplete">Mesajul primit este incomplet.</text>
+  <text key="ender.messenger.delivery_lease_lost">Acest consumator nu mai poate procesa mesajul.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Acest consumator nu poate completa mesajul.</text>
+  <text key="ender.messenger.identifier_incompatible">Identificatorul mesajului stocat este incompatibil cu configurația cozii.</text>
+  <text key="ender.routing.method_invalid">Traseul specifică o metodă HTTP invalidă.</text>
+  <text key="ender.session.data_invalid">Datele sesiunii nu pot fi salvate.</text>
+  <text key="ender.session.expected_revision_invalid">Revizuirea sesiunii trebuie să fie pozitivă.</text>
+  <text key="ender.session.stored_record_invalid">Sesiunea salvată nu a putut fi citită.</text>
+  <text key="ender.storage.connection_incompatible">Conexiunea este incompatibilă cu stocarea documentelor selectate.</text>
+  <text key="ender.storage.stored_document_invalid">Documentul salvat nu este valid.</text>
+  <text key="ender.storage.stored_revision_invalid">Revizuirea documentelor salvate nu este validă.</text>
+  <text key="ender.storage.write_requires_independent_operation">Stocarea documentelor nu poate fi scrisă în cadrul unei operațiuni existente.</text>
+</translations>

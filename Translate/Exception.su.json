@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Ieu salahkeun salah yang tak dijangka.",
+  "Error.NotFound": "Sumber anu diinginkan teu ditemukan.",
+  "Error.InvalidArgument": "Nurutkeun argumen: {name}.",
+  "Error.PermissionDenied": "Anjeun teu boga izin pikeun ngalakukeun tindakan ieu.",
+  "ender.error.generic": "Ieu salahkeun salah yang tak dijangka.",
+  "ender.storage.document_write_conflict": "Dokumén ieu diubahkeun. ngarasakeun jeung retry.",
+  "ender.storage.document_exists": "Dokumen ieu sudah wujud.",
+  "ender.exception.mapping_invalid": "Mapping pesan error ngagunakeun jenis pengecualian invalid.",
+  "ender.messenger.delivery_incomplete": "Pesan anu dikirimkeun teu lengkap.",
+  "ender.messenger.delivery_lease_lost": "konsumén ieu teu bisa nyadiakeun pesan.",
+  "ender.messenger.delivery_owner_invalid": "konsumén ieu teu bisa nyadiakeun pesan.",
+  "ender.messenger.identifier_incompatible": "ID pesan anu disimpan nyaéta incompatible jeung konfigurasi kaus.",
+  "ender.routing.method_invalid": "Rute ditentukan ka metode HTTP gagal.",
+  "ender.session.data_invalid": "Data session teu bisa disimpan.",
+  "ender.session.expected_revision_invalid": "Panalungtikan sesi harus positif.",
+  "ender.session.stored_record_invalid": "Sesi anu diselamatkeun teu bisa dibaca.",
+  "ender.storage.connection_incompatible": "Koneksi téh incompatible jeung penyimpanan dokumen pilihan.",
+  "ender.storage.stored_document_invalid": "Dokumén anu disimpan teu sah.",
+  "ender.storage.stored_revision_invalid": "The revisi dokumén anu disimpan nyaéta invalid.",
+  "ender.storage.write_requires_independent_operation": "Dokumen nu bisa ditulis dina operasi nu saterusna."
+}

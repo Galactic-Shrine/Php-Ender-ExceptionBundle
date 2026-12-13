@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Un error inesperat se faguèt.",
+  "Error.NotFound": "Lo fonci demandat es pas trobat.",
+  "Error.InvalidArgument": "Argument invalid: {name}.",
+  "Error.PermissionDenied": "Se pòt pas permetre d'executar aquesta accion.",
+  "ender.error.generic": "Un error inesperat se faguèt.",
+  "ender.storage.document_write_conflict": "Lo document es cambiat, lo reload e lo retiri.",
+  "ender.storage.document_exists": "Aqueste document existís.",
+  "ender.exception.mapping_invalid": "Lo messatge d'error utilizèt un tipe d'excepcion invalida.",
+  "ender.messenger.delivery_incomplete": "Lo messatge recebut es incomplet.",
+  "ender.messenger.delivery_lease_lost": "Aqueste consumidor pòt pas mai processar lo missatge.",
+  "ender.messenger.delivery_owner_invalid": "Aqueste consumidor pòt pas completar lo missatge.",
+  "ender.messenger.identifier_incompatible": "L'identificator de messatge enregistrat es incompatible amb la configuracion de la cèl.",
+  "ender.routing.method_invalid": "La rota especifica un mètode HTTP invalida.",
+  "ender.session.data_invalid": "Los registres de la session se pòdon pas salvar.",
+  "ender.session.expected_revision_invalid": "La revisió de la sessió pòt èsser positiva.",
+  "ender.session.stored_record_invalid": "La sessió salvatge se pòt pas legir.",
+  "ender.storage.connection_incompatible": "La conneccion es incompatibla amb l'emmagatzematge del document seleccionat.",
+  "ender.storage.stored_document_invalid": "Lo document salvat es invalid.",
+  "ender.storage.stored_revision_invalid": "La revisió del document salvat es invalida.",
+  "ender.storage.write_requires_independent_operation": "L'emmagatzematge de documents pòt pas escriure dins una operacion existenta."
+}

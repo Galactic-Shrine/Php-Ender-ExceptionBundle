@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Yon error ki pa espesyalize te fè.",
+  "Error.NotFound": "Resurs la pa te jwenn.",
+  "Error.InvalidArgument": "Argèt ki pa valè: {name}.",
+  "Error.PermissionDenied": "Si ou pa gen ladan yo fè akò sa a.",
+  "ender.error.generic": "Yon error ki pa espesyalize te fè.",
+  "ender.storage.document_write_conflict": "Dokiman te modifye. Reload li ak retry.",
+  "ender.storage.document_exists": "Yon dokiman sa a te deja egziste.",
+  "ender.exception.mapping_invalid": "Mape nan mesaj an error itilize yon kalite ekspòtasyon invalid.",
+  "ender.messenger.delivery_incomplete": "Yon mesaj ki te resevwa se incomplete.",
+  "ender.messenger.delivery_lease_lost": "Konsè sa a pa kapab plis pwosesis nan mesaj la.",
+  "ender.messenger.delivery_owner_invalid": "Konsè sa a pa konplete mesaj la.",
+  "ender.messenger.identifier_incompatible": "Lojisyèl nan mesaj kaydèt se incompatib ak konfigirasyon an kouvè.",
+  "ender.routing.method_invalid": "Route spesifike yon metòd HTTP invalid.",
+  "ender.session.data_invalid": "Dapò sesyon yo pa ka bay sou.",
+  "ender.session.expected_revision_invalid": "Yon revizyon nan sesyon an dwe pozitif.",
+  "ender.session.stored_record_invalid": "Yon sesyon sa yo pa ka wè.",
+  "ender.storage.connection_incompatible": "Koneksyon se incompatib ak depo dokiman ki chwazi.",
+  "ender.storage.stored_document_invalid": "Dokòm sa yo te ranplase se valè.",
+  "ender.storage.stored_revision_invalid": "Yon revizyon nan dokiman ki te ranplase se non.",
+  "ender.storage.write_requires_independent_operation": "Depozite dokiman pa ka ekri nan yon operasyon ki egziste."
+}

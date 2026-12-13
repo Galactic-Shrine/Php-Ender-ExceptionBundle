@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">एक अप्रत्याशित त्रुटि हुई।</text>
+  <text key="Error.NotFound">अनुरोधित संसाधन नहीं मिला था।</text>
+  <text key="Error.InvalidArgument">अवैध तर्क: {name}।</text>
+  <text key="Error.PermissionDenied">इस कार्रवाई को करने के लिए आपको अनुमति नहीं है।</text>
+  <text key="ender.error.generic">एक अप्रत्याशित त्रुटि हुई।</text>
+  <text key="ender.storage.document_write_conflict">दस्तावेज़ बदल गया है। इसे फिर से लोड करें और पुनः प्रयास करें।</text>
+  <text key="ender.storage.document_exists">यह दस्तावेज़ पहले से ही मौजूद है।</text>
+  <text key="ender.exception.mapping_invalid">त्रुटि संदेश मानचित्रण एक अवैध अपवाद प्रकार का उपयोग करता है।</text>
+  <text key="ender.messenger.delivery_incomplete">प्राप्त संदेश अपूर्ण है।</text>
+  <text key="ender.messenger.delivery_lease_lost">यह उपभोक्ता अब संदेश की प्रक्रिया नहीं कर सकता है।</text>
+  <text key="ender.messenger.delivery_owner_invalid">यह उपभोक्ता संदेश को पूरा नहीं कर सकता।</text>
+  <text key="ender.messenger.identifier_incompatible">संग्रहीत संदेश पहचानकर्ता कतार विन्यास के साथ असंगत है।</text>
+  <text key="ender.routing.method_invalid">मार्ग एक अवैध HTTP विधि निर्दिष्ट करता है।</text>
+  <text key="ender.session.data_invalid">सत्र डेटा को बचाया नहीं जा सकता है।</text>
+  <text key="ender.session.expected_revision_invalid">सत्र संशोधन सकारात्मक होना चाहिए।</text>
+  <text key="ender.session.stored_record_invalid">सहेजे गए सत्र को पढ़ा नहीं जा सकता।</text>
+  <text key="ender.storage.connection_incompatible">कनेक्शन चयनित दस्तावेज़ भंडारण के साथ असंगत है।</text>
+  <text key="ender.storage.stored_document_invalid">सहेजा गया दस्तावेज़ अमान्य है।</text>
+  <text key="ender.storage.stored_revision_invalid">सहेजे गए दस्तावेज़ संशोधन अमान्य है।</text>
+  <text key="ender.storage.write_requires_independent_operation">दस्तावेज़ भंडारण मौजूदा संचालन के भीतर नहीं लिख सकता है।</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Et gëtt eng unerwartete Fehler.",
+  "Error.NotFound": "Déi geféierte Ressourcen goufen net entdeckt.",
+  "Error.InvalidArgument": "D'Bewegung vum Argument: {name}.",
+  "Error.PermissionDenied": "Et ass eng Autorisatioun fir dës Aktioun ze maachen.",
+  "ender.error.generic": "Et gëtt eng unerwartete Fehler.",
+  "ender.storage.document_write_conflict": "D'Dokument gëtt geändert. Reload et retry.",
+  "ender.storage.document_exists": "Dat Dokument existéiert.",
+  "ender.exception.mapping_invalid": "D'Error Message Mapping benotzt eng invalid Exception Type.",
+  "ender.messenger.delivery_incomplete": "De Message ass ufullst.",
+  "ender.messenger.delivery_lease_lost": "D'Verbraucher kann de Message méi verarbeitet ginn.",
+  "ender.messenger.delivery_owner_invalid": "D'Verbraucher kann d'Message nicht ausfüllen.",
+  "ender.messenger.identifier_incompatible": "D'Speed Message Identifier ass incompatibel mat der Reed Konfiguratioun.",
+  "ender.routing.method_invalid": "D'Route definéiert eng invalid HTTP Method.",
+  "ender.session.data_invalid": "D'Sessiondaten können net gespeichert ginn.",
+  "ender.session.expected_revision_invalid": "De Revisioun muss positiv sinn.",
+  "ender.session.stored_record_invalid": "Déi geschaf Session kann net geléiert ginn.",
+  "ender.storage.connection_incompatible": "D'Verbindung ass incompatibel mat der ausgewählten Dokumenten Lagerung.",
+  "ender.storage.stored_document_invalid": "D'Dokument ass invalid.",
+  "ender.storage.stored_revision_invalid": "De Revisioun vum Dokument ass invalid.",
+  "ender.storage.write_requires_independent_operation": "D'Dokumenten kann net an enger existent Operatioun geschriwwen ginn."
+}

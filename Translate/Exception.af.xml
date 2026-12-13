@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Daar is &#x27;n onverwagte fout gebeur.</text>
+  <text key="Error.NotFound">Die gewenste hulpbron is nie gevind nie.</text>
+  <text key="Error.PermissionDenied">Jy het nie toestemming om hierdie optrede te doen nie.</text>
+  <text key="ender.error.generic">Daar is &#x27;n onverwagte fout gebeur.</text>
+  <text key="ender.storage.document_write_conflict">Die dokumente is verander. herstel dit en terugkeer.</text>
+  <text key="ender.storage.document_exists">Hierdie dokument is reeds bestaan.</text>
+  <text key="ender.exception.mapping_invalid">Die fout boodskap mapping gebruik &#x27;n ongeldig uitzondering type.</text>
+  <text key="ender.messenger.delivery_incomplete">Die ontvangende boodskap is onvolledig.</text>
+  <text key="ender.messenger.delivery_lease_lost">Hierdie verbruiker kan nie meer die boodskap verwerk nie.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Hierdie verbruiker kan die boodskap nie voltooi nie.</text>
+  <text key="ender.messenger.identifier_incompatible">Die bewaarde boodskap identifier is onverenigbaar met die kooi-konfigurasie.</text>
+  <text key="ender.routing.method_invalid">Die route spesifiseer &#x27;n ongeleefde HTTP metode.</text>
+  <text key="ender.session.data_invalid">Die sessies data kan nie bewaar word nie.</text>
+  <text key="ender.session.expected_revision_invalid">Die herziening moet positief wees.</text>
+  <text key="ender.session.stored_record_invalid">Die gered sesie kon nie lees nie.</text>
+  <text key="ender.storage.connection_incompatible">Die verbinding is onverenigbaar met die geselkeerde dokumente-opslag.</text>
+  <text key="ender.storage.stored_document_invalid">Die beskermde dokumente is nie-valid.</text>
+  <text key="ender.storage.stored_revision_invalid">Die beskermde dokumente herzien is ongeldig.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumente sal nie in &#x27;n bestaande werking geskryf word nie.</text>
+</translations>

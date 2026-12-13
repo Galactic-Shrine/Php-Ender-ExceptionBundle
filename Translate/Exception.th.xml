@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">เกิดข้อผิดพลาดที่ไม่คาดคิดขึ้น</text>
+  <text key="Error.NotFound">ไม่พบทรัพยากรที่ร้องขอมา</text>
+  <text key="Error.InvalidArgument">คําอธิบายที่ไม่ถูกต้อง: {name}</text>
+  <text key="Error.PermissionDenied">คุณไม่ได้รับอนุญาตให้ทําการกระทํานี้</text>
+  <text key="ender.error.generic">เกิดข้อผิดพลาดที่ไม่คาดคิดขึ้น</text>
+  <text key="ender.storage.document_write_conflict">เอกสารมีการเปลี่ยนแปลง โปรดเรียกมันใหม่อีกครั้งแล้วลองใหม่</text>
+  <text key="ender.storage.document_exists">มีเอกสารนี้อยู่แล้ว</text>
+  <text key="ender.exception.mapping_invalid">การส่งข้อความผิดพลาดใช้ชนิดยกเว้นไม่ถูกต้อง</text>
+  <text key="ender.messenger.delivery_incomplete">ข้อความที่ได้รับยังไม่สมบูรณ์</text>
+  <text key="ender.messenger.delivery_lease_lost">ผู้ บริโภค คน นี้ ไม่ สามารถ ประมวล ข้อ ความ ได้ อีก ต่อ ไป.</text>
+  <text key="ender.messenger.delivery_owner_invalid">ผู้ บริโภค คน นี้ ไม่ สามารถ ทํา ให้ ข่าวสาร นั้น สําเร็จ ได้.</text>
+  <text key="ender.messenger.identifier_incompatible">ส่วนแสดงตัวจดหมายที่เก็บไว้ไม่เข้ากันกับการปรับแต่งคิว</text>
+  <text key="ender.routing.method_invalid">เส้นทางนี้กําหนดวิธีการ HTTP ไม่ถูกต้อง</text>
+  <text key="ender.session.data_invalid">ไม่สามารถบันทึกข้อมูลกลุ่มงานได้</text>
+  <text key="ender.session.expected_revision_invalid">การแก้ไขกลุ่มงานจะต้องเป็นบวก</text>
+  <text key="ender.session.stored_record_invalid">ไม่สามารถอ่านกลุ่มงานที่ถูกบันทึกได้</text>
+  <text key="ender.storage.connection_incompatible">การเชื่อมต่อไม่เข้ากันกับที่เก็บเอกสารที่เลือกไว้</text>
+  <text key="ender.storage.stored_document_invalid">เอกสารที่ถูกบันทึกใช้งานไม่ได้</text>
+  <text key="ender.storage.stored_revision_invalid">เอกสารที่บันทึกไว้แก้ไขไม่ถูกต้อง</text>
+  <text key="ender.storage.write_requires_independent_operation">ไม่สามารถเขียนบันทึกเอกสารภายในปฏิบัติการที่มีอยู่ได้</text>
+</translations>

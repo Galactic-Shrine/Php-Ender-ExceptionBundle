@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>ਨਹੀ ਹੈ, ਜੋ ਕਿ ਇੱਕ ਨਹੀ ਹੈ, ਇੱਕ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>ਖੋਜ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>Invalid arguments: {name} ਅਲਮੀਨੀਅਮ.</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>ਤੁਹਾਨੂੰ ਇਸ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>ਨਹੀ ਹੈ, ਜੋ ਕਿ ਇੱਕ ਨਹੀ ਹੈ, ਇੱਕ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>ਟਿੱਪਣੀ ਤਬਦੀਲ ਕੀਤਾ ਗਿਆ ਹੈ. ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਡਾਊਨਲੋਡ ਕਰੋ.</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>ਇਹ ਸਿਸਟਮ ਇੱਥੇ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>ਇਲੈਕਟ੍ਰਿਕ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>ਪੋਸਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>ਇਸ ਗਾਹਕ ਨੂੰ ਹੋਰ ਸੰਪਰਕ ਕਰ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>ਇਹ ਗਾਹਕ ਸੰਪਰਕ ਨੂੰ ਪੂਰਾ ਕਰ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>ਲੰਬਾਈ ਦੇ ਤੌਰ ਤੇ HTTP ਦਾ ਨੁਕਸਾਨ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>ਸਿਸਟਮ ਡਾਟਾ ਨੂੰ ਰੀਅਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>ਸਿਸਟਮ ਦੀ ਨਿਯਮ ਨੂੰ ਚੰਗਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ © ਕਾਪੀਰਾਈਟ</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>ਸੰਪਰਕ ਦੇ ਤੌਰ ਤੇ, ਇਹ ਸੰਪਰਕ ਦੇ ਤੌਰ ਤੇ ਸੰਪਰਕ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਕਿ ਚੋਣ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>ਪ੍ਰਸਿੱਧ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਸਿੱਧ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>ਫੀਚਰ ਦੀ ਰਜਿਸਟਰੇਸ਼ਨ ਇੱਕ ਇਲੈਕਟ੍ਰਿਕ ਫੀਚਰ ਵਿੱਚ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

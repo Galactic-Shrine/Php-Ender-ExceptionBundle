@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Agbiruk iti unpredictable error.</text>
+  <text key="Error.NotFound">Ti maysa ket maysa a pagarigan ket ni Eliezer a pagarigan ket ni Eliezer.</text>
+  <text key="Error.InvalidArgument">Agtawenak idi iti {name}.</text>
+  <text key="Error.PermissionDenied">Ti maysa ket saan a permission ti agtawen iti agtawen iti agtawen.</text>
+  <text key="ender.error.generic">Agbiruk iti unpredictable error.</text>
+  <text key="ender.storage.document_write_conflict">Ti dokumento ket mabigat. Reload it and retry.</text>
+  <text key="ender.storage.document_exists">Agtawenak idi iti dokumento.</text>
+  <text key="ender.exception.mapping_invalid">Ti error message maping ket maysa a invalid exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">Kitaen dagiti ladawan ket Incomplete.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ti maysa ket addaan iti bagiyo dagiti mensahe.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ti maysa ket maysa ket maysa ket maysa a pagarigan ket maysa a pagarigan ket maysa a pagarigan.</text>
+  <text key="ender.messenger.identifier_incompatible">Ti maysa a mensahe nga impasngay iti konfigurasion ti repo.</text>
+  <text key="ender.routing.method_invalid">Ti laluan ket maysa a inhalable HTTP method.</text>
+  <text key="ender.session.data_invalid">Ti data ti session ket saan a maipasngay.</text>
+  <text key="ender.session.expected_revision_invalid">Agbiruk iti posision a review.</text>
+  <text key="ender.session.stored_record_invalid">Ti salud a session ket saan a makakita.</text>
+  <text key="ender.storage.connection_incompatible">Ti koneksiyon ket inkompatible iti selected document storage.</text>
+  <text key="ender.storage.stored_document_invalid">Ti dokumento ket inaramidda.</text>
+  <text key="ender.storage.stored_revision_invalid">Ti dokumento a pagsasaritaan dagitoy ket inaramidda.</text>
+  <text key="ender.storage.write_requires_independent_operation">Ti dokumento a nag-awan ket saan a nag-awan iti daytoy a operasion.</text>
+</translations>

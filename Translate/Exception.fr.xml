@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Une erreur inattendue est survenue.</text>
+  <text key="Error.NotFound">La ressource demandée est introuvable.</text>
+  <text key="Error.InvalidArgument">Argument invalide : {name}.</text>
+  <text key="Error.PermissionDenied">Vous n&#x27;avez pas les droits pour effectuer cette action.</text>
+  <text key="ender.error.generic">Une erreur inattendue s’est produite.</text>
+  <text key="ender.storage.document_write_conflict">Le document a changé. Rechargez-le puis réessayez.</text>
+  <text key="ender.storage.document_exists">Ce document existe déjà.</text>
+  <text key="ender.exception.mapping_invalid">L’association du message d’erreur utilise un type d’exception invalide.</text>
+  <text key="ender.messenger.delivery_incomplete">Le message reçu est incomplet.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ce consommateur ne peut plus traiter le message.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ce consommateur ne peut pas terminer le traitement du message.</text>
+  <text key="ender.messenger.identifier_incompatible">L’identifiant du message enregistré est incompatible avec la configuration de la file.</text>
+  <text key="ender.routing.method_invalid">La route indique une méthode HTTP invalide.</text>
+  <text key="ender.session.data_invalid">Les données de la session ne peuvent pas être enregistrées.</text>
+  <text key="ender.session.expected_revision_invalid">La révision de la session doit être positive.</text>
+  <text key="ender.session.stored_record_invalid">La session enregistrée n’a pas pu être lue.</text>
+  <text key="ender.storage.connection_incompatible">La connexion est incompatible avec le stockage de documents sélectionné.</text>
+  <text key="ender.storage.stored_document_invalid">Le document enregistré est invalide.</text>
+  <text key="ender.storage.stored_revision_invalid">La révision du document enregistré est invalide.</text>
+  <text key="ender.storage.write_requires_independent_operation">Le stockage de documents ne peut pas écrire dans une opération existante.</text>
+</translations>

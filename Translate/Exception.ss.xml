@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Kuhlolwe kulungile nge-SE</text>
+  <text key="Error.NotFound">Umhlahlandlela yokufaka.</text>
+  <text key="Error.InvalidArgument">Ngena ngemvume nge-: {name}.</text>
+  <text key="Error.PermissionDenied">Ngena ngemvume kuqala kuqala</text>
+  <text key="ender.error.generic">Kuhlolwe kulungile nge-SE</text>
+  <text key="ender.storage.document_write_conflict">Kuhlolwe kulungile nge-SE + + + + + + +</text>
+  <text key="ender.storage.document_exists">Ngena ngemvume</text>
+  <text key="ender.exception.mapping_invalid">I-Error Message Mapping usebenzisa i-Invalid Exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.messenger.delivery_lease_lost">Kuhlolwe kulungile nge-Sevice!</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ngena ngemvume ayikeza kuqala.</text>
+  <text key="ender.messenger.identifier_incompatible">I-Identifier ye-Speed ye-Speed ye-Speed ye-Speed ye-Speed ye-Speed ye-Speed ye-Speed ye-Speed.</text>
+  <text key="ender.routing.method_invalid">Ukulungiswa kwe-route ku-invalid HTTP method.</text>
+  <text key="ender.session.data_invalid">Umhlahlandlela umhlahlandlela umhlahlandlela</text>
+  <text key="ender.session.expected_revision_invalid">Ngena ngemvume ngesiNgisi Ngena ngemvume ngesiNgisi Ngena ngemvume</text>
+  <text key="ender.session.stored_record_invalid">Ngena ngemvume engakufaka.</text>
+  <text key="ender.storage.connection_incompatible">Umhlahlandlela inguqulelo inguqulelo inguqulelo</text>
+  <text key="ender.storage.stored_document_invalid">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.storage.stored_revision_invalid">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.storage.write_requires_independent_operation">Kuhlolwe kulungile nge-FSU.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "ஒரு எதிர்பாராத தவறு நடந்தது.",
+  "Error.NotFound": "தேவையான பொருட்கள் கிடைக்கவில்லை.",
+  "Error.InvalidArgument": "தவறான காரணம்: {name}.",
+  "Error.PermissionDenied": "நீங்கள் இந்த நடவடிக்கை செய்ய அனுமதி இல்லை.",
+  "ender.error.generic": "ஒரு எதிர்பாராத தவறு நடந்தது.",
+  "ender.storage.document_write_conflict": "பதிவு மாற்றப்பட்டது.தொடர்ந்து பதிவிறக்கவும்",
+  "ender.storage.document_exists": "இந்த பதிவு இப்போது உள்ளது.",
+  "ender.exception.mapping_invalid": "error message mapping ஒரு தவறான தவிர்க்க வகை பயன்படுத்துகிறது.",
+  "ender.messenger.delivery_incomplete": "கிடைத்த வசனங்கள் முழுமையாக இருக்கின்றன.",
+  "ender.messenger.delivery_lease_lost": "இந்த வாடிக்கையாளர் இனி இந்த செய்தியை செயல்படுத்த முடியாது.",
+  "ender.messenger.delivery_owner_invalid": "இந்நிறுவனம் இந்த வசனத்தை முழுமையாக நிறைவேற்ற முடியாது.",
+  "ender.messenger.identifier_incompatible": "The stored message identifier is incompatible with the coue configuration என்பதன் சுருக்கமாகும்.",
+  "ender.routing.method_invalid": "வழிமுறை ஒரு தவறான HTTP வழிமுறை குறிப்பிடுகிறது.",
+  "ender.session.data_invalid": "மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.",
+  "ender.session.expected_revision_invalid": "மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.",
+  "ender.session.stored_record_invalid": "காப்பாற்றப்பட்ட ஆலோசனை எழுத முடியாது.",
+  "ender.storage.connection_incompatible": "தேர்தல் ஆணையம் தேர்தல் ஆணையம் தேர்தல் ஆணையம் தேர்தல் ஆணையம்",
+  "ender.storage.stored_document_invalid": "பதிவிறக்கம் செய்யப்பட்ட பதிவு தவறானது.",
+  "ender.storage.stored_revision_invalid": "பதிவிறக்கம் செய்யப்பட்ட ஆவணங்கள் மாற்றம் தவறானது.",
+  "ender.storage.write_requires_independent_operation": "ஆவணங்கள் சேமிப்பு ஒரு நிலையான செயல்பாட்டில் எழுத முடியாது."
+}

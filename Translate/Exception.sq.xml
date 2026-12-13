@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">U ndesh një gabim i papritur.</text>
+  <text key="Error.NotFound">Nuk u gjet burimi i kërkuar.</text>
+  <text key="Error.InvalidArgument">Argument i pavlefshëm: {name}.</text>
+  <text key="Error.PermissionDenied">Nuk keni leje për të kryer këtë veprim.</text>
+  <text key="ender.error.generic">U ndesh një gabim i papritur.</text>
+  <text key="ender.storage.document_write_conflict">Dokumenti ka ndryshuar. Rilexo dhe riprovo.</text>
+  <text key="ender.storage.document_exists">Ky dokument ekziston.</text>
+  <text key="ender.exception.mapping_invalid">Kodifikimi i gabimit të mesazhit përdor një lloj përjashtimi të pavlefshëm.</text>
+  <text key="ender.messenger.delivery_incomplete">Mesazhi i marrë nuk është i plotë.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ky konsumator nuk mund ta përpunojë më mesazhin.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ky konsumator nuk mund ta përfundojë mesazhin.</text>
+  <text key="ender.messenger.identifier_incompatible">Njohësi i mesazheve të ruajtur nuk është në përputhje me konfigurimin e rradhës.</text>
+  <text key="ender.routing.method_invalid">Rruga përcakton një metodë të pavlefshme HTTP.</text>
+  <text key="ender.session.data_invalid">Të dhënat e seancës nuk mund të ruhen.</text>
+  <text key="ender.session.expected_revision_invalid">revizioni i seancës duhet të jetë pozitiv.</text>
+  <text key="ender.session.stored_record_invalid">Seanca e ruajtur nuk mund të lexohet.</text>
+  <text key="ender.storage.connection_incompatible">Lidhja është e papërputhshme me arkivin e zgjedhur.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumenti i ruajtur është i pavlefshëm.</text>
+  <text key="ender.storage.stored_revision_invalid">revizioni është i pavlefshëm.</text>
+  <text key="ender.storage.write_requires_independent_operation">Arkivi i dokumentit nuk mund të shkruajë brenda një operacioni ekzistues.</text>
+</translations>

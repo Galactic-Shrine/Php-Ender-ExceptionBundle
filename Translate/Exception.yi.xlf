@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yi" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="Error.Generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>א טעות אין צפייה.</target></trans-unit>
+      <trans-unit id="Error.NotFound" xml:space="preserve"><source>The requested resource was not found.</source><target>אין די רענן איז א רענן.</target></trans-unit>
+      <trans-unit id="Error.InvalidArgument" xml:space="preserve"><source>Invalid argument: {name}.</source><target>אין טעלעפאָנירן טעלעפאָנירן {name}.</target></trans-unit>
+      <trans-unit id="Error.PermissionDenied" xml:space="preserve"><source>You do not have permission to perform this action.</source><target>אין די אפשרות לערוך דעם מעשה.</target></trans-unit>
+      <trans-unit id="ender.error.generic" xml:space="preserve"><source>An unexpected error occurred.</source><target>א טעות אין צפייה.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_conflict" xml:space="preserve"><source>The document has changed. Reload it and retry.</source><target>ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער</target></trans-unit>
+      <trans-unit id="ender.storage.document_exists" xml:space="preserve"><source>This document already exists.</source><target>די מסמך כבר קיים.</target></trans-unit>
+      <trans-unit id="ender.exception.mapping_invalid" xml:space="preserve"><source>The error message mapping uses an invalid exception type.</source><target>די טענע טענע טענע טענע טענע טענע טענע טענע.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_incomplete" xml:space="preserve"><source>The received message is incomplete.</source><target>די הודעה איז לא מלאה.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_lease_lost" xml:space="preserve"><source>This consumer can no longer process the message.</source><target>עס איז אין די מסעדה.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_owner_invalid" xml:space="preserve"><source>This consumer cannot complete the message.</source><target>עס איז לא יכול להשלים את ההודעה.</target></trans-unit>
+      <trans-unit id="ender.messenger.identifier_incompatible" xml:space="preserve"><source>The stored message identifier is incompatible with the queue configuration.</source><target>די פּרייַזאַם איז אינפֿאָרמאַציע מיט אינפֿאָרמאַציע מיט אינפֿאָרמאַציע.</target></trans-unit>
+      <trans-unit id="ender.routing.method_invalid" xml:space="preserve"><source>The route specifies an invalid HTTP method.</source><target>די פּרייַז איז אַ פאַל HTTP שיטה.</target></trans-unit>
+      <trans-unit id="ender.session.data_invalid" xml:space="preserve"><source>The session data cannot be saved.</source><target>דעריבער אין דעריבער נתונים.</target></trans-unit>
+      <trans-unit id="ender.session.expected_revision_invalid" xml:space="preserve"><source>The session revision must be positive.</source><target>די ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת</target></trans-unit>
+      <trans-unit id="ender.session.stored_record_invalid" xml:space="preserve"><source>The saved session could not be read.</source><target>דער ישיבה איז לא יכול לקרא.</target></trans-unit>
+      <trans-unit id="ender.storage.connection_incompatible" xml:space="preserve"><source>The connection is incompatible with the selected document storage.</source><target>די קישור איז אינטראקטיבי מיט די בחירת תיעוד אחסון.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_document_invalid" xml:space="preserve"><source>The saved document is invalid.</source><target>די טקסט איז געווען אפעל.</target></trans-unit>
+      <trans-unit id="ender.storage.stored_revision_invalid" xml:space="preserve"><source>The saved document revision is invalid.</source><target>די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז פון די ספּענטיז.</target></trans-unit>
+      <trans-unit id="ender.storage.write_requires_independent_operation" xml:space="preserve"><source>Document storage cannot write within an existing operation.</source><target>אין די טעלעפאָנירן אין די טעלעפאָנירן אין די טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן אין טעלעפאָנירן.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

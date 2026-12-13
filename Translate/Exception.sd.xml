@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">هڪ غیر متوقع غلطي آهي.</text>
+  <text key="Error.NotFound">طلب ڪرڻ جو ريت نه آيو.</text>
+  <text key="Error.InvalidArgument">انڪار ڪيو آهي: {name}.</text>
+  <text key="Error.PermissionDenied">توهان کي ان عمل کي انجام ڪرڻ جي اجازت نه آهي.</text>
+  <text key="ender.error.generic">هڪ غیر متوقع غلطي آهي.</text>
+  <text key="ender.storage.document_write_conflict">اهو ڪم بدليو آهي، ان کي موٽيو ۽ موٽيو.</text>
+  <text key="ender.storage.document_exists">اھو ڪتاب موجود آھي.</text>
+  <text key="ender.exception.mapping_invalid">خطا پيغام جو مپنگ هڪ معذور قسم استعمال کرتا ہے.</text>
+  <text key="ender.messenger.delivery_incomplete">اهو پيغام ناقص آهي.</text>
+  <text key="ender.messenger.delivery_lease_lost">اهو صارف ان پيغام تي عمل نه ڪري ٿو.</text>
+  <text key="ender.messenger.delivery_owner_invalid">اهو صارف پيغام نه ڪمايو.</text>
+  <text key="ender.messenger.identifier_incompatible">هڪ پيغام جو انڪار ڪرڻ هڪ انڪار ڪرڻ جي معني نه آهي.</text>
+  <text key="ender.routing.method_invalid">رستي ۾ هڪ اختياري HTTP معيار مقرر ڪيو آهي.</text>
+  <text key="ender.session.data_invalid">اعداد و شمار کي محفوظ نه ڪيو ويندو.</text>
+  <text key="ender.session.expected_revision_invalid">جلساءَ جو نظر مثبت آهي.</text>
+  <text key="ender.session.stored_record_invalid">ان کان بچاڻ جي جلساءَ کي نه پڙهي سگھندا هئا.</text>
+  <text key="ender.storage.connection_incompatible">اتصال انتخابي سند جي ذخير ڪرڻ سان متفق نه آهي.</text>
+  <text key="ender.storage.stored_document_invalid">محفوظ ڪلام نافذ آهي.</text>
+  <text key="ender.storage.stored_revision_invalid">هن ڪتاب جي ترميم ڪامل آهي.</text>
+  <text key="ender.storage.write_requires_independent_operation">سند جي ذخائر موجود عمل ۾ لاٿو نه آهي.</text>
+</translations>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Случи се неочаквана грешка.</text>
+  <text key="Error.NotFound">Поисканият ресурс не беше намерен.</text>
+  <text key="Error.InvalidArgument">Невалиден аргумент: {name}.</text>
+  <text key="Error.PermissionDenied">Нямате разрешение да извършите това действие.</text>
+  <text key="ender.error.generic">Случи се неочаквана грешка.</text>
+  <text key="ender.storage.document_write_conflict">Документът се промени, презареди го и опитай пак.</text>
+  <text key="ender.storage.document_exists">Този документ вече съществува.</text>
+  <text key="ender.exception.mapping_invalid">Картиране на съобщението за грешка използва невалиден вид изключение.</text>
+  <text key="ender.messenger.delivery_incomplete">Полученото съобщение е непълно.</text>
+  <text key="ender.messenger.delivery_lease_lost">Този потребител вече не може да обработва съобщението.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Потребителят не може да завърши съобщението.</text>
+  <text key="ender.messenger.identifier_incompatible">Идентификационен код на съхраняваното съобщение е несъвместим с конфигурацията на опашката.</text>
+  <text key="ender.routing.method_invalid">Маршрутът определя невалиден метод на HTTP.</text>
+  <text key="ender.session.data_invalid">Данните от сесията не могат да бъдат записани.</text>
+  <text key="ender.session.expected_revision_invalid">Преразглеждането на сесията трябва да бъде положително.</text>
+  <text key="ender.session.stored_record_invalid">Записът на сесията не може да бъде прочетен.</text>
+  <text key="ender.storage.connection_incompatible">Връзката е несъвместима с избраното съхранение на документи.</text>
+  <text key="ender.storage.stored_document_invalid">Запазеният документ е невалиден.</text>
+  <text key="ender.storage.stored_revision_invalid">Прегледът на записания документ е невалиден.</text>
+  <text key="ender.storage.write_requires_independent_operation">Съхранението на документи не може да се записва в рамките на съществуваща операция.</text>
+</translations>

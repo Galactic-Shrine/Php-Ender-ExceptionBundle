@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Wystąpił nieoczekiwany błąd.</text>
+  <text key="Error.NotFound">Nie znaleziono żądanego zasobu.</text>
+  <text key="Error.InvalidArgument">Nieprawidłowy argument: {name}.</text>
+  <text key="Error.PermissionDenied">Nie masz pozwolenia na wykonanie tej akcji.</text>
+  <text key="ender.error.generic">Wystąpił nieoczekiwany błąd.</text>
+  <text key="ender.storage.document_write_conflict">Dokument się zmienił. Przeładuj i spróbuj ponownie.</text>
+  <text key="ender.storage.document_exists">Dokument ten już istnieje.</text>
+  <text key="ender.exception.mapping_invalid">Mapowanie błędów używa nieprawidłowego typu wyjątku.</text>
+  <text key="ender.messenger.delivery_incomplete">Otrzymany komunikat jest niekompletny.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ten konsument nie może już przetwarzać tego przesłania.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Konsument ten nie może dokończyć wiadomości.</text>
+  <text key="ender.messenger.identifier_incompatible">Zapisany identyfikator wiadomości jest niezgodny z konfiguracją kolejki.</text>
+  <text key="ender.routing.method_invalid">Trasa określa nieprawidłową metodę HTTP.</text>
+  <text key="ender.session.data_invalid">Dane sesji nie mogą być zapisywane.</text>
+  <text key="ender.session.expected_revision_invalid">Zmiana sesji musi być pozytywna.</text>
+  <text key="ender.session.stored_record_invalid">Nie można odczytać zapisanej sesji.</text>
+  <text key="ender.storage.connection_incompatible">Połączenie jest niezgodne z wybranym zapisem dokumentu.</text>
+  <text key="ender.storage.stored_document_invalid">Zapisany dokument jest nieprawidłowy.</text>
+  <text key="ender.storage.stored_revision_invalid">Zapisana zmiana dokumentu jest nieprawidłowa.</text>
+  <text key="ender.storage.write_requires_independent_operation">Przechowywanie dokumentów nie może być zapisywane w ramach istniejącej operacji.</text>
+</translations>

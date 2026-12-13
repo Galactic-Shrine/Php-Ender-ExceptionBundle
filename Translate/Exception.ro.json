@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "S-a produs o eroare neaşteptată.",
+  "Error.NotFound": "Resursa solicitată nu a fost găsită.",
+  "Error.InvalidArgument": "Argument nevalabil: {name}.",
+  "Error.PermissionDenied": "Nu aveți permisiunea de a efectua această acțiune.",
+  "ender.error.generic": "S-a produs o eroare neaşteptată.",
+  "ender.storage.document_write_conflict": "Documentul s-a schimbat.",
+  "ender.storage.document_exists": "Acest document există deja.",
+  "ender.exception.mapping_invalid": "Cartografierea mesajelor de eroare utilizează un tip de excepție invalid.",
+  "ender.messenger.delivery_incomplete": "Mesajul primit este incomplet.",
+  "ender.messenger.delivery_lease_lost": "Acest consumator nu mai poate procesa mesajul.",
+  "ender.messenger.delivery_owner_invalid": "Acest consumator nu poate completa mesajul.",
+  "ender.messenger.identifier_incompatible": "Identificatorul mesajului stocat este incompatibil cu configurația cozii.",
+  "ender.routing.method_invalid": "Traseul specifică o metodă HTTP invalidă.",
+  "ender.session.data_invalid": "Datele sesiunii nu pot fi salvate.",
+  "ender.session.expected_revision_invalid": "Revizuirea sesiunii trebuie să fie pozitivă.",
+  "ender.session.stored_record_invalid": "Sesiunea salvată nu a putut fi citită.",
+  "ender.storage.connection_incompatible": "Conexiunea este incompatibilă cu stocarea documentelor selectate.",
+  "ender.storage.stored_document_invalid": "Documentul salvat nu este valid.",
+  "ender.storage.stored_revision_invalid": "Revizuirea documentelor salvate nu este validă.",
+  "ender.storage.write_requires_independent_operation": "Stocarea documentelor nu poate fi scrisă în cadrul unei operațiuni existente."
+}

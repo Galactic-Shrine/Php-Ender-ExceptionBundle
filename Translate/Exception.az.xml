@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Xüsusi məlumat meydana gəldi.</text>
+  <text key="Error.NotFound">İstehsalçılıq məhsulun tapılmadı.</text>
+  <text key="Error.InvalidArgument">İnvalid münasibəti: {name}.</text>
+  <text key="Error.PermissionDenied">Bu həyata keçirmək üçün məlumat yoxdur.</text>
+  <text key="ender.error.generic">Xüsusi məlumat meydana gəldi.</text>
+  <text key="ender.storage.document_write_conflict">Düşünürəm ki, bu sözlər dəyişib.Düşünürəm ki.</text>
+  <text key="ender.storage.document_exists">Bu səhifə artıq var.</text>
+  <text key="ender.exception.mapping_invalid">Qeyd mesajı xüsusiyyətsiz istisna tipi istifadə edir.</text>
+  <text key="ender.messenger.delivery_incomplete">Alınan mesaj qeyd olunub.</text>
+  <text key="ender.messenger.delivery_lease_lost">Bu istehsalçı daha çox mesaj işləyə bilər.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Bu istehsalçı mesajı tamamlaya bilməz.</text>
+  <text key="ender.messenger.identifier_incompatible">Yadda saxla • Şifrəni unutmusunuz?</text>
+  <text key="ender.routing.method_invalid">marşrut qüvəsiz HTTP metodu təsvir edir.</text>
+  <text key="ender.session.data_invalid">Sessions-in məlumatları saklanamaz.</text>
+  <text key="ender.session.expected_revision_invalid">İşıq reaksiyası müsabiqə olmalıdır.</text>
+  <text key="ender.session.stored_record_invalid">Qeydiyyatdan keçmiş sessiyası ola bilər.</text>
+  <text key="ender.storage.connection_incompatible">Əlaqə seçilmiş səhifə saxlama ilə uyğundur.</text>
+  <text key="ender.storage.stored_document_invalid">Qeydiyyatdan keçmiş səhifə.</text>
+  <text key="ender.storage.stored_revision_invalid">Qeyd olunan məlumat silinir.</text>
+  <text key="ender.storage.write_requires_independent_operation">Document storage mövcud bir əməliyyatda yaza bilər.</text>
+</translations>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Aku ngandika ing salah yang tak dijangka.</text>
+  <text key="Error.NotFound">Resource sing diwashi iku ora ditemui.</text>
+  <text key="Error.InvalidArgument">Argumen ing nggunakake: {name}.</text>
+  <text key="Error.PermissionDenied">Kita ora bisa ngirimake tindakan iki.</text>
+  <text key="ender.error.generic">Aku ngandika ing salah yang tak dijangka.</text>
+  <text key="ender.storage.document_write_conflict">Dokumen wis diubah. Reload lan retry.</text>
+  <text key="ender.storage.document_exists">Dokumen iki wis wujud.</text>
+  <text key="ender.exception.mapping_invalid">Mapping pesan error nggunakake jenis pengecualian yang tidak sah.</text>
+  <text key="ender.messenger.delivery_incomplete">Pesan sing dijawab iku tidak lengkap.</text>
+  <text key="ender.messenger.delivery_lease_lost">Konsumen iki ora bisa ngatur pesan.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Pengguna iki ora bisa ngandika pesan.</text>
+  <text key="ender.messenger.identifier_incompatible">Identifier pesan sing disimpan iku tidak kompatibel karo konfigurasi tali.</text>
+  <text key="ender.routing.method_invalid">Rute sing ditunjuk ing metode HTTP sing gagal.</text>
+  <text key="ender.session.data_invalid">Data sesi ora bisa disimpan.</text>
+  <text key="ender.session.expected_revision_invalid">Sesi revision kudu dadi positif.</text>
+  <text key="ender.session.stored_record_invalid">Sesi sing diselamatake ora bisa dibaca.</text>
+  <text key="ender.storage.connection_incompatible">Sambungan iku tidak kompatibel karo penyimpanan dokumen sing dipilih.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumen sing dihapus iku tidak sah.</text>
+  <text key="ender.storage.stored_revision_invalid">Pindaan dokumen sing diselamatake tidak sah.</text>
+  <text key="ender.storage.write_requires_independent_operation">Penyimpanan dokumen ora bisa ditulis ing operasi lan sedia.</text>
+</translations>

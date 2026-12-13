@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Það gerðist óþekkt mistök.</text>
+  <text key="Error.NotFound">Þess vegna var ekki fundið eftirspurðri vöru.</text>
+  <text key="Error.InvalidArgument">Ákvarðanir í staðreynd: {name}.</text>
+  <text key="Error.PermissionDenied">Þú hefur ekki leyfi til að framkvæma þessa aðgerða.</text>
+  <text key="ender.error.generic">Það gerðist óþekkt mistök.</text>
+  <text key="ender.storage.document_write_conflict">Myndin hefur breyst.Lettu það aftur og hættu.</text>
+  <text key="ender.storage.document_exists">Þessi bók er nú þegar til.</text>
+  <text key="ender.exception.mapping_invalid">Erfiðlegan skilaboð mapping notar óþekkt skilaboð typi.</text>
+  <text key="ender.messenger.delivery_incomplete">Þessar skilaboð er ófullkomlega.</text>
+  <text key="ender.messenger.delivery_lease_lost">Þetta notandi getur ekki lengur beint skilaboðina.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Þessar notendur geta ekki fylgst skilaboðinu.</text>
+  <text key="ender.messenger.identifier_incompatible">The geymt skilaboðinn er óþekkt við hönnun.</text>
+  <text key="ender.routing.method_invalid">Á leiðinni er tilkynnt ólöglegt HTTP aðferð.</text>
+  <text key="ender.session.data_invalid">Þess vegna er ekki hægt að bjarga gögn um sammála.</text>
+  <text key="ender.session.expected_revision_invalid">Ákvarðanir á ráðstefnu ættu að vera jákvætt.</text>
+  <text key="ender.session.stored_record_invalid">Sessionin var ekki hægt að lesa.</text>
+  <text key="ender.storage.connection_incompatible">Sambandinn er óþekkt með valda skammtöfnuna.</text>
+  <text key="ender.storage.stored_document_invalid">Sjálfsögnin sem er sparaður er neikvæð.</text>
+  <text key="ender.storage.stored_revision_invalid">Sjálfsögnin sem er sparaður er neikvæð.</text>
+  <text key="ender.storage.write_requires_independent_operation">Skrifvarp er ekki hægt að skrifa inn í núverandi starfsemi.</text>
+</translations>

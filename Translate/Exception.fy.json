@@ -1,0 +1,21 @@
+{
+  "Error.Generic": "Yn it eardere eilân is in onverwachte fout gebeurd.",
+  "Error.NotFound": "De begjinde brûken wurde noch net fûn.",
+  "Error.PermissionDenied": "U hat gjin toestemming om dizze aksje te meitsjen.",
+  "ender.error.generic": "Yn it eardere eilân is in onverwachte fout gebeurd.",
+  "ender.storage.document_write_conflict": "It dokumint is gewoan. Reload it en retry.",
+  "ender.storage.document_exists": "Dit dokumint is al út.",
+  "ender.exception.mapping_invalid": "De foardere melding mapping brûkt in invalid exception type.",
+  "ender.messenger.delivery_incomplete": "De beskriuwing is incomplete.",
+  "ender.messenger.delivery_lease_lost": "It konsument is no langer yn staat om de boodschap te ferhâlden.",
+  "ender.messenger.delivery_owner_invalid": "It konsument is noch gjin beskriuwing oan.",
+  "ender.messenger.identifier_incompatible": "De ynstallearre melding identifier is incompatible mei de koal konfiguraasje.",
+  "ender.routing.method_invalid": "De rute spesifisearret in falle HTTP methode.",
+  "ender.session.data_invalid": "De sesje gegevens binne ek noch ûnbekend.",
+  "ender.session.expected_revision_invalid": "De revision fan de sesje moet posityf wees.",
+  "ender.session.stored_record_invalid": "De beskermde sesje waard no leart.",
+  "ender.storage.connection_incompatible": "De verbinding is incompatible mei it selektearre dokumint opslaan.",
+  "ender.storage.stored_document_invalid": "De ynspirearre dokumint is ynleefd.",
+  "ender.storage.stored_revision_invalid": "De ynspirearre dokumint revisje is in feroar.",
+  "ender.storage.write_requires_independent_operation": "It dokumint opslaan wurdt no yn 'e existente operaasje skriuwe."
+}

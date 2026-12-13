@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ukukhanyisa isilinganiso.</text>
+  <text key="Error.NotFound">Umgangatho yokufumana.</text>
+  <text key="Error.InvalidArgument">Umthamo yokusebenza: {name}.</text>
+  <text key="Error.PermissionDenied">Ngaba ukugcina ukunyathela ukunyathela ukunyathela.</text>
+  <text key="ender.error.generic">Ukukhanyisa isilinganiso.</text>
+  <text key="ender.storage.document_write_conflict">I-Document has changed. I-Reload it and retry. I-Document has changed. I-Document has changed. I-Document has changed.</text>
+  <text key="ender.storage.document_exists">I-Document yaye yaye.</text>
+  <text key="ender.exception.mapping_invalid">I-Error Message maping usebenzisa i-Invalid Exception type.</text>
+  <text key="ender.messenger.delivery_incomplete">I-Message ye-Message ye-Message ye-Message ye-Message ye-Message ye-Message.</text>
+  <text key="ender.messenger.delivery_lease_lost">I-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer</text>
+  <text key="ender.messenger.delivery_owner_invalid">I-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer ye-Consumer</text>
+  <text key="ender.messenger.identifier_incompatible">I-Identifier ye-message ye-Save ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier ye-Identifier.</text>
+  <text key="ender.routing.method_invalid">I-route iindiza iinkqubo ye-HTTP ye-invalid.</text>
+  <text key="ender.session.data_invalid">I-data ye-session ayikuthunyelwa.</text>
+  <text key="ender.session.expected_revision_invalid">Ukusetyenziswa kwe-session ayisetyenziswa kwisetyenziswa.</text>
+  <text key="ender.session.stored_record_invalid">I-session ezisekelwe ayikwazi kuqala.</text>
+  <text key="ender.storage.connection_incompatible">I-connection ayikwazi kubasebenza kunye ne-document storage ye-selected.</text>
+  <text key="ender.storage.stored_document_invalid">I-Document ye-Rescue ye-Invalid ye-Invalid.</text>
+  <text key="ender.storage.stored_revision_invalid">Ukusetyenziswa kwe-document isayizi isayizi isayizi.</text>
+  <text key="ender.storage.write_requires_independent_operation">I-Document storage ayikeza kufuneka kufuneka kufuneka kufuneka kufuneka kufuneka.</text>
+</translations>

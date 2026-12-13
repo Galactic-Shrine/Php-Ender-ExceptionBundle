@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ustekabeko errore bat gertatu da.</text>
+  <text key="Error.NotFound">Eskatutako baliabidea ez da aurkitu.</text>
+  <text key="Error.InvalidArgument">Argumentu baliogabea: {name}.</text>
+  <text key="Error.PermissionDenied">Ez duzu ekintza hau egiteko baimenik.</text>
+  <text key="ender.error.generic">Ustekabeko errore bat gertatu da.</text>
+  <text key="ender.storage.document_write_conflict">Dokumentua aldatu egin da. Berriro kargatu eta berriro saiatu.</text>
+  <text key="ender.storage.document_exists">Dokumentu hau badago lehendik ere.</text>
+  <text key="ender.exception.mapping_invalid">Errore-mezuen mapak salbuespen mota baliogabea erabiltzen du.</text>
+  <text key="ender.messenger.delivery_incomplete">Jasotako mezua osatu gabe dago.</text>
+  <text key="ender.messenger.delivery_lease_lost">Kontsumitzaile honek ezin du mezua prozesatu.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Kontsumitzaile honek ezin du mezua bete.</text>
+  <text key="ender.messenger.identifier_incompatible">Gordetako mezuen identifikatzailea ez da bateragarria ilararen konfigurazioarekin.</text>
+  <text key="ender.routing.method_invalid">Bideak HTTP metodo baliogabea zehazten du.</text>
+  <text key="ender.session.data_invalid">Saioko datuak ezin dira gorde.</text>
+  <text key="ender.session.expected_revision_invalid">Saioaren berrikuspena positiboa izan behar du.</text>
+  <text key="ender.session.stored_record_invalid">Gordetako saioa ezin izan da irakurri.</text>
+  <text key="ender.storage.connection_incompatible">Konexioa ez da bateragarria hautatutako dokumentuaren biltegiarekin.</text>
+  <text key="ender.storage.stored_document_invalid">Gordetako dokumentua ez da baliozkoa.</text>
+  <text key="ender.storage.stored_revision_invalid">Gordetako dokumentuaren berrikuspena ez da baliozkoa.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentuen biltegiak ezin du lehendik dagoen eragiketa batean idatzi.</text>
+</translations>

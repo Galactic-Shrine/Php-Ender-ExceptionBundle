@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Nastala neočakávaná chyba.</text>
+  <text key="Error.NotFound">Požadovaný zdroj nebol nájdený.</text>
+  <text key="Error.InvalidArgument">Neplatný argument: {name}.</text>
+  <text key="Error.PermissionDenied">Nemáte povolenie vykonať túto akciu.</text>
+  <text key="ender.error.generic">Nastala neočakávaná chyba.</text>
+  <text key="ender.storage.document_write_conflict">Dokument sa zmenil. Znovu ho načítať a znovu vyskúšať.</text>
+  <text key="ender.storage.document_exists">Tento dokument už existuje.</text>
+  <text key="ender.exception.mapping_invalid">Mapovanie chybovej správy používa neplatný typ výnimky.</text>
+  <text key="ender.messenger.delivery_incomplete">Príjmaná správa je neúplná.</text>
+  <text key="ender.messenger.delivery_lease_lost">Tento spotrebiteľ už nemôže spracovať odkaz.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Tento spotrebiteľ nemôže túto správu dokončiť.</text>
+  <text key="ender.messenger.identifier_incompatible">Identifikátor uložených správ nie je kompatibilný s konfiguráciou fronty.</text>
+  <text key="ender.routing.method_invalid">Trasa určuje neplatnú metódu HTTP.</text>
+  <text key="ender.session.data_invalid">Údaje relácie nie je možné uložiť.</text>
+  <text key="ender.session.expected_revision_invalid">Revízia zasadnutia musí byť pozitívna.</text>
+  <text key="ender.session.stored_record_invalid">Uložené sedenie nebolo možné prečítať.</text>
+  <text key="ender.storage.connection_incompatible">Spojenie je nezlučiteľné s vybraným uchovávaním dokumentov.</text>
+  <text key="ender.storage.stored_document_invalid">Uložený dokument je neplatný.</text>
+  <text key="ender.storage.stored_revision_invalid">Uložená revízia dokumentu je neplatná.</text>
+  <text key="ender.storage.write_requires_independent_operation">Úložisko dokumentov sa nedá zapísať v rámci existujúcej operácie.</text>
+</translations>

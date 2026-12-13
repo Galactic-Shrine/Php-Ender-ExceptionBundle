@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Tekkis ootamatu viga.",
+  "Error.NotFound": "Soovitud ressurssi ei leitud.",
+  "Error.InvalidArgument": "Vigane argument: {name}.",
+  "Error.PermissionDenied": "Teil ei ole õigust seda toimingut teha.",
+  "ender.error.generic": "Tekkis ootamatu viga.",
+  "ender.storage.document_write_conflict": "Dokument on muutunud. Laadi see uuesti ja proovi uuesti.",
+  "ender.storage.document_exists": "See dokument on juba olemas.",
+  "ender.exception.mapping_invalid": "Veateate kaardistamine kasutab vigast erandi tüüpi.",
+  "ender.messenger.delivery_incomplete": "Saadud sõnum ei ole täielik.",
+  "ender.messenger.delivery_lease_lost": "See tarbija ei saa enam sõnumit töödelda.",
+  "ender.messenger.delivery_owner_invalid": "See tarbija ei saa sõnumit täita.",
+  "ender.messenger.identifier_incompatible": "Salvestatud sõnumi identifikaator ei sobi kokku järjekorrakonfiguratsiooniga.",
+  "ender.routing.method_invalid": "Marsruut määrab vigase HTTP meetodi.",
+  "ender.session.data_invalid": "Sessiooniandmeid ei saa salvestada.",
+  "ender.session.expected_revision_invalid": "Sessiooni revisjon peab olema positiivne.",
+  "ender.session.stored_record_invalid": "Salvestatud seanssi lugemine nurjus.",
+  "ender.storage.connection_incompatible": "Ühendus ei ühildu valitud dokumendimäluga.",
+  "ender.storage.stored_document_invalid": "Salvestatud dokument on vigane.",
+  "ender.storage.stored_revision_invalid": "Salvestatud dokumendi redaktsioon on vigane.",
+  "ender.storage.write_requires_independent_operation": "Dokumentide salvestamine ei saa olemasoleva toimingu raames kirjutada."
+}

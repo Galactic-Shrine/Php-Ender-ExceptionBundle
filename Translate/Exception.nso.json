@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Pitsi ya go tsona.",
+  "Error.NotFound": "Moka ya mola ya mola ya mola ya mola ya mola ya mola.",
+  "Error.InvalidArgument": "Pitsi: {name}.",
+  "Error.PermissionDenied": "Mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo.",
+  "ender.error.generic": "Pitsi ya go tsona.",
+  "ender.storage.document_write_conflict": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.storage.document_exists": "Moka ya moka ya Moka ya Moka.",
+  "ender.exception.mapping_invalid": "Moka ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo.",
+  "ender.messenger.delivery_incomplete": "Moka ya mola ya mola ya mola ya mola ya mola ya mola.",
+  "ender.messenger.delivery_lease_lost": "Moka ya mola ya mola ya mola ya mola ya mola.",
+  "ender.messenger.delivery_owner_invalid": "Moka ya mola ya mola ya mola ya mola.",
+  "ender.messenger.identifier_incompatible": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.routing.method_invalid": "Moka ya moka ya moka ya moka ya moka ya moka ya moka ya moka.",
+  "ender.session.data_invalid": "Moka ya molao wa molao wa molao wa molao wa molao wa molao wa molao",
+  "ender.session.expected_revision_invalid": "Moka ya molao wa molao wa molao wa molao wa molao wa molao wa molao wa molao.",
+  "ender.session.stored_record_invalid": "Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola ya mola.",
+  "ender.storage.connection_incompatible": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.storage.stored_document_invalid": "Moka le moka le moka le moka.",
+  "ender.storage.stored_revision_invalid": "Moka ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.storage.write_requires_independent_operation": "Moka le moka le moka le moka le moka le moka."
+}

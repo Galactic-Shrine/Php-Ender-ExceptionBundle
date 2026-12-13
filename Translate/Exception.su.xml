@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Ieu salahkeun salah yang tak dijangka.</text>
+  <text key="Error.NotFound">Sumber anu diinginkan teu ditemukan.</text>
+  <text key="Error.InvalidArgument">Nurutkeun argumen: {name}.</text>
+  <text key="Error.PermissionDenied">Anjeun teu boga izin pikeun ngalakukeun tindakan ieu.</text>
+  <text key="ender.error.generic">Ieu salahkeun salah yang tak dijangka.</text>
+  <text key="ender.storage.document_write_conflict">Dokumén ieu diubahkeun. ngarasakeun jeung retry.</text>
+  <text key="ender.storage.document_exists">Dokumen ieu sudah wujud.</text>
+  <text key="ender.exception.mapping_invalid">Mapping pesan error ngagunakeun jenis pengecualian invalid.</text>
+  <text key="ender.messenger.delivery_incomplete">Pesan anu dikirimkeun teu lengkap.</text>
+  <text key="ender.messenger.delivery_lease_lost">konsumén ieu teu bisa nyadiakeun pesan.</text>
+  <text key="ender.messenger.delivery_owner_invalid">konsumén ieu teu bisa nyadiakeun pesan.</text>
+  <text key="ender.messenger.identifier_incompatible">ID pesan anu disimpan nyaéta incompatible jeung konfigurasi kaus.</text>
+  <text key="ender.routing.method_invalid">Rute ditentukan ka metode HTTP gagal.</text>
+  <text key="ender.session.data_invalid">Data session teu bisa disimpan.</text>
+  <text key="ender.session.expected_revision_invalid">Panalungtikan sesi harus positif.</text>
+  <text key="ender.session.stored_record_invalid">Sesi anu diselamatkeun teu bisa dibaca.</text>
+  <text key="ender.storage.connection_incompatible">Koneksi téh incompatible jeung penyimpanan dokumen pilihan.</text>
+  <text key="ender.storage.stored_document_invalid">Dokumén anu disimpan teu sah.</text>
+  <text key="ender.storage.stored_revision_invalid">The revisi dokumén anu disimpan nyaéta invalid.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumen nu bisa ditulis dina operasi nu saterusna.</text>
+</translations>

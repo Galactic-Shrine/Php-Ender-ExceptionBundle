@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Συνέβη ένα απροσδόκητο σφάλμα.</text>
+  <text key="Error.NotFound">Ο ζητούμενος πόρος δε βρέθηκε.</text>
+  <text key="Error.InvalidArgument">Μη έγκυρη παράμετρος: {name}.</text>
+  <text key="Error.PermissionDenied">Δεν έχετε άδεια να εκτελέσετε αυτή την ενέργεια.</text>
+  <text key="ender.error.generic">Συνέβη ένα απροσδόκητο σφάλμα.</text>
+  <text key="ender.storage.document_write_conflict">Το έγγραφο έχει αλλάξει. Επαναφορτώστε το και ξαναδοκιμάστε.</text>
+  <text key="ender.storage.document_exists">Αυτό το έγγραφο υπάρχει ήδη.</text>
+  <text key="ender.exception.mapping_invalid">Η χαρτογράφηση μηνυμάτων σφάλματος χρησιμοποιεί έναν μη έγκυρο τύπο εξαίρεσης.</text>
+  <text key="ender.messenger.delivery_incomplete">Το ληφθέν μήνυμα είναι ατελές.</text>
+  <text key="ender.messenger.delivery_lease_lost">Αυτός ο καταναλωτής δεν μπορεί πλέον να επεξεργαστεί το μήνυμα.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Αυτός ο καταναλωτής δεν μπορεί να ολοκληρώσει το μήνυμα.</text>
+  <text key="ender.messenger.identifier_incompatible">Το αποθηκευμένο αναγνωριστικό μηνύματος είναι ασυμβίβαστο με τις ρυθμίσεις της ουράς.</text>
+  <text key="ender.routing.method_invalid">Η διαδρομή ορίζει μια μη έγκυρη μέθοδο HTTP.</text>
+  <text key="ender.session.data_invalid">Τα δεδομένα συνεδρίας δεν μπορούν να αποθηκευτούν.</text>
+  <text key="ender.session.expected_revision_invalid">Η αναθεώρηση της συνόδου πρέπει να είναι θετική.</text>
+  <text key="ender.session.stored_record_invalid">Η αποθηκευμένη συνεδρία δεν μπορεί να διαβαστεί.</text>
+  <text key="ender.storage.connection_incompatible">Η σύνδεση είναι ασύμβατη με την επιλεγμένη αποθήκευση εγγράφων.</text>
+  <text key="ender.storage.stored_document_invalid">Το αποθηκευμένο έγγραφο δεν είναι έγκυρο.</text>
+  <text key="ender.storage.stored_revision_invalid">Η αναθεώρηση του αποθηκευμένου εγγράφου είναι άκυρη.</text>
+  <text key="ender.storage.write_requires_independent_operation">Η αποθήκευση εγγράφων δεν μπορεί να γράψει σε μια υπάρχουσα πράξη.</text>
+</translations>

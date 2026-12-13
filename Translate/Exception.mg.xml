@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Nisy fahadisoana tsy nahatratra.</text>
+  <text key="Error.NotFound">Tsy hita ny vokatry ny vokatry ny fangatahana.</text>
+  <text key="Error.InvalidArgument">Ny antontan-taratasy tsy voatery: {name}.</text>
+  <text key="Error.PermissionDenied">Tsy manana fahazoan-dàlana hanaovana izany asa izany.</text>
+  <text key="ender.error.generic">Nisy fahadisoana tsy nahatratra.</text>
+  <text key="ender.storage.document_write_conflict">Ny dokam-barotra dia niova. ny fametrahana sy ny fandefasana.</text>
+  <text key="ender.storage.document_exists">Ny dokam-barotra dia efa misy.</text>
+  <text key="ender.exception.mapping_invalid">Ny fametrahana ny hafatra fahadisoana dia mampiasa karazana fahalalahana tsy misy.</text>
+  <text key="ender.messenger.delivery_incomplete">Ny hafatra efa nandray dia tsy feno.</text>
+  <text key="ender.messenger.delivery_lease_lost">Ny mpanjifa dia tsy afaka manatanteraka ny hafatra intsony.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Ny mpanjifa dia tsy afaka manatanteraka ny hafatra.</text>
+  <text key="ender.messenger.identifier_incompatible">Ny fametrahana ny hafatra dia tsy mifanaraka amin&#x27;ny fametrahana ny kintana.</text>
+  <text key="ender.routing.method_invalid">Ny lalana dia manamarika ny fomba HTTP tsy misy.</text>
+  <text key="ender.session.data_invalid">Tsy afaka mamonjy ny angon-drakitra.</text>
+  <text key="ender.session.expected_revision_invalid">Ny fanadihadiana amin&#x27;ny fivoriana dia tokony ho tsara.</text>
+  <text key="ender.session.stored_record_invalid">Tsy azo jerena ny fivoriana voatahiry.</text>
+  <text key="ender.storage.connection_incompatible">Ny fifandraisana dia tsy mifanaraka amin&#x27;ny fametrahana ny dokam-barotra voafidy.</text>
+  <text key="ender.storage.stored_document_invalid">Ny dokam-barotra voatahiry dia tsy voafetra.</text>
+  <text key="ender.storage.stored_revision_invalid">Ny famerenana ny dokam-barotra dia tsy azo atao.</text>
+  <text key="ender.storage.write_requires_independent_operation">Ny fametrahana ny dokam-barotra dia tsy azo jerena ao anatin&#x27;ny asa misy.</text>
+</translations>

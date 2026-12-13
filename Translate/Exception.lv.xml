@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="Error.Generic">Notika negaidīta kļūda.</text>
+  <text key="Error.NotFound">Pieprasītais resurss netika atrasts.</text>
+  <text key="Error.InvalidArgument">Nederīgs arguments: {name}.</text>
+  <text key="Error.PermissionDenied">Jums nav atļauju veikt šo darbību.</text>
+  <text key="ender.error.generic">Notika negaidīta kļūda.</text>
+  <text key="ender.storage.document_write_conflict">Dokuments ir mainījies. Pārlādēt to un vēlreiz mēģināt.</text>
+  <text key="ender.storage.document_exists">Šis dokuments jau pastāv.</text>
+  <text key="ender.exception.mapping_invalid">Kļūdas ziņojuma kartēšana izmanto nederīgu izņēmumu tipu.</text>
+  <text key="ender.messenger.delivery_incomplete">Saņemtā vēsts ir nepilnīga.</text>
+  <text key="ender.messenger.delivery_lease_lost">Šis patērētājs vairs nevar apstrādāt šo vēstījumu.</text>
+  <text key="ender.messenger.delivery_owner_invalid">Šis patērētājs nevar pabeigt šo vēstījumu.</text>
+  <text key="ender.messenger.identifier_incompatible">Saglabātais ziņojuma identifikators nav savietojams ar rindas konfigurāciju.</text>
+  <text key="ender.routing.method_invalid">Maršruts norāda nederīgu HTTP metodi.</text>
+  <text key="ender.session.data_invalid">Neizdevās saglabāt sesijas datus.</text>
+  <text key="ender.session.expected_revision_invalid">Sesijas pārskatīšanai jābūt pozitīvai.</text>
+  <text key="ender.session.stored_record_invalid">Nevar nolasīt saglabāto sesiju.</text>
+  <text key="ender.storage.connection_incompatible">Savienojums nav savienojams ar izvēlēto dokumentu glabātuvi.</text>
+  <text key="ender.storage.stored_document_invalid">Saglabātais dokuments nav derīgs.</text>
+  <text key="ender.storage.stored_revision_invalid">Saglabātā dokumenta pārskatīšana nav derīga.</text>
+  <text key="ender.storage.write_requires_independent_operation">Dokumentu glabāšana nevar rakstīt esošas darbības laikā.</text>
+</translations>

@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "Kesalahan yang tak terduga terjadi.",
+  "Error.NotFound": "Sumber yang diminta tidak ditemukan.",
+  "Error.InvalidArgument": "Argumen tidak sah: {name}.",
+  "Error.PermissionDenied": "Anda tidak memiliki izin untuk melakukan tindakan ini.",
+  "ender.error.generic": "Kesalahan yang tak terduga terjadi.",
+  "ender.storage.document_write_conflict": "Dokumen itu telah berubah. Isi ulang dan coba lagi.",
+  "ender.storage.document_exists": "Dokumen ini sudah ada.",
+  "ender.exception.mapping_invalid": "Pemetaan pesan galat menggunakan jenis pengecualian yang tidak sah.",
+  "ender.messenger.delivery_incomplete": "Pesan yang diterima tidak lengkap.",
+  "ender.messenger.delivery_lease_lost": "Konsumen ini tidak dapat lagi memproses pesan.",
+  "ender.messenger.delivery_owner_invalid": "Konsumen ini tidak dapat menyelesaikan pesan.",
+  "ender.messenger.identifier_incompatible": "Pengenal pesan tersimpan tidak kompatibel dengan konfigurasi antrian.",
+  "ender.routing.method_invalid": "Rute ini menentukan metode HTTP yang tidak sah.",
+  "ender.session.data_invalid": "Data sesi tidak dapat disimpan.",
+  "ender.session.expected_revision_invalid": "Revisi sesi harus positif.",
+  "ender.session.stored_record_invalid": "Sesi yang disimpan tidak dapat dibaca.",
+  "ender.storage.connection_incompatible": "Sambungan tidak kompatibel dengan penyimpanan dokumen yang dipilih.",
+  "ender.storage.stored_document_invalid": "Dokumen tersimpan tidak sah.",
+  "ender.storage.stored_revision_invalid": "Revisi dokumen yang disimpan tidak sah.",
+  "ender.storage.write_requires_independent_operation": "Dokumen penyimpanan dokumen tidak dapat menulis dalam operasi yang sudah ada."
+}

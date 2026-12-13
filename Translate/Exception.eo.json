@@ -1,0 +1,22 @@
+{
+  "Error.Generic": "neatendita eraro okazis.",
+  "Error.NotFound": "La petita rimedo ne estis trovita.",
+  "Error.InvalidArgument": "Invalida argumento: {name}.",
+  "Error.PermissionDenied": "Vi ne havas permeson plenumi tiun agon.",
+  "ender.error.generic": "neatendita eraro okazis.",
+  "ender.storage.document_write_conflict": "La dokumento ŝanĝiĝis. Reload ĝi kaj reiro.",
+  "ender.storage.document_exists": "Tiu dokumento jam ekzistas.",
+  "ender.exception.mapping_invalid": "La erarmesaĝo uzas malvalidan esceptospecon.",
+  "ender.messenger.delivery_incomplete": "La ricevita mesaĝo estas nekompleta.",
+  "ender.messenger.delivery_lease_lost": "Ĉi tiu konsumanto ne plu povas prilabori la mesaĝon.",
+  "ender.messenger.delivery_owner_invalid": "Ĉi tiu konsumanto ne povas kompletigi la mesaĝon.",
+  "ender.messenger.identifier_incompatible": "La stokita mesaĝidentigilo estas malkongrua kun la atendokonfiguracio.",
+  "ender.routing.method_invalid": "La itinero precizigas malvalidan HTTP-metodon.",
+  "ender.session.data_invalid": "La sesiodatenoj ne povas esti savitaj.",
+  "ender.session.expected_revision_invalid": "La revizio de la sesio devas esti pozitiva.",
+  "ender.session.stored_record_invalid": "La savita sesio ne povus esti legata.",
+  "ender.storage.connection_incompatible": "La ligo estas malkongrua kun la elektita dokumentstokado.",
+  "ender.storage.stored_document_invalid": "La savita dokumento estas malvalida.",
+  "ender.storage.stored_revision_invalid": "La savita dokumento revizio estas malvalida.",
+  "ender.storage.write_requires_independent_operation": "Dokumenta stokado ne povas skribi ene de ekzistanta operacio."
+}
