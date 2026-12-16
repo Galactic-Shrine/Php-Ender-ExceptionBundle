@@ -1,47 +1,41 @@
-# Ender ExceptionBundle
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Ender Framework banner with silver lettering and a purple orbit" /></p>
 
-Composer name: `ender/exception-bundle`. Requires PHP 8.4+ and
-`ender/text-manager:^0.1`, but does not require Symfony or Twig.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender ExceptionBundle</h1>
 
-```php
-$catalog = new \GalacticShrine\Ender\ExceptionBundle\ExceptionCatalog();
-$catalog->loadDirectory(__DIR__ . '/TranslateException', 'json');
-$exception = new \GalacticShrine\Ender\ExceptionBundle\Exception\LocalizedException(
-    'Error.InvalidArgument', ['name' => 'page']
-);
-echo $catalog->render($exception, 'en');
-```
+<p align="center"><strong>Short name</strong> Ender ExceptionBundle<br />
+<strong>Acronym</strong> G.S.E.E.B.<br />
+<strong>Language</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
+<strong>Repository</strong> Php-Ender-ExceptionBundle<br />
+<strong>Composer package</strong> ender/exception-bundle</p>
 
-The framework adds the bundled English and French messages to TextManager in
-the `exceptions` domain. JSON is the canonical representation. Set
-`ENDER_EXCEPTION_CATALOG_FORMAT` to `yaml`, `xml` or `xlf` to select the
-equivalent representation. YAML requires the optional PHP `ext-yaml` extension.
-XML and XLIFF use DOM.
+<p align="center"><strong>English</strong> | <a href="README.fr.md">Français</a></p>
 
-An exception implementing `TranslatableExceptionInterface` supplies the public
-key, the fallback and the allowed substitution parameters. Its PHP message,
-exception code and previous exception remain available to diagnostics.
-`ExceptionMessageResolver` uses the active request or console locale and
-provides a safe fallback when TextManager is unavailable. The standalone
-`ExceptionCatalog::render()` first tries its historical `Error.Generic` key
-when the requested key is absent.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-805500?style=flat-square" alt="Status · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-BSD--3--Clause-21604A?style=flat-square" alt="License · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Ender components that throw a standard PHP exception can attach a public message
-with `GalacticShrine\Translation\Contracts\ExceptionMessages::Attach()`. It returns
-the same exception instance. Error boundaries resolve the public descriptor
-without translating the diagnostic, accessing a nested cause or matching the
-raw error string. Pass only parameters that are safe to publish.
+<p align="center">Ender ExceptionBundle maps Ender exceptions to translatable public messages and provides a generic fallback when no translation is available. <a href="GUIDE.md">Technical guide</a>. <strong>This project is in alpha and is not ready for production use.</strong></p>
 
-Components that run by themselves can attach the descriptor when the contracts
-are available via the autoloader. The exception keeps its PHP type, code and
-cause in either case. The Web error boundary retains the generic server message
-for an unclassified error. See the [audit and intentional fallbacks](../Php-Ender-Documentation/I18N-EXCEPTIONS-ENDER-2026-12-12.md).
+<h2 align="center"><a name="contributors"></a>Contributors</h2>
 
-Translation catalogs ship as `Translate/exception.<locale>.<format>`. The JSON,
-YAML, XML and XLIFF files contain equivalent values for a given locale. XML and
-XLIFF need optional PHP `ext-dom`. YAML needs optional `ext-yaml`.
-`ExceptionCatalog::loadDirectory()` also accepts legacy names and keeps the
-runtime domain `exceptions`. New calls to `ExceptionMessages::Attach()` pass a
-key and optional named `parameters:`, while legacy calls can still pass a
-public fallback. Missing packaged translations use the configured language
-fallback, then a shared generic message.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-ExceptionBundle/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">License</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
